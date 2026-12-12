@@ -1,0 +1,49 @@
+{
+  "source": {
+    "provider": "polyhaven",
+    "asset": "bark_willow_02",
+    "source": "https://polyhaven.com/a/bark_willow_02",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "notes": "Fissured willow-like proxy"
+  },
+  "downloadUrls": [
+    "https://polyhaven.com/a/bark_willow_02"
+  ],
+  "archive": "bark_willow_02_1k.zip",
+  "archiveSha256": "fdcf19714ea6de71955e1f5efaaaa4b543cf2a6615ab53717a821bbea5727926",
+  "archiveMembers": {
+    "albedo": "textures/bark_willow_02_diff_1k.png",
+    "normal": "textures/bark_willow_02_nor_gl_1k.png"
+  },
+  "sourceNormal": "GL",
+  "originalSha256": {
+    "albedo": "d5ba0df675904c7b94f1200f3e024fb39372065fd2940e25cc5d36a6e10a92a2",
+    "normal": "5a1c2edc3c10f6875dbf0bd35a836c3ac178f325b5f81f1ee6c4b8142e3e6c4a"
+  },
+  "sourceDimensions": {
+    "albedo": [
+      1024,
+      1024
+    ],
+    "normal": [
+      1024,
+      1024
+    ]
+  },
+  "processedSha256": {
+    "albedo": "23203144371f96ba87cc1759b50afa10d148af7440d84126791cd63f11e7cfff",
+    "normal": "e9a3bb2e8e5e2b576dd916dc971b0e46c77e9bf842fa1f676e2117211f356c28"
+  },
+  "dimensions": {
+    "albedo": [
+      512,
+      512
+    ],
+    "normal": [
+      256,
+      512
+    ]
+  },
+  "processing": "RGB PNG area resize in linear light; averaged and normalized GL normal vectors; lossless RGB8 output; no synthesized bark"
+}
