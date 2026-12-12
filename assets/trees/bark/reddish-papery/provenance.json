@@ -1,0 +1,49 @@
+{
+  "source": {
+    "provider": "polyhaven",
+    "asset": "eucalyptus_bark",
+    "source": "https://polyhaven.com/a/eucalyptus_bark",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "notes": "Peeling strips; reddish paperbark proxy, needs visual review"
+  },
+  "downloadUrls": [
+    "https://polyhaven.com/a/eucalyptus_bark"
+  ],
+  "archive": "eucalyptus_bark_1k.zip",
+  "archiveSha256": "352cf53611cb48fa19e24695d62fcaad6cc873330caa2cfb18f8555a955ddf1e",
+  "archiveMembers": {
+    "albedo": "textures/eucalyptus_bark_diff_1k.png",
+    "normal": "textures/eucalyptus_bark_nor_gl_1k.png"
+  },
+  "sourceNormal": "GL",
+  "originalSha256": {
+    "albedo": "4b7f13a3df39f1183bc62d4feb0a10a79d3cdd596fc0c202124cc52874729146",
+    "normal": "f68a8ea6435906d72f94ceab29971e751082cb20f2bcf665c2c7a6f62d9f9fbd"
+  },
+  "sourceDimensions": {
+    "albedo": [
+      1024,
+      1024
+    ],
+    "normal": [
+      1024,
+      1024
+    ]
+  },
+  "processedSha256": {
+    "albedo": "c6ef18d9bcea446bb1103dc56f602ec0b529450d0000bca1bf8561ac25727572",
+    "normal": "a6cd33648fc08021fb29020429fca08a54efd8ed06de53d50801cd98b9038a5b"
+  },
+  "dimensions": {
+    "albedo": [
+      512,
+      512
+    ],
+    "normal": [
+      256,
+      512
+    ]
+  },
+  "processing": "RGB PNG area resize in linear light; averaged and normalized GL normal vectors; lossless RGB8 output; no synthesized bark"
+}

@@ -1,0 +1,50 @@
+{
+  "source": {
+    "provider": "cc0materials",
+    "asset": "birch-bark",
+    "source": "https://cc0materials.com/materials/birch-bark",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://cc0materials.com/faq",
+    "notes": "Birch; download diffuse and Normal GL"
+  },
+  "downloadUrls": [
+    "https://cc0materials.com/materials/birch-bark"
+  ],
+  "archive": "birch_bark_1k_png.zip",
+  "archiveSha256": "f5a699ffdc5bb9ea14ab58faae8609bc1519395d211650bc3758f5a1287f90cb",
+  "archiveMembers": {
+    "albedo": "birch_bark_diffuse_1k.png",
+    "normal": "birch_bark_normal_1k.png"
+  },
+  "sourceNormal": "GL",
+  "originalSha256": {
+    "albedo": "7814ad973ecbfd7b8594ecc8ee8f6356c37ca4e9c3f8c652581a3af06e25e89f",
+    "normal": "3ea15d5ed82d88749de38d2fbcf24039239907c6c1fe4f3fa62f945530c140ec"
+  },
+  "sourceDimensions": {
+    "albedo": [
+      1024,
+      1024
+    ],
+    "normal": [
+      1024,
+      1024
+    ]
+  },
+  "processedSha256": {
+    "albedo": "b4850e6c9ebcac62d99c7ec5f9591de81b6afdb28d12c90a6d50d1aeac880d19",
+    "normal": "086e25bfdee0afea7190e01ee90094ecff8078f7a3c2102041cde71b024a6f39"
+  },
+  "dimensions": {
+    "albedo": [
+      512,
+      512
+    ],
+    "normal": [
+      256,
+      512
+    ]
+  },
+  "processing": "RGB PNG area resize in linear light; averaged and normalized GL normal vectors; lossless RGB8 output; no synthesized bark",
+  "archiveReadme": "Birch Bark\r\nResolution: 1K   Format: PNG\r\n\r\nMaps:\r\n  Diffuse\r\n  Normal (GL)\r\n  Normal (DX)\r\n  Roughness\r\n  Displacement (16-bit PNG)\r\n  AO\r\n  Metalness\r\n\r\nNormal (GL) is OpenGL convention (Blender, Unity). Normal (DX) is DirectX (Unreal, 3ds Max).\r\nLicense: CC0 1.0 Universal. Free for any use, no attribution required.\r\nSource: https://cc0materials.com/materials/birch-bark\r\n"
+}
