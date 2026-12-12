@@ -1,0 +1,49 @@
+{
+  "source": {
+    "provider": "ambientcg",
+    "asset": "Bark014",
+    "source": "https://ambientcg.com/view?id=Bark014",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://docs.ambientcg.com/license/",
+    "notes": "Fir bark"
+  },
+  "downloadUrls": [
+    "https://ambientcg.com/view?id=Bark014"
+  ],
+  "archive": "Bark014_1K-PNG.zip",
+  "archiveSha256": "57b041e2b2494d7a044405317716db21accc9c876e0dfbc1480a6f0554a564ed",
+  "archiveMembers": {
+    "albedo": "Bark014_1K-PNG_Color.png",
+    "normal": "Bark014_1K-PNG_NormalGL.png"
+  },
+  "sourceNormal": "GL",
+  "originalSha256": {
+    "albedo": "6a4bdc1b737cb5886c64495b3c9b7cd2a1ae568550c87594537319edc66819c6",
+    "normal": "efc1cc84fbbe018651a8b57147b7078a1e316cbeebf42ba6572ca7786a4771f9"
+  },
+  "sourceDimensions": {
+    "albedo": [
+      1024,
+      1024
+    ],
+    "normal": [
+      1024,
+      1024
+    ]
+  },
+  "processedSha256": {
+    "albedo": "0eca72c7b27bd8a38d63fe60413067904e87a788a4e98755ea87d0a14aed98e3",
+    "normal": "ebf254b47e068a5d1d11ac620e75b61ca1eb542c7e9a79e09bd7a24efead98c2"
+  },
+  "dimensions": {
+    "albedo": [
+      512,
+      512
+    ],
+    "normal": [
+      256,
+      512
+    ]
+  },
+  "processing": "RGB PNG area resize in linear light; averaged and normalized GL normal vectors; lossless RGB8 output; no synthesized bark"
+}

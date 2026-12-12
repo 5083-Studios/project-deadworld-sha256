@@ -1,0 +1,49 @@
+{
+  "source": {
+    "provider": "polyhaven",
+    "asset": "tree_bark_03",
+    "source": "https://polyhaven.com/a/tree_bark_03",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "notes": "Deep furrows"
+  },
+  "downloadUrls": [
+    "https://polyhaven.com/a/tree_bark_03"
+  ],
+  "archive": "tree_bark_03_1k.zip",
+  "archiveSha256": "caf0165c568e6cdbfa725cf004a352f5ec046943af3f72ec2be79ca3715457ad",
+  "archiveMembers": {
+    "albedo": "textures/tree_bark_03_diff_1k.png",
+    "normal": "textures/tree_bark_03_nor_gl_1k.png"
+  },
+  "sourceNormal": "GL",
+  "originalSha256": {
+    "albedo": "d7d828439f6c2574813941e3c8a9e5dde8fe83498e5f6de2608d8df4a596c856",
+    "normal": "d9f251e4147c75819c8075116d320753d27bc4774a256330baf00c8255b4f189"
+  },
+  "sourceDimensions": {
+    "albedo": [
+      1024,
+      1024
+    ],
+    "normal": [
+      1024,
+      1024
+    ]
+  },
+  "processedSha256": {
+    "albedo": "edb55e9d5ea99dad5e537f18e5da2308971cee21a1c7c09e20b2957fc2086f3e",
+    "normal": "c552213c46126dd0cf11925dbf66a2e01ebef7df4fef0da399fd216f20804e20"
+  },
+  "dimensions": {
+    "albedo": [
+      512,
+      512
+    ],
+    "normal": [
+      256,
+      512
+    ]
+  },
+  "processing": "RGB PNG area resize in linear light; averaged and normalized GL normal vectors; lossless RGB8 output; no synthesized bark"
+}
