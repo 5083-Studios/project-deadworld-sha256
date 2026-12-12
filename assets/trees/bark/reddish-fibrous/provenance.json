@@ -1,0 +1,49 @@
+{
+  "source": {
+    "provider": "polyhaven",
+    "asset": "metasequoia_bark",
+    "source": "https://polyhaven.com/a/metasequoia_bark",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "notes": "Fibrous conifer proxy"
+  },
+  "downloadUrls": [
+    "https://polyhaven.com/a/metasequoia_bark"
+  ],
+  "archive": "metasequoia_bark_1k.zip",
+  "archiveSha256": "7946066d7f5c9f3a1a4334faf567bf6e283dde79c26912702220365472601dfa",
+  "archiveMembers": {
+    "albedo": "textures/metasequoia_bark_diff_1k.png",
+    "normal": "textures/metasequoia_bark_nor_gl_1k.png"
+  },
+  "sourceNormal": "GL",
+  "originalSha256": {
+    "albedo": "c09bd0db0d95ca7287f244dd4e3ba7a2ad5c2fc2d46d479a474b87825d70c935",
+    "normal": "93e65a8e77bbe0a3a7fb7f478b5b6d7614613a773808ec29efed9024a9e63ef2"
+  },
+  "sourceDimensions": {
+    "albedo": [
+      1024,
+      1024
+    ],
+    "normal": [
+      1024,
+      1024
+    ]
+  },
+  "processedSha256": {
+    "albedo": "82452d823d80990f57840524db35f28ee66326080d781f5bba3eb9d6579139f3",
+    "normal": "bdde94004159d2ed3dc0b6b74b2fabb56c6e7cc9e5a565ec7b9498672c7e2c3a"
+  },
+  "dimensions": {
+    "albedo": [
+      512,
+      512
+    ],
+    "normal": [
+      256,
+      512
+    ]
+  },
+  "processing": "RGB PNG area resize in linear light; averaged and normalized GL normal vectors; lossless RGB8 output; no synthesized bark"
+}

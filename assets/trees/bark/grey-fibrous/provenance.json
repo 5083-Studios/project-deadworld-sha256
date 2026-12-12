@@ -1,0 +1,49 @@
+{
+  "source": {
+    "provider": "polyhaven",
+    "asset": "bark_willow",
+    "source": "https://polyhaven.com/a/bark_willow",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "notes": "Fibrous willow proxy, not cypress-specific"
+  },
+  "downloadUrls": [
+    "https://polyhaven.com/a/bark_willow"
+  ],
+  "archive": "bark_willow_1k.zip",
+  "archiveSha256": "9af044cc53bb8a1bfea737786d85e89937d6553e8eb290b011c0224f931b21a9",
+  "archiveMembers": {
+    "albedo": "textures/bark_willow_diff_1k.png",
+    "normal": "textures/bark_willow_nor_gl_1k.png"
+  },
+  "sourceNormal": "GL",
+  "originalSha256": {
+    "albedo": "002a5c88826d34c96f32a5a8f72c372fb172cc1129bd7fa2b70c0e087cb2e4b7",
+    "normal": "cfcba7785407ba0b3fa3cba115ad3dbc8c1c5f62ee0d4b0c63dbc0e550109fc1"
+  },
+  "sourceDimensions": {
+    "albedo": [
+      1024,
+      1024
+    ],
+    "normal": [
+      1024,
+      1024
+    ]
+  },
+  "processedSha256": {
+    "albedo": "9d829a69cbbe785312cba1676b06f58ae637f5c98de4e9dccd8cbbcfd8d06743",
+    "normal": "c8802cacbfe70270acb5034666a3b300ffc36f495db6534149f5cb665695418a"
+  },
+  "dimensions": {
+    "albedo": [
+      512,
+      512
+    ],
+    "normal": [
+      256,
+      512
+    ]
+  },
+  "processing": "RGB PNG area resize in linear light; averaged and normalized GL normal vectors; lossless RGB8 output; no synthesized bark"
+}
