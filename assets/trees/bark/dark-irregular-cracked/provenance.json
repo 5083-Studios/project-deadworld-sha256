@@ -1,0 +1,49 @@
+{
+  "source": {
+    "provider": "ambientcg",
+    "asset": "Bark006",
+    "source": "https://ambientcg.com/view?id=Bark006",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://docs.ambientcg.com/license/",
+    "notes": "Dark rugged proxy; not species-specific"
+  },
+  "downloadUrls": [
+    "https://ambientcg.com/view?id=Bark006"
+  ],
+  "archive": "Bark006_1K-PNG.zip",
+  "archiveSha256": "52d36edf761a3041d2f7b2edbbaa2840b6742a33aa4902a38b44d96b5ae5a31d",
+  "archiveMembers": {
+    "albedo": "Bark006_1K-PNG_Color.png",
+    "normal": "Bark006_1K-PNG_NormalGL.png"
+  },
+  "sourceNormal": "GL",
+  "originalSha256": {
+    "albedo": "7975a2fd47657046aa810de582f3200d56445d87689acb253e6d0e09aa8e4bb0",
+    "normal": "486f6352db5e604d31d2f77ad73c5125175144db2ca8baf7329b662eb2821c9b"
+  },
+  "sourceDimensions": {
+    "albedo": [
+      1024,
+      1024
+    ],
+    "normal": [
+      1024,
+      1024
+    ]
+  },
+  "processedSha256": {
+    "albedo": "0dde84e1469541a92aa67032e73369e3408dbf05efb13dd6b7be65433041e792",
+    "normal": "b44fd13127888ebbd81f8311aba7553eb5fdc2c586bf35e98ea248ef8bbcdf74"
+  },
+  "dimensions": {
+    "albedo": [
+      512,
+      512
+    ],
+    "normal": [
+      256,
+      512
+    ]
+  },
+  "processing": "RGB PNG area resize in linear light; averaged and normalized GL normal vectors; lossless RGB8 output; no synthesized bark"
+}
