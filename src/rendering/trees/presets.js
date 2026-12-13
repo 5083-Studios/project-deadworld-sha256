@@ -1,12 +1,13 @@
 // Global, local/offline tree identity catalog. No placement, regional phenology, DOM or GL.
 import {northAmericanTreePresets} from "./presets/north-america.js";
 import {southAmericanTreePresets} from "./presets/south-america.js";
+import {subSaharanAfricanTreePresets} from "./presets/sub-saharan-africa.js";
 import {treeSkeletonFamilies,generateTreeSkeleton} from "./skeleton.js";
 import {foliageFamilies,compatibleFoliage,generateTreeFoliage} from "./foliage.js";
 import {barkMaterials,sampleBarkMaterial} from "./bark-material.js";
 import {foliageMaterials,sampleFoliageMaterial} from "./foliage-material.js";
 function freeze(o){if(o&&typeof o==="object"&&!Object.isFrozen(o)){Object.values(o).forEach(freeze);Object.freeze(o);}return o;}
-export const treePresets=freeze([...northAmericanTreePresets,...southAmericanTreePresets]);
+export const treePresets=freeze([...northAmericanTreePresets,...southAmericanTreePresets,...subSaharanAfricanTreePresets]);
 const byId=new Map(),taxa=new Set();
 for(const p of treePresets){
  if(byId.has(p.id))throw Error("Duplicate tree identity: "+p.id);

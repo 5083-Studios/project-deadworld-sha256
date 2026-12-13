@@ -114,3 +114,11 @@ for(const seed of [0,1,42,57,123456,4294967295]){
   assert.ok(f.batches.every(b=>b.textured===(lod!=="detailed")));
  }
 }
+
+// African regression: major forms and distinct proportions.
+for(const seed of [0,1,42,57,123456,4294967295]){
+ const g=sampleTreePreset("adansonia-grandidieri",seed),a=sampleTreePreset("adansonia-digitata",seed);
+ assert.ok(g.skeletonOptions.crownStart>a.skeletonOptions.crownStart&&g.skeletonOptions.trunkTaper<a.skeletonOptions.trunkTaper);
+ assert.ok(generatePresetTree("borassus-aethiopum",seed).foliage.instances.length>=24);
+ assert.equal(generatePresetTree("euphorbia-ingens",seed).foliage.instances.length,0);
+}
