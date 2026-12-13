@@ -1,0 +1,50 @@
+{
+  "source": {
+    "provider": "cc0materials",
+    "asset": "cork-bark",
+    "source": "https://cc0materials.com/materials/cork-bark",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://cc0materials.com/faq",
+    "notes": "Cork oak; download diffuse and Normal GL"
+  },
+  "downloadUrls": [
+    "https://cc0materials.com/materials/cork-bark"
+  ],
+  "archive": "cork_bark_1k_png.zip",
+  "archiveSha256": "64a820116ecaa048a6a1d0c9755bf5d031683a9d26d53d02b196a486b9bae2f5",
+  "archiveMembers": {
+    "albedo": "cork_bark_diffuse_1k.png",
+    "normal": "cork_bark_normal_1k.png"
+  },
+  "sourceNormal": "GL",
+  "originalSha256": {
+    "albedo": "c2527f365b2c77ea49f2a2e28af53344535d68e7e26527da2c35669fee8834ba",
+    "normal": "7f24dc69a4ea695c67cc4779ad74a58c4083cf83f3dcba398ec307d43163603e"
+  },
+  "sourceDimensions": {
+    "albedo": [
+      1024,
+      1024
+    ],
+    "normal": [
+      1024,
+      1024
+    ]
+  },
+  "processedSha256": {
+    "albedo": "37ec7c909ebd2923557a3fc997037019b8f37c45b96a25b1daa740a9be89902e",
+    "normal": "32e9de693b285cce5472b16fcedc466842462bad4b98cc5e823b82f7f7205764"
+  },
+  "dimensions": {
+    "albedo": [
+      512,
+      512
+    ],
+    "normal": [
+      256,
+      512
+    ]
+  },
+  "processing": "RGB PNG area resize in linear light; averaged and normalized GL normal vectors; lossless RGB8 output; no synthesized bark",
+  "archiveReadme": "Cork Bark\r\nResolution: 1K   Format: PNG\r\n\r\nMaps:\r\n  Diffuse\r\n  Normal (GL)\r\n  Normal (DX)\r\n  Roughness\r\n  Displacement (16-bit PNG)\r\n  AO\r\n  Metalness\r\n\r\nNormal (GL) is OpenGL convention (Blender, Unity). Normal (DX) is DirectX (Unreal, 3ds Max).\r\nLicense: CC0 1.0 Universal. Free for any use, no attribution required.\r\nSource: https://cc0materials.com/materials/cork-bark\r\n"
+}

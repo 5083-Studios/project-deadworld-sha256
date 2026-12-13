@@ -1,0 +1,50 @@
+{
+  "source": {
+    "provider": "manual",
+    "asset": "Plants 0006",
+    "source": "https://www.texturecan.com/details/257/",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://www.texturecan.com/terms/",
+    "archive": "https://www.texturecan.com/downloads/plants_0006/plants_0006_1k_8XvjS2.zip",
+    "notes": "Use body-only albedo and matching normal (without the isolated spines); artist-authored pre-baked PBR texture; confirm normal orientation before importing."
+  },
+  "downloadUrls": [
+    "https://www.texturecan.com/details/257/"
+  ],
+  "archive": "cactus.zip",
+  "archiveSha256": "16dffd6edabed6c280c0d0b26a6b7581439884ea2723551ee217124eaf61ad1e",
+  "archiveMembers": {
+    "albedo": "1k/body/plants_0006_color_1k.jpg",
+    "normal": "1k/body/plants_0006_normal_opengl_1k.png"
+  },
+  "sourceNormal": "GL",
+  "originalSha256": {
+    "albedo": "7bbb75533a6ba7590a57821ad4fdc8485b1bb9866c14b8a3a72f286db900a673",
+    "normal": "7a3ee69de3b97c189aae4c7881d725ec669ea78f653d1c8d5564d1b8fc96dd8d"
+  },
+  "sourceDimensions": {
+    "albedo": [
+      1024,
+      1024
+    ],
+    "normal": [
+      1024,
+      1024
+    ]
+  },
+  "processedSha256": {
+    "albedo": "dbf8e10a5c9ec5160013929fa86583d01105add15078f860a845c9f89fca2690",
+    "normal": "0ff570ac19fc9dd3365273370520dca83cd803efcad5104d533a03bab7ad3809"
+  },
+  "dimensions": {
+    "albedo": [
+      512,
+      512
+    ],
+    "normal": [
+      256,
+      512
+    ]
+  },
+  "processing": "RGB PNG area resize in linear light; averaged and normalized GL normal vectors; lossless RGB8 output; no synthesized bark"
+}

@@ -1,0 +1,49 @@
+{
+  "source": {
+    "provider": "polyhaven",
+    "asset": "pine_bark",
+    "source": "https://polyhaven.com/a/pine_bark",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "notes": "Pine plates"
+  },
+  "downloadUrls": [
+    "https://polyhaven.com/a/pine_bark"
+  ],
+  "archive": "pine_bark_1k.zip",
+  "archiveSha256": "4459970719c55a881938e18cc10956e29fa9f00b428169fcbfb833d58a6ab54f",
+  "archiveMembers": {
+    "albedo": "textures/pine_bark_diff_1k.png",
+    "normal": "textures/pine_bark_nor_gl_1k.png"
+  },
+  "sourceNormal": "GL",
+  "originalSha256": {
+    "albedo": "8496fcea72b809f95d0091fb93da74ef5944033eec33ea0b58101a9bf755f042",
+    "normal": "b20acff197ac8c49b5d888ab4bb10f8a4542823519c2a62d89bcf938d36d1143"
+  },
+  "sourceDimensions": {
+    "albedo": [
+      1024,
+      1024
+    ],
+    "normal": [
+      1024,
+      1024
+    ]
+  },
+  "processedSha256": {
+    "albedo": "0350dbd750051662a8f8469785f8b024f78d59239abf5111ebfea58e49d0e928",
+    "normal": "63a767f0e6be870b795496b212f6f2f3e31c0cfa2fd0cf9955b1752fc467397d"
+  },
+  "dimensions": {
+    "albedo": [
+      512,
+      512
+    ],
+    "normal": [
+      256,
+      512
+    ]
+  },
+  "processing": "RGB PNG area resize in linear light; averaged and normalized GL normal vectors; lossless RGB8 output; no synthesized bark"
+}

@@ -8,6 +8,18 @@ import { buildRelease, launcherFiles, releaseInventory } from '../tools/build-re
 
 const temp=await mkdtemp(join(tmpdir(),'deadworld-release-test-'));
 const root=join(temp,'source'),out=join(temp,'site');
+const barkMaterials=[
+  'dark-irregular-cracked','deep-vertical-fissures','fine-scaly',
+  'fine-vertical-fissures','green-succulent-epidermis','grey-fibrous',
+  'interlocking-ridges','large-scaly-plates','mottled-exfoliating',
+  'reddish-fibrous','reddish-papery','ringed-palm',
+  'rough-fibrous-palm','smooth-grey','smooth-lenticellate',
+  'smooth-tropical','thick-corky','white-papery'
+];
+const barkAssets=[
+  'assets/trees/bark/README.md','assets/trees/bark/sources.json',
+  ...barkMaterials.flatMap(id=>['albedo.png','normal.png','provenance.json'].map(file=>'assets/trees/bark/'+id+'/'+file))
+];
 const tileRoot='assets/terrain/global-v2/';
 const bytes=Buffer.from('tile');
 const digest=createHash('sha256').update(bytes).digest('hex');
@@ -22,7 +34,8 @@ try {
     'assets/catalogs/stars.bin','assets/catalogs/catalog-license.txt','assets/soil/soil-global.bin.gz',
     'assets/soil/soil-global.json','assets/soil/LICENSE.md','assets/textures/soil.jpg',
     'src/world-data/soil-pilot-LICENSE.md','assets/ui/main-menu.svg','assets/audio/menu-theme.mp3','assets/audio/LICENSE.md',
-    'assets/vegetation/grass-ecoregions.json']) await put(path,path);
+    'assets/vegetation/grass-ecoregions.json','assets/vegetation/tree-ecoregions.json',...barkAssets]) await put(path,path);
+  for(const path of ['src/rendering/tree-renderer.js','src/rendering/tree-geographic.js','src/rendering/tree-visibility.js','src/rendering/trees/live-bark-cache.js','src/rendering/trees/skeleton.js','src/rendering/trees/presets/north-america.js','src/world-data/tree-ecoregions.js','src/rendering/tree-graphics.js','src/rendering/grass-graphics.js','src/ui/graphics-settings.js']) await put(path,path);
   await put('launcher.html','<!doctype html><html><head></head><body>launcher</body></html>');
   for(let north=-75;north<=90;north+=15)for(let west=-180;west<=165;west+=15)
     await put(tileRoot+'etopo_2022_v1_15s_'+(north<0?'s':'n')+String(Math.abs(north)).padStart(2,'0')+
@@ -35,6 +48,8 @@ try {
     geometry_bytes:bytes.length,geometry_sha256:digest,dictionary_bytes:bytes.length,dictionary_sha256:digest}));
   await put('assets/ecosystems/deadworld-ecosystems-candidate.zip','source archive only');
   await put(tileRoot+'batch-manifest.json','staging only');
+  await put('assets/trees/bark/unused-source.zip','source archive only');
+  for(const path of ['tools/vegetation/tree-preview.html','tools/vegetation/tree-ecoregion-preview.html','tools/vegetation/tree-ecoregion-preview.js']) await put(path,'developer tool');
   await put('tests/ignore.js','not game');git('add','.');git('commit','-qm','fixture');
   const manifest=await buildRelease(root,out);
   assert.match(manifest.sourceCommit,/^[a-f0-9]{64}$/);
@@ -54,14 +69,27 @@ try {
   assert.equal(await readFile(join(out,'release-content',manifest.releaseId,'assets/ui/main-menu.svg'),'utf8'),'assets/ui/main-menu.svg');
   assert(manifest.files.some(f=>f.path==='assets/ui/main-menu.svg'));
   for(const path of ['assets/ecosystems/manifest.json','assets/ecosystems/ecosystems.bin',
-    'assets/ecosystems/catalog.json','assets/vegetation/grass-ecoregions.json']){
+    'assets/ecosystems/catalog.json','assets/vegetation/grass-ecoregions.json','assets/vegetation/tree-ecoregions.json']){
     assert(manifest.files.some(f=>f.path===path));
     assert.deepEqual(await readFile(join(out,'release-content',manifest.releaseId,path)),await readFile(join(root,path)));
     assert.throws(()=>releaseInventory(git('ls-files').toString().trim().split('\n').filter(p=>p!==path)),/Missing tracked/);
   }
+  for(const path of ['src/rendering/tree-renderer.js','src/rendering/tree-geographic.js','src/rendering/tree-visibility.js','src/rendering/trees/live-bark-cache.js','src/rendering/trees/skeleton.js','src/rendering/trees/presets/north-america.js','src/world-data/tree-ecoregions.js','src/rendering/tree-graphics.js','src/rendering/grass-graphics.js','src/ui/graphics-settings.js']){
+    assert(manifest.files.some(f=>f.path===path));
+    assert.equal(await readFile(join(out,'release-content',manifest.releaseId,path),'utf8'),path);
+  }
+  const tracked=git('ls-files','-z').toString().split('\0').filter(Boolean);
+  assert.equal(barkAssets.length,56);
+  assert.deepEqual(manifest.files.filter(f=>f.path.startsWith('assets/trees/bark/')).map(f=>f.path),[...barkAssets].sort());
+  for(const path of barkAssets){
+    const source=await readFile(join(root,path));
+    assert.deepEqual(await readFile(join(out,'release-content',manifest.releaseId,path)),source);
+    assert.deepEqual(manifest.files.find(f=>f.path===path),{path,bytes:source.length,sha256:createHash('sha256').update(source).digest('hex')});
+    assert.throws(()=>releaseInventory(tracked.filter(p=>p!==path)),/Missing tracked release dependency/);
+  }
   assert(!manifest.files.some(f=>f.path.endsWith('.zip')));
   assert.equal(manifest.files.filter(f=>f.path.endsWith('_surface.bin')).length,288);
-  assert(!manifest.files.some(f=>f.path.includes('batch-manifest')||f.path.startsWith('tests/')||
+  assert(!manifest.files.some(f=>f.path.includes('batch-manifest')||f.path.startsWith('tests/')||f.path.startsWith('tools/')||
     f.path==='release-storage-worker.js'||f.path==='src/runtime/release-entry.js'));
   const second=await buildRelease(root,join(temp,'repeat'));
   assert.equal(second.releaseId,manifest.releaseId);

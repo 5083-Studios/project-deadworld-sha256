@@ -66,3 +66,18 @@ The accepted [architecture baseline](docs/architecture/README.md) defines produc
 ## Soil visual pilot
 
 See [global soil atlas pilot](docs/systems/soil-global-pilot.md) for the offline full-world atlas, build instructions and verification limitations. [Soil visual pilot](docs/systems/soil-visual-pilot.md) documents the original ten city test coordinates and the material catalog. The global atlas replaces the city-only coverage when installed; both files are included on the review branch.
+
+## Worldwide tree rendering
+
+Trees render alongside grass in the WebGL game after Play, when local terrain and soil data are ready. Placement uses the local ECO1 recipes, including treeless profiles, mixed ecotones, seasonal phenology and the existing Graphics tree quality, range, density and progressive distance-thinning options. Canvas remains tree-free. See [global live tree rendering](docs/systems/tree-global-rendering.md) for constraints, calibration and verification history.
+
+For a matched development comparison, open `http://localhost:8000/?debug=1&treePerf=1&xrPerf=1`; append `&trees=0` to disable trees for the comparison. Montréal (`45.50170, -73.56730`) and Amazonia (`-3, -60`) are useful contrasting test sites. For packaged tests see [worldwide tree release tests](tools/README-release.md#worldwide-tree-rendering-release-tests-44-45-46).
+
+### Standalone tree inspection tools
+
+Serve the repository root over HTTP. These development tools remain in the repository, not in the gameplay release inventory:
+
+- [Tree preset viewer](tools/vegetation/tree-preview.html) — inspect individual procedural trees, skeletons, foliage, bark and seasonal appearance at `http://localhost:8000/tools/vegetation/tree-preview.html`.
+- [Tree placement viewer](tools/vegetation/tree-ecoregion-preview.html) — inspect seeded ecoregion patches, species distribution, density, size classes and phenology; walk/orbit the low-LOD stand at `http://localhost:8000/tools/vegetation/tree-ecoregion-preview.html`.
+
+See [tree system development history](docs/systems/tree-skeleton-pilot.md) for the original pilot and tooling specifications.

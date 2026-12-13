@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Deadworld — Tree ecoregion preview</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#171d20;color:#e6eae4;font:15px system-ui,sans-serif}main{display:grid;grid-template-columns:minmax(290px,340px) 1fr;gap:16px;padding:16px}h1{font-size:20px;margin:0 0 12px}h2{font-size:15px;margin:14px 0 8px}label{display:block;margin:8px 0 2px}input,select,button,textarea{font:inherit;color:inherit;background:#263136;border:1px solid #53636a;border-radius:4px;padding:5px}input[type=range]{width:100%;padding:0}input[type=number],select{width:100%}button{cursor:pointer;margin:4px 4px 4px 0}textarea{width:100%;min-height:170px;font:12px monospace}canvas{width:100%;display:block;background:#b1c6d5;border-radius:6px;touch-action:none}#map{aspect-ratio:1;max-height:600px;object-fit:contain;background:#27352e}#scene{height:min(54vh,580px);min-height:300px}section{min-width:0}p,small{color:#b6c4c0;line-height:1.4}#status{white-space:pre-wrap}#error{color:#ffb3a8;white-space:pre-wrap}.legend{display:flex;flex-wrap:wrap;gap:6px 14px}.legend span{font-size:13px}i{display:inline-block;width:10px;height:10px;margin-right:5px;border-radius:50%}details{margin-top:10px} @media(max-width:800px){main{grid-template-columns:1fr}}
+</style>
+<main><aside><h1>Tree ecoregion preview</h1>
+<p>Local metric pilot. Real tree skeletons and optimized foliage cards; provisional ecosystem data.</p>
+<label for="eco">Ecoregion</label><select id="eco"></select>
+<label for="seed">World seed (uint32)</label><input id="seed" type="number" min="0" max="4294967295" value="42">
+<label for="extent">Overview width (m)</label><select id="extent"><option>100</option><option selected>200</option><option>400</option></select>
+<h2>Woodland patches</h2><div id="wood"></div>
+<h2>Within-patch trees</h2><div id="stand"></div>
+<h2>Species and phenology</h2><div id="species"></div>
+<label for="phase">Annual phase (Jan 1 = 0; 3D updates on release)</label><input id="phase" type="range" min="0" max="1" step=".005" value=".55"><output id="date"></output>
+<details><summary>Edit complete profile (JSON)</summary><textarea id="json" aria-label="Profile JSON"></textarea><button id="apply">Apply JSON</button><button id="export">Export profile JSON</button></details>
+<button id="reset">Restore profile</button><button id="regen">Regenerate</button><p id="error" role="alert"></p>
+</aside><section>
+<h2>Overhead distribution</h2><canvas id="map" width="640" height="640"></canvas>
+<p>Click the map to move the 3D inspection area. Green ground = woodland patch; dots = individual trees (seasonal colors); legend shows observed composition; white square = 3D inspection window.</p><div id="legend" class="legend"></div>
+<h2>3D stand inspection</h2><button id="mode">Switch to overhead orbit</button><button id="left">Turn left</button><button id="right">Turn right</button><button id="forward">Walk forward</button><button id="back">Walk back</button>
+<canvas id="scene"></canvas><p>Drag to rotate; wheel to zoom (orbit) or walk (ground). Eye height 1.75 m. Flat ground, three representative morphology sizes per species and diagnostic bark tint; no live terrain or collisions.</p><p id="status" role="status"></p>
+</section></main><script type="module" src="./tree-ecoregion-preview.js"></script></html>

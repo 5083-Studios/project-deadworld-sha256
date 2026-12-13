@@ -1,0 +1,49 @@
+{
+  "source": {
+    "provider": "polyhaven",
+    "asset": "bark_platanus",
+    "source": "https://polyhaven.com/a/bark_platanus",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "notes": "Plane tree"
+  },
+  "downloadUrls": [
+    "https://polyhaven.com/a/bark_platanus"
+  ],
+  "archive": "bark_platanus_1k.zip",
+  "archiveSha256": "5f1a8a44b8099084850514ab982a5c60be248121b60f4e4fb117295afe6fa56c",
+  "archiveMembers": {
+    "albedo": "textures/bark_platanus_diff_1k.png",
+    "normal": "textures/bark_platanus_nor_gl_1k.png"
+  },
+  "sourceNormal": "GL",
+  "originalSha256": {
+    "albedo": "127a69262198bf88943bd2260d3417a307cd962c4db1515b001b0f17f29b73ff",
+    "normal": "fb0a69f2ee1563813a647207a234a312ccadcbcffe44d431105b298fa844d4d0"
+  },
+  "sourceDimensions": {
+    "albedo": [
+      1024,
+      1024
+    ],
+    "normal": [
+      1024,
+      1024
+    ]
+  },
+  "processedSha256": {
+    "albedo": "ad08e54d6314f62ed14fee97b9c27a3ee03b730ead97e307f59e6adbe44851be",
+    "normal": "fa083339715aa065c968eecc3fd9a93c22d7754c774155d7ec019fb56e301726"
+  },
+  "dimensions": {
+    "albedo": [
+      512,
+      512
+    ],
+    "normal": [
+      256,
+      512
+    ]
+  },
+  "processing": "RGB PNG area resize in linear light; averaged and normalized GL normal vectors; lossless RGB8 output; no synthesized bark"
+}

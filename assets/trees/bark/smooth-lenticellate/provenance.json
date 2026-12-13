@@ -1,0 +1,49 @@
+{
+  "source": {
+    "provider": "polyhaven",
+    "asset": "sakura_bark",
+    "source": "https://polyhaven.com/a/sakura_bark",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "notes": "Cherry-like bark"
+  },
+  "downloadUrls": [
+    "https://polyhaven.com/a/sakura_bark"
+  ],
+  "archive": "sakura_bark_1k.zip",
+  "archiveSha256": "a381e04de9f9c88966809e4ba429c024e36a708d50fb61f39917900a943599b2",
+  "archiveMembers": {
+    "albedo": "textures/sakura_bark_diff_1k.png",
+    "normal": "textures/sakura_bark_nor_gl_1k.png"
+  },
+  "sourceNormal": "GL",
+  "originalSha256": {
+    "albedo": "9de3cec99e516d08458edef71ee505e64be33d4422fbc371dc1fe7bd63c60e84",
+    "normal": "7c9ed1d4ca99874c1a8e7b53639debfa581a863f7851b147967b2ffe9acf5741"
+  },
+  "sourceDimensions": {
+    "albedo": [
+      1024,
+      1024
+    ],
+    "normal": [
+      1024,
+      1024
+    ]
+  },
+  "processedSha256": {
+    "albedo": "33efba0a779d5780670e5f973e93165904b516898456a9ae54a81b3d3f466986",
+    "normal": "107ed1de4fbc8bb31044150f68f21c1a82d1f27ecb2bc28096dc810f40607370"
+  },
+  "dimensions": {
+    "albedo": [
+      512,
+      512
+    ],
+    "normal": [
+      256,
+      512
+    ]
+  },
+  "processing": "RGB PNG area resize in linear light; averaged and normalized GL normal vectors; lossless RGB8 output; no synthesized bark"
+}

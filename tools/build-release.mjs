@@ -12,14 +12,29 @@ export const launcherFiles=[
   'src/persistence/release-storage.js','src/persistence/sha256.js',
   'src/ui/branding.js','src/ui/release-loading.js'
 ];
+// Live tree material library: explicit complete pairs and CC0 provenance (#44).
+const barkMaterials=[
+  'dark-irregular-cracked','deep-vertical-fissures','fine-scaly',
+  'fine-vertical-fissures','green-succulent-epidermis','grey-fibrous',
+  'interlocking-ridges','large-scaly-plates','mottled-exfoliating',
+  'reddish-fibrous','reddish-papery','ringed-palm',
+  'rough-fibrous-palm','smooth-grey','smooth-lenticellate',
+  'smooth-tropical','thick-corky','white-papery'
+];
+const barkAssets=[
+  'assets/trees/bark/README.md','assets/trees/bark/sources.json',
+  ...barkMaterials.flatMap(id=>['albedo.png','normal.png','provenance.json'].map(file=>'assets/trees/bark/'+id+'/'+file))
+];
 const requiredAssets=[
+  ...barkAssets,
   'assets/catalogs/stars.bin','assets/catalogs/catalog-license.txt',
   'assets/soil/soil-global.bin.gz','assets/soil/soil-global.json','assets/soil/LICENSE.md',
   'assets/textures/soil.jpg','assets/terrain/global-v2/index-v1.json',
   'src/world-data/soil-pilot-LICENSE.md','assets/ui/main-menu.svg',
   'assets/audio/menu-theme.mp3','assets/audio/LICENSE.md',
   'assets/ecosystems/manifest.json','assets/ecosystems/ecosystems.bin','assets/ecosystems/catalog.json',
-  'assets/vegetation/grass-ecoregions.json'
+  'assets/vegetation/grass-ecoregions.json',
+  'assets/vegetation/tree-ecoregions.json'
 ];
 const tilePrefix='assets/terrain/global-v2/';
 

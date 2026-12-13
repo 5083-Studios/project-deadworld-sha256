@@ -1,0 +1,49 @@
+{
+  "source": {
+    "provider": "polyhaven",
+    "asset": "bark_brown_02",
+    "source": "https://polyhaven.com/a/bark_brown_02",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "notes": "Rugged ridged proxy"
+  },
+  "downloadUrls": [
+    "https://polyhaven.com/a/bark_brown_02"
+  ],
+  "archive": "bark_brown_02_1k.zip",
+  "archiveSha256": "e34aaae3d67a4772af6ae914541050b0455a3bb535be881ba1d368b14b8fc62a",
+  "archiveMembers": {
+    "albedo": "textures/bark_brown_02_diff_1k.png",
+    "normal": "textures/bark_brown_02_nor_gl_1k.png"
+  },
+  "sourceNormal": "GL",
+  "originalSha256": {
+    "albedo": "22144dbe0e9f1cfd44de3f3c8311c898fe672f087c1e81a18baab77476dc046f",
+    "normal": "45c632c61b642759ee935a4300b71aa1e6097d2b2d8aae42376c4661ecc518eb"
+  },
+  "sourceDimensions": {
+    "albedo": [
+      1024,
+      1024
+    ],
+    "normal": [
+      1024,
+      1024
+    ]
+  },
+  "processedSha256": {
+    "albedo": "e1c2e20e67c272b23c5032b269a7c7ac8cf14419ad9d948d4cd6c75aa9ce1d2f",
+    "normal": "d02e08046730bd72b01711b722cb056ed1696ecef6022a0229019b1eafac0f47"
+  },
+  "dimensions": {
+    "albedo": [
+      512,
+      512
+    ],
+    "normal": [
+      256,
+      512
+    ]
+  },
+  "processing": "RGB PNG area resize in linear light; averaged and normalized GL normal vectors; lossless RGB8 output; no synthesized bark"
+}

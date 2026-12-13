@@ -7,6 +7,7 @@ import { buildSoilPattern, PATTERN_SIZE } from './soil-pattern.js';
 import { createTerrainLookup } from '../world-data/terrain-lookup.js';
 import {createTerrainMeshRenderer,makeGeometrySources} from './terrain-mesh-renderer.js';
 import {createGrassRenderer} from './grass-renderer.js';
+import {createTreeRenderer} from './tree-renderer.js';
 
 const backgroundVert = `
   attribute vec2 aPos;
@@ -103,6 +104,8 @@ export function createRenderer(gl,getConfiguration=()=>null){
     gl.bindBuffer(gl.ARRAY_BUFFER,catalog);gl.bufferData(gl.ARRAY_BUFFER,bytes,gl.STATIC_DRAW);count=bytes.byteLength/20;
   }).catch(console.error);
   const grass=createGrassRenderer(gl,program);
+  const query=new URLSearchParams(globalThis.location?.search??'');
+  const trees=createTreeRenderer(gl,program,{enabled:query.get('trees')!=='0',diagnostics:query.get('xrPerf')==='1'||query.get('treePerf')==='1'});
   let geometry=null,background=null,preview=null,programsAttempted=false,prepared=null,lastMode=null;
   function uploadSoil(region){
     bind(0,mapTexture);
@@ -139,6 +142,7 @@ export function createRenderer(gl,getConfiguration=()=>null){
     if(label!==lastMode){console.info('Surface geometry:',label,mesh.error??'');lastMode=label;}
     prepared={frame,terrain,region,sky,lighting,blendField,mesh,ready,status};
     grass.prepare(prepared);
+    trees.prepare(prepared);
     return status;
   }
   function render({projection,transform,lat,lon,date,east,north,height,geometryFrame,geometryEye}){
@@ -215,13 +219,14 @@ export function createRenderer(gl,getConfiguration=()=>null){
     if(meshReady){
       bind(0,mapTexture);bind(1,colorTexture);bind(2,recipeTexture);bind(3,patternTexture);gl.activeTexture(gl.TEXTURE0);
       geometry.draw(snapshot,geometryEye);
+      trees.draw(snapshot,geometryEye);
       grass.draw(snapshot,geometryEye);
     }
     gl.disable(gl.DEPTH_TEST);gl.depthMask(true);
   }
   render.prepareGeometryFrame=prepareGeometryFrame;
   // Runtime supplies verified data after game activation; null releases grass resources.
-  render.setVegetationData=data=>{grass.setData(data);prepared=null;};
-  render.disposeVegetation=()=>{grass.dispose();prepared=null;};
+  render.setVegetationData=data=>{grass.setData(data);trees.setData(data);prepared=null;};
+  render.disposeVegetation=()=>{grass.dispose();trees.dispose();prepared=null;};
   return render;
 };

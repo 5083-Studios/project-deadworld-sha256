@@ -1,0 +1,181 @@
+# Sub-Saharan African tree catalog — partial research checkpoint
+
+53 new visual identities; 149 global. No population, placement, density or phenology changes. Existing Ceiba pentandra, Rhizophora mangle and Avicennia germinans are not duplicated. No copied photographs or new assets. All dimensions are provisional visual parameters, not verified botanical measurements unless separately documented.
+
+## Coverage audit (not species assignments)
+
+116 Afrotropic entries; exclude mainland Arabian entries 56, 59, 107, 108, 109; retain Socotra and cross-shore Red Sea mangroves for review. The 111 entries below are a research checklist only; all have NOT been individually investigated. Treeless islands, deserts, pans and alpine zones require explicit review. Further work includes Sahel and Horn, humid and swamp forest, Madagascar canopy, Comoros, Bioko, São Tomé, Aldabra, Ascension and other island floras, and Afroalpine giant forms. No code reads this checklist.
+
+- 1: Albertine Rift montane forests
+- 2: Cameroon Highlands forests
+- 3: Central Congolian lowland forests
+- 4: Comoros forests
+- 5: Congolian coastal forests
+- 6: Cross-Niger transition forests
+- 7: Cross-Sanaga-Bioko coastal forests
+- 8: East African montane forests
+- 9: Eastern Arc forests
+- 10: Eastern Congolian swamp forests
+- 11: Eastern Guinean forests
+- 12: Ethiopian montane forests
+- 13: Granitic Seychelles forests
+- 14: Guinean montane forests
+- 15: Knysna-Amatole montane forests
+- 16: Kwazulu Natal-Cape coastal forests
+- 17: Madagascar humid forests
+- 18: Madagascar subhumid forests
+- 19: Maputaland coastal forests and woodlands
+- 20: Mascarene forests
+- 21: Mount Cameroon and Bioko montane forests
+- 22: Niger Delta swamp forests
+- 23: Nigerian lowland forests
+- 24: Northeast Congolian lowland forests
+- 25: Northern Swahili coastal forests
+- 26: Northwest Congolian lowland forests
+- 27: São Tomé, Príncipe, and Annobón forests
+- 28: Southern Swahili coastal forests and woodlands
+- 29: Western Congolian swamp forests
+- 30: Western Guinean lowland forests
+- 31: Cape Verde Islands dry forests
+- 32: Madagascar dry deciduous forests
+- 33: Zambezian evergreen dry forests
+- 34: Angolan mopane woodlands
+- 35: Angolan scarp savanna and woodlands
+- 36: Angolan wet miombo woodlands
+- 37: Ascension scrub and grasslands
+- 38: Central bushveld
+- 39: Central Zambezian wet miombo woodlands
+- 40: Drakensberg Escarpment savanna and thicket
+- 41: Drakensberg grasslands
+- 42: Dry miombo woodlands
+- 43: East Sudanian savanna
+- 44: Guinean forest-savanna
+- 45: Horn of Africa xeric bushlands
+- 46: Itigi-Sumbu thicket
+- 47: Kalahari Acacia woodlands
+- 48: Limpopo lowveld
+- 49: Mandara Plateau woodlands
+- 50: Masai xeric grasslands and shrublands
+- 51: Northern Acacia-Commiphora bushlands and thickets
+- 52: Northern Congolian Forest-Savanna
+- 53: Sahelian Acacia savanna
+- 54: Serengeti volcanic grasslands
+- 55: Somali Acacia-Commiphora bushlands and thickets
+- 57: Southern Acacia-Commiphora bushlands and thickets
+- 58: Southern Congolian forest-savanna
+- 60: St. Helena scrub and woodlands
+- 61: Victoria Basin forest-savanna
+- 62: West Sudanian savanna
+- 63: Western Congolian forest-savanna
+- 64: Zambezian Baikiaea woodlands
+- 65: Zambezian mopane woodlands
+- 66: Zambezian-Limpopo mixed woodlands
+- 67: Amsterdam-Saint Paul Islands temperate grasslands
+- 68: Tristan Da Cunha-Gough Islands shrub and grasslands
+- 69: East African halophytics
+- 70: Etosha Pan halophytics
+- 71: Inner Niger Delta flooded savanna
+- 72: Lake Chad flooded savanna
+- 73: Makgadikgadi halophytics
+- 74: Sudd flooded grasslands
+- 75: Zambezian coastal flooded savanna
+- 76: Zambezian flooded grasslands
+- 77: Angolan montane forest-grassland
+- 78: East African montane moorlands
+- 79: Ethiopian montane grasslands and woodlands
+- 80: Ethiopian montane moorlands
+- 81: Highveld grasslands
+- 82: Jos Plateau forest-grassland
+- 83: Madagascar ericoid thickets
+- 84: Mulanje Montane forest-grassland
+- 85: Nyanga-Chimanimani Montane forest-grassland
+- 86: Rwenzori-Virunga montane moorlands
+- 87: Southern Rift Montane forest-grassland
+- 88: Albany thickets
+- 89: Fynbos shrubland
+- 90: Renosterveld shrubland
+- 91: Aldabra Island xeric scrub
+- 92: Djibouti xeric shrublands
+- 93: Eritrean coastal desert
+- 94: Gariep Karoo
+- 95: Hobyo grasslands and shrublands
+- 96: Ile Europa and Bassas da India xeric scrub
+- 97: Kalahari xeric savanna
+- 98: Kaokoveld desert
+- 99: Madagascar spiny thickets
+- 100: Madagascar succulent woodlands
+- 101: Nama Karoo shrublands
+- 102: Namaqualand-Richtersveld steppe
+- 103: Namib Desert
+- 104: Namibian savanna woodlands
+- 105: Socotra Island xeric shrublands
+- 106: Somali montane xeric woodlands
+- 110: Succulent Karoo xeric shrublands
+- 111: Central African mangroves
+- 112: East African mangroves
+- 113: Guinean mangroves
+- 114: Madagascar mangroves
+- 115: Red Sea mangroves
+- 116: Southern Africa mangroves
+
+## Research evidence and limitations
+
+Photo inspection partial; no claim of fully verified morphology. Regional sources may establish habitat rather than dimensions. Kew query links are pending lookups, not verified descriptions. Existing generator cannot reproduce branching palms, planar traveler palm, true stilt roots, bottle swelling, exact fork order or spines. No new geometry contract.
+
+- **Adansonia digitata** (provisional-regional-calibration): Massive trunk, heavy spreading forks and sparse foliage. Reference photograph inspected; browser preview pending. Reference: https://pza.sanbi.org/adansonia-digitata; photo: https://pic2.club/40048-derevo-baobab-kartinki-71-foto.html
+- **Adansonia grandidieri** (provisional-regional-calibration): Tall cylindrical bole and flattened high crown; Morondava-like adults. Reference photograph inspected; browser preview pending. Reference: https://www.sciencedirect.com/science/article/pii/S0168583X15004127; photo: https://www.techno-science.net/glossaire-definition/Adansonia.html
+- **Adansonia rubrostipa** (provisional-description-calibration): Short copper-colored bottle trunk; mid-stem bulge not supported. Individual photograph and dimensions still need verification. Reference: https://www.malvaceae.info/Genera/Adansonia/Adansonia.php
+- **Adansonia za** (provisional-description-calibration): Variable swollen trunk and irregular crown. Individual photograph and dimensions still need verification. Reference: https://nph.onlinelibrary.wiley.com/doi/full/10.1111/j.1469-8137.2005.01618.x
+- **Vachellia tortilis** (provisional-regional-calibration): Flattened spreading crown, open forks and fine foliage. Reference photograph inspected; browser preview pending. Reference: https://pza.sanbi.org/vachellia-tortilis; photo: https://www.inaturalist.org/taxa/489563-Vachellia-tortilis
+- **Vachellia erioloba** (provisional-description-calibration): Heavy angular branches and broad rounded crown. Individual photograph and dimensions still need verification. Reference: https://pza.sanbi.org/vachellia-erioloba
+- **Vachellia xanthophloea** (provisional-description-calibration): Tall open crown and yellow-green bark approximated by green material. Individual photograph and dimensions still need verification. Reference: https://pza.sanbi.org/vachellia-xanthophloea
+- **Senegalia mellifera** (provisional-description-calibration): Low tangled crown; thorns omitted. Individual photograph and dimensions still need verification. Reference: https://pza.sanbi.org/senegalia-mellifera-subsp-detinens
+- **Brachystegia spiciformis** (provisional-regional-calibration): Broad irregular flattened crown, ascending branches and scaly bole. Reference photograph inspected; browser preview pending. Reference: https://apps.worldagroforestry.org/treedb2/speciesprofile.php?Spid=365; photo: https://www.malawiflora.com/speciesdata/image-display.php?image_id=5&species_id=126660
+- **Brachystegia boehmii** (provisional-description-calibration): Dry miombo tree with fine divided foliage. Individual photograph and dimensions still need verification. Reference: https://vecea.vegetationmap4africa.org/docs/Wm.html
+- **Julbernardia globiflora** (provisional-description-calibration): Dry miombo rounded crown. Individual photograph and dimensions still need verification. Reference: https://vecea.vegetationmap4africa.org/docs/Wm.html
+- **Colophospermum mopane** (provisional-regional-calibration): Upright dense crown, rough bark; butterfly leaf approximated by palmate geometry, which generates at least three leaflets. Reference photograph inspected; browser preview pending. Reference: https://pza.sanbi.org/colophospermum-mopane; photo: https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A486795-1
+- **Baikiaea plurijuga** (provisional-description-calibration): Sand woodland canopy, broad rounded crown. Individual photograph and dimensions still need verification. Reference: https://www.fao.org/4/j0628e/J0628E67.htm
+- **Isoberlinia doka** (provisional-description-calibration): Dominant Sudanian woodland tree, broad crown. Individual photograph and dimensions still need verification. Reference: https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A500988-1/general-information
+- **Pterocarpus angolensis** (provisional-description-calibration): Open rounded miombo crown and coarse bark. Individual photograph and dimensions still need verification. Reference: https://vecea.vegetationmap4africa.org/docs/Wm.html
+- **Sclerocarya birrea** (provisional-description-calibration): Spreading rounded crown and mottled grey bark. Individual photograph and dimensions still need verification. Reference: https://pza.sanbi.org/sclerocarya-birrea
+- **Kigelia africana** (provisional-description-calibration): Wide riverine crown; fruits omitted. Individual photograph and dimensions still need verification. Reference: https://pza.sanbi.org/kigelia-africana
+- **Vitellaria paradoxa** (candidate-reference-review-pending): Dense domed parkland tree; individual source lookup pending. Individual photograph and dimensions still need verification. Reference: https://powo.science.kew.org/results?q=Vitellaria%20paradoxa
+- **Parkia biglobosa** (candidate-reference-review-pending): Broad tier-like crown and feathery leaves; individual source lookup pending. Individual photograph and dimensions still need verification. Reference: https://powo.science.kew.org/results?q=Parkia%20biglobosa
+- **Faidherbia albida** (candidate-reference-review-pending): Tall open Sahelian crown; reverse phenology not configured. Individual photograph and dimensions still need verification. Reference: https://powo.science.kew.org/results?q=Faidherbia%20albida
+- **Commiphora africana** (candidate-reference-review-pending): Small irregular dry bushland tree; individual source lookup pending. Individual photograph and dimensions still need verification. Reference: https://powo.science.kew.org/results?q=Commiphora%20africana
+- **Gilbertiodendron dewevrei** (provisional-regional-calibration): Tall humid canopy; photo shows bole and understorey, crown inferred. Reference photograph inspected; browser preview pending. Reference: https://plantuse.plantnet.org/en/Gilbertiodendron_dewevrei_%28PROTA%29; photo: https://nachrichten.idw-online.de/2016/09/06/the-mystery-of-monodominance-how-natural-monocultures-evolve-in-the-rainforest
+- **Milicia excelsa** (provisional-description-calibration): High spreading crown, substantial straight bole. Individual photograph and dimensions still need verification. Reference: https://plantuse.plantnet.org/en/Milicia_excelsa_%28PROTA%29
+- **Entandrophragma cylindricum** (provisional-description-calibration): Tall straight emergent, high compact crown; species-level research pending. Individual photograph and dimensions still need verification. Reference: https://www.fao.org/4/ad909e/ad909e03.htm
+- **Terminalia superba** (provisional-description-calibration): Tall bole with layered horizontal branches; species-level research pending. Individual photograph and dimensions still need verification. Reference: https://www.fao.org/4/ad909e/ad909e03.htm
+- **Aucoumea klaineana** (provisional-description-calibration): Atlantic equatorial forest tree; rounded high crown. Individual photograph and dimensions still need verification. Reference: https://www.fao.org/4/ad909e/ad909e03.htm
+- **Uapaca guineensis** (provisional-description-calibration): Humid forest and swamp tree; aerial roots omitted. Individual photograph and dimensions still need verification. Reference: https://www.fao.org/4/ad909e/ad909e03.htm
+- **Juniperus procera** (provisional-regional-calibration): Tall fibrous bole and irregular mature spreading crown. Reference photograph inspected; browser preview pending. Reference: https://pmc.ncbi.nlm.nih.gov/articles/PMC6157669/; photo: https://www.beyondforest.org/post/the-juniperus-procera-aka-mutarakwa-aka-the-african-pencil-cedar
+- **Podocarpus latifolius** (provisional-description-calibration): Dense evergreen elongated leaves. Individual photograph and dimensions still need verification. Reference: https://pza.sanbi.org/podocarpus-latifolius
+- **Afrocarpus falcatus** (provisional-description-calibration): Taller yellowwood with higher crown. Individual photograph and dimensions still need verification. Reference: https://pza.sanbi.org/afrocarpus-falcatus
+- **Hagenia abyssinica** (provisional-description-calibration): Montane spreading tree with large divided leaves. Individual photograph and dimensions still need verification. Reference: https://pmc.ncbi.nlm.nih.gov/articles/PMC6157669/
+- **Olea capensis** (provisional-description-calibration): Evergreen compact forest canopy; species-level review pending. Individual photograph and dimensions still need verification. Reference: https://pmc.ncbi.nlm.nih.gov/articles/PMC6157669/
+- **Euphorbia ingens** (provisional-regional-calibration): Photosynthetic upright arms; woody lower bole cannot have separate material. Reference photograph inspected; browser preview pending. Reference: https://pza.sanbi.org/euphorbia-ingens; photo: https://travel2unlimited.com/angola-kissama-np-flora-landscapes/
+- **Aloidendron dichotomum** (provisional-regional-calibration): Upright forks and terminal star rosettes; socket placement approximate. Reference photograph inspected; browser preview pending. Reference: https://pza.sanbi.org/aloidendron-dichotomum; photo: https://www.mauritius-images.com/en/asset/ME-PI-13980773_mauritius_images_image_number_14108591_quiver-trees-aloidendron-dichotomum-in-quiver-tree-forest-gariganus-farm-near-keetmanshoop-namibia
+- **Aloidendron barberae** (provisional-description-calibration): Larger tree aloe with smooth trunk and thicker branches. Individual photograph and dimensions still need verification. Reference: https://pza.sanbi.org/aloidendron
+- **Alluaudia procera** (provisional-description-calibration): Narrow upright spiny stems with small leaves; spines omitted. Individual photograph and dimensions still need verification. Reference: https://www.terrestrial-biozones.net/PaleotropicEcosystems/Southern-SouthwesternMadagascanEcosystems.html
+- **Borassus aethiopum** (provisional-regional-calibration): Tall solitary shaft and large fan crown; stem swelling not supported. Reference photograph inspected; browser preview pending. Reference: https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A664869-1/general-information; photo: https://www.palmtalk.org/forum/topic/66605-african-fan-palm-borassus-aethiopum/
+- **Elaeis guineensis** (provisional-description-calibration): Dense broad feather crown and persistent rough leaf bases. Individual photograph and dimensions still need verification. Reference: https://maps.vegetationmap4africa.org/docs/P.html
+- **Phoenix reclinata** (provisional-description-calibration): Slender leaning stems; only individual stem represented, not clump. Individual photograph and dimensions still need verification. Reference: https://maps.vegetationmap4africa.org/docs/P.html
+- **Raphia farinifera** (provisional-description-calibration): Huge feather leaves; existing 8m limit truncates larger natural leaves. Individual photograph and dimensions still need verification. Reference: https://maps.vegetationmap4africa.org/docs/P.html
+- **Lodoicea maldivica** (provisional-regional-calibration): Broad drooping fans; photo is shorter specimen; adult height from description. Reference photograph inspected; browser preview pending. Reference: https://www.sif.sc/vdm; photo: https://projectpalm.net/species/lodoicea-maldivica
+- **Dictyosperma album** (provisional-description-calibration): Slender Mascarene feather palm, crownshaft not modeled. Individual photograph and dimensions still need verification. Reference: https://ecoxplore.org/ecoregions/mascarene-forests/
+- **Rhizophora mucronata** (provisional-description-calibration): Glossy thick leaves and spreading crown; stilt roots absent. Individual photograph and dimensions still need verification. Reference: https://pza.sanbi.org/rhizophora-mucronata
+- **Avicennia marina** (provisional-description-calibration): Low grey-green crown; pneumatophores absent. Individual photograph and dimensions still need verification. Reference: https://www.mdpi.com/1999-4907/5/1/177
+- **Sonneratia alba** (provisional-description-calibration): Low coastal crown; root geometry absent. Individual photograph and dimensions still need verification. Reference: https://www.mdpi.com/1999-4907/5/1/177
+- **Commidendrum robustum** (provisional-description-calibration): Low irregular island tree. Individual photograph and dimensions still need verification. Reference: https://sthelena.se/index/flora-2/
+- **Dracaena caboverdeana** (provisional-description-calibration): Repeated branching and sword leaves; actual fork order approximate. Individual photograph and dimensions still need verification. Reference: https://powo.science.kew.org/taxon/77215547-1
+- **Diospyros tessellaria** (provisional-description-calibration): Dark evergreen island forest tree. Individual photograph and dimensions still need verification. Reference: https://ecoxplore.org/ecoregions/mascarene-forests/
+- **Calophyllum inophyllum** (provisional-description-calibration): Broad dense coastal crown and glossy leaves. Individual photograph and dimensions still need verification. Reference: https://www.fao.org/4/ad909e/ad909e03.htm
+- **Symphonia globulifera** (provisional-description-calibration): Wet forest identity also native to tropical America; root details omitted. Individual photograph and dimensions still need verification. Reference: https://stage.oneearth.org/ecoregions/madagascar-humid-forests/
+- **Leucadendron argenteum** (provisional-description-calibration): Silvery fynbos tree; species-level reference pending. Individual photograph and dimensions still need verification. Reference: https://pza.sanbi.org/leucadendron-rubrum
+- **Protea nitida** (candidate-reference-review-pending): Low crooked fynbos tree with cork and grey leaves. Individual photograph and dimensions still need verification. Reference: https://powo.science.kew.org/results?q=Protea%20nitida
+- **Portulacaria afra** (candidate-reference-review-pending): Larger arborescent thicket form, not groundcover. Individual photograph and dimensions still need verification. Reference: https://powo.science.kew.org/results?q=Portulacaria%20afra
+
+## Verification
+
+Existing all-preset six-seed/four-LOD assertions and added African regressions passed in isolated JavaScript using current source. Native Node, HTTP browser smoke, rendered silhouettes and XR remain untested. Preview import map uses common revision 20261213-africa-1.

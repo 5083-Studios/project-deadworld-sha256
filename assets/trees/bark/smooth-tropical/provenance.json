@@ -1,0 +1,49 @@
+{
+  "source": {
+    "provider": "polyhaven",
+    "asset": "fever_tree_bark",
+    "source": "https://polyhaven.com/a/fever_tree_bark",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "notes": "Smooth tropical/subtropical proxy"
+  },
+  "downloadUrls": [
+    "https://polyhaven.com/a/fever_tree_bark"
+  ],
+  "archive": "fever_tree_bark_1k.zip",
+  "archiveSha256": "6118bc8bb485176f11ecf71a96a3b910e334bb4184b9395dc42522aade2b1ce5",
+  "archiveMembers": {
+    "albedo": "textures/fever_tree_bark_diff_1k.png",
+    "normal": "textures/fever_tree_bark_nor_gl_1k.png"
+  },
+  "sourceNormal": "GL",
+  "originalSha256": {
+    "albedo": "51cf3e377fb6c759b0c4d0de641990c2d3009ec2fc68c680115a7b27286a55e6",
+    "normal": "79c1fad1816b39e84c887a413640774ef1d19b7533cbe0af39e0efdb15eab668"
+  },
+  "sourceDimensions": {
+    "albedo": [
+      1024,
+      1024
+    ],
+    "normal": [
+      1024,
+      1024
+    ]
+  },
+  "processedSha256": {
+    "albedo": "2debfdf2d8bef8bebd1a82577aba69756c7aee371468324d5d661e293ec72802",
+    "normal": "7c6e70cf099d6afed7bb970d3b611a7962952fc3322fa591fae14fe9cb2afcfd"
+  },
+  "dimensions": {
+    "albedo": [
+      512,
+      512
+    ],
+    "normal": [
+      256,
+      512
+    ]
+  },
+  "processing": "RGB PNG area resize in linear light; averaged and normalized GL normal vectors; lossless RGB8 output; no synthesized bark"
+}

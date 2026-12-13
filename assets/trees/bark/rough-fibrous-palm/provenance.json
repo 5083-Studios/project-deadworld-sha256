@@ -1,0 +1,49 @@
+{
+  "source": {
+    "provider": "polyhaven",
+    "asset": "palm_bark",
+    "source": "https://polyhaven.com/a/palm_bark",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "notes": "Rough palm"
+  },
+  "downloadUrls": [
+    "https://polyhaven.com/a/palm_bark"
+  ],
+  "archive": "palm_bark_1k.zip",
+  "archiveSha256": "e485e4fcc69d07ad1896de264cff70663b2de9b17e5236dd89b4eeab22e15726",
+  "archiveMembers": {
+    "albedo": "textures/palm_bark_diff_1k.png",
+    "normal": "textures/palm_bark_nor_gl_1k.png"
+  },
+  "sourceNormal": "GL",
+  "originalSha256": {
+    "albedo": "97b380b64a0a12edab80f00b3b89808fb7bed276eae8bd8969ce5a013236f252",
+    "normal": "b5f2ca2e13a7d90c7e129330c724072411ccd9eba00bb7cf37671bd69d776730"
+  },
+  "sourceDimensions": {
+    "albedo": [
+      1024,
+      1024
+    ],
+    "normal": [
+      1024,
+      1024
+    ]
+  },
+  "processedSha256": {
+    "albedo": "5a26c76a1b28dc8e685f2bf02905e2dea0f8ccf0e3be001f74fe78c693d2a9c9",
+    "normal": "fa8e64ed899f9ab8d3d466378455d0d5ac2a71886639ceecb47f578282f76031"
+  },
+  "dimensions": {
+    "albedo": [
+      512,
+      512
+    ],
+    "normal": [
+      256,
+      512
+    ]
+  },
+  "processing": "RGB PNG area resize in linear light; averaged and normalized GL normal vectors; lossless RGB8 output; no synthesized bark"
+}
