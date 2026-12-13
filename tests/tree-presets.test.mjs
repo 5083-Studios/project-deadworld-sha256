@@ -133,3 +133,9 @@ for(const seed of [0,1,42,57,123456,4294967295]){
  assert.equal(generatePresetTree("euphorbia-canariensis",seed).foliage.instances.length,0);
  assert.equal(sampleTreePreset("dracaena-draco",seed).foliageFamily,"succulent-rosettes");
 }
+
+// European identity-only extension; existing global registry sweep covers all seeds and LODs.
+for(const id of ["pinus-sylvestris","picea-abies","abies-alba","abies-sibirica","larix-decidua","pinus-cembra","pinus-mugo","pinus-uncinata","pinus-nigra","pinus-heldreichii","pinus-peuce","picea-omorika","abies-pinsapo","abies-cephalonica","cupressus-sempervirens","juniperus-communis","juniperus-oxycedrus","juniperus-excelsa","taxus-baccata","fagus-sylvatica","quercus-robur","quercus-pubescens","quercus-pyrenaica","quercus-cerris","quercus-trojana","betula-pendula","populus-tremula","populus-alba","populus-nigra","salix-alba","salix-caprea","alnus-glutinosa","carpinus-betulus","ostrya-carpinifolia","castanea-sativa","acer-pseudoplatanus","acer-campestre","fraxinus-excelsior","fraxinus-ornus","tilia-cordata","ulmus-glabra","sorbus-aucuparia","prunus-avium","corylus-avellana","ilex-aquifolium","arbutus-unedo","pistacia-terebinthus","laurus-nobilis","platanus-orientalis","zelkova-abelicea","phoenix-theophrasti","juniperus-brevifolia","laurus-azorica","ilex-azorica","picconia-azorica","morella-faya","tamarix-gallica","elaeagnus-angustifolia"]) assert.ok(treePresets.some(p=>p.id===id),id);
+assert.equal(sampleTreePreset('pinus-mugo',42).skeletonOptions.crownStart,0);
+assert.equal(sampleTreePreset('phoenix-theophrasti',42).skeletonFamily,'palm');
+assert.ok(sampleTreePreset('phoenix-theophrasti',42).foliageOptions.crownLayering>=.8);
