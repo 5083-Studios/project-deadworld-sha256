@@ -1,5 +1,6 @@
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
+import {TREE_INSTANCE_FLOATS} from '../src/rendering/tree-visibility.js';
 import {MAP_SIZE} from '../src/world-data/soil-lookup.js';
 import {createTreeEcoregionCatalog} from '../src/world-data/tree-ecoregions.js';
 import {treePilotLocal,treePilotGeographic,treePilotCandidates,treePilotInstances,buildLiveTreeModel,treeMeshChunks,MAX_VISIBLE_TREES,createTreeRenderer} from '../src/rendering/tree-renderer.js';
@@ -18,7 +19,7 @@ assert.deepEqual(candidates,treePilotCandidates(profile,atlas,frame));
 assert.deepEqual(treePilotCandidates(profile,{regionMask:()=>null},frame),[]);
 assert.deepEqual(treePilotCandidates(profile,atlas,{...frame,lat:0,lon:0}),[]);
 const groups=treePilotInstances(candidates,profile,terrain,region,frame.date);
-assert.equal([...groups.values()].reduce((n,g)=>n+g.values.length/8,0),candidates.length);
+assert.equal([...groups.values()].reduce((n,g)=>n+g.values.length/TREE_INSTANCE_FLOATS,0),candidates.length);
 assert.equal(treePilotInstances(candidates,profile,terrain,{...region,map:{...region.map,pixels:new Uint8Array(MAP_SIZE*MAP_SIZE)}},frame.date).size,0);
 const winter=treePilotInstances(candidates,profile,terrain,region,new Date('2026-01-15T12:00:00Z'));
 let submitted=0;
@@ -26,19 +27,25 @@ for(const [k,g] of groups){
  const m=buildLiveTreeModel(g.treeId,g.sizeClass,g.lod),w=winter.get(k);
  for(const c of m.chunks){assert.ok(c.vertices.every(Number.isFinite));assert.ok(c.indices.every(i=>i<c.vertices.length/12));}
  assert.equal(g.values.length,w.values.length);
- for(let i=0;i<g.values.length;i+=8)assert.deepEqual(g.values.slice(i,i+5),w.values.slice(i,i+5));
+ for(let i=0;i<g.values.length;i+=TREE_INSTANCE_FLOATS)assert.deepEqual(g.values.slice(i,i+5),w.values.slice(i,i+5));
  if(g.treeId==='acer-saccharum'){assert.equal(g.values[5],1);assert.equal(w.values[5],0);}
- submitted+=m.chunks.reduce((n,c)=>n+c.indices.length/3,0)*g.values.length/8;
+ submitted+=m.chunks.reduce((n,c)=>n+c.indices.length/3,0)*g.values.length/TREE_INSTANCE_FLOATS;
 }
 let objects=0,deleted=0,uploads=0,draws=0,triangles=0;
-let boundArray=null,baseBuffer=null;const buffers=new Map(),drawnBases=new Set();
-const inst={vertexAttribDivisorANGLE(){},drawElementsInstancedANGLE:(mode,count,type,offset,n)=>{draws++;triangles+=n*count/3;const values=buffers.get(baseBuffer);if(values)for(let i=0;i<n;i++)drawnBases.add(values[i*8]+','+values[i*8+1]);}};
+let boundArray=null,baseBuffer=null;const buffers=new Map(),drawnBases=new Set(),drawnCoverage=new Map();
+const inst={vertexAttribDivisorANGLE(){},drawElementsInstancedANGLE:(mode,count,type,offset,n)=>{draws++;triangles+=n*count/3;const values=buffers.get(baseBuffer);if(values)for(let i=0;i<n;i++){
+ const k=values[i*TREE_INSTANCE_FLOATS]+','+values[i*TREE_INSTANCE_FLOATS+1];
+ drawnBases.add(k);drawnCoverage.set(k,values[(i+1)*TREE_INSTANCE_FLOATS-1]);
+ }}};
 const gl=new Proxy({}, {get(_,k){
  if(k==='getExtension')return ()=>inst;
  if(k==='getError')return ()=>0;if(k==='NO_ERROR')return 0;if(k==='isContextLost')return ()=>false;
  if(k.startsWith('create'))return ()=>({id:++objects});if(k.startsWith('delete'))return ()=>deleted++;
  if(k==='bindBuffer')return (target,b)=>{if(target==='ARRAY_BUFFER')boundArray=b;};
- if(k==='vertexAttribPointer')return (attribute)=>{if(attribute==='aBase')baseBuffer=boundArray;};
+ if(k==='vertexAttribPointer')return (attribute,size,type,normalized,stride,offset)=>{
+ if(attribute==='aBase'){assert.equal(stride,TREE_INSTANCE_FLOATS*4);baseBuffer=boundArray;}
+ if(attribute==='aSeason'){assert.equal(size,4);assert.equal(stride,TREE_INSTANCE_FLOATS*4);assert.equal(offset,20);}
+ };
  if(k==='bufferData')return (target,values)=>{uploads++;if(target==='ARRAY_BUFFER'&&boundArray)buffers.set(boundArray,values);};if(k.toUpperCase()===k)return k;return ()=>{};
 }});
 const shader=new Proxy({p:{}},{get:(t,k)=>t[k]??k});
@@ -99,7 +106,7 @@ movement.setData({atlas,treeCatalog:catalog});
 function move(x,z){
  const [lat,lon]=treePilotGeographic(x,z);
  const s={...snapshot,frame:{...frame,lat,lon},terrain:{...terrain,x:500+x,y:500-z}};
- movement.prepare(s);drawnBases.clear();movement.draw(s,eye);
+ movement.prepare(s);drawnBases.clear();drawnCoverage.clear();movement.draw(s,eye);
  return new Set(drawnBases);
 }
 let initialBases;
@@ -112,5 +119,18 @@ for(const x of [12.1,13,15,18,15,12.1,11.9,9,11.9]){
  const bases=move(x,6);
  for(const k of interior)assert.ok(bases.has(k),'Missing warm interior trunk '+k+' at '+x);
 }
+// Inspect submitted coverage, including a partial fade, and prove the
+// two eyes see exactly the same instance data without another upload.
+move(11.9,6);
+const coverage=[...drawnCoverage.entries()];
+assert.ok(coverage.some(([,c])=>c>0&&c<1));
+assert.ok(coverage.every(([,c])=>c>0&&c<=1));
+const fadeUploads=uploads;
+drawnCoverage.clear();
+const [lat,lon]=treePilotGeographic(11.9,6);
+const fadeSnapshot={...snapshot,frame:{...frame,lat,lon},terrain:{...terrain,x:511.9,y:494}};
+movement.draw(fadeSnapshot,{...eye,transform:eye.transform.map((v,i)=>i===12?v+.032:v)});
+assert.deepEqual([...drawnCoverage.entries()],coverage);
+assert.equal(uploads,fadeUploads);
 movement.dispose();
 console.log('Renderer forward/back: stable uploaded interior trunk bases',interior.length);
