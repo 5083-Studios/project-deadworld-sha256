@@ -31,12 +31,15 @@ for(const [k,g] of groups){
  submitted+=m.chunks.reduce((n,c)=>n+c.indices.length/3,0)*g.values.length/8;
 }
 let objects=0,deleted=0,uploads=0,draws=0,triangles=0;
-const inst={vertexAttribDivisorANGLE(){},drawElementsInstancedANGLE:(mode,count,type,offset,n)=>{draws++;triangles+=n*count/3;}};
+let boundArray=null,baseBuffer=null;const buffers=new Map(),drawnBases=new Set();
+const inst={vertexAttribDivisorANGLE(){},drawElementsInstancedANGLE:(mode,count,type,offset,n)=>{draws++;triangles+=n*count/3;const values=buffers.get(baseBuffer);if(values)for(let i=0;i<n;i++)drawnBases.add(values[i*8]+','+values[i*8+1]);}};
 const gl=new Proxy({}, {get(_,k){
  if(k==='getExtension')return ()=>inst;
  if(k==='getError')return ()=>0;if(k==='NO_ERROR')return 0;if(k==='isContextLost')return ()=>false;
  if(k.startsWith('create'))return ()=>({id:++objects});if(k.startsWith('delete'))return ()=>deleted++;
- if(k==='bufferData')return ()=>uploads++;if(k.toUpperCase()===k)return k;return ()=>{};
+ if(k==='bindBuffer')return (target,b)=>{if(target==='ARRAY_BUFFER')boundArray=b;};
+ if(k==='vertexAttribPointer')return (attribute)=>{if(attribute==='aBase')baseBuffer=boundArray;};
+ if(k==='bufferData')return (target,values)=>{uploads++;if(target==='ARRAY_BUFFER'&&boundArray)buffers.set(boundArray,values);};if(k.toUpperCase()===k)return k;return ()=>{};
 }});
 const shader=new Proxy({p:{}},{get:(t,k)=>t[k]??k});
 const snapshot={ready:true,frame,terrain,region,sky:{sun:[0,1,0],moon:{moonlight:0}},lighting:{moon:1,illumination:1}};
@@ -87,3 +90,27 @@ current=high;for(let i=0;i<55;i++)changing.prepare(snapshot);
 const highUploads=uploads;changing.draw(snapshot,eye);changing.draw(snapshot,eye);assert.equal(uploads,highUploads);assert.ok(draws>offDraws);
 changing.dispose();
 console.log('Tree graphics settings, deterministic selection, LOD, shared snapshot and cleanup fixtures passed');
+
+// Render-level forward/back check: capture actual uploaded trunk bases from
+// instanced draws, not only candidate membership or total draw counts.
+const movementSettings={...DEFAULT_TREE_GRAPHICS,densityPercent:60,thinningPercent:95,quality:'high'};
+const movement=createTreeRenderer(gl,()=>shader,{readSettings:()=>movementSettings});
+movement.setData({atlas,treeCatalog:catalog});
+function move(x,z){
+ const [lat,lon]=treePilotGeographic(x,z);
+ const s={...snapshot,frame:{...frame,lat,lon},terrain:{...terrain,x:500+x,y:500-z}};
+ movement.prepare(s);drawnBases.clear();movement.draw(s,eye);
+ return new Set(drawnBases);
+}
+let initialBases;
+for(let i=0;i<60;i++)initialBases=move(11.9,6);
+const interior=[...initialBases].filter(k=>{
+ const [x,y]=k.split(',').map(Number);return Math.hypot(x-511.9,y-494)<22;
+});
+assert.ok(interior.length>0);
+for(const x of [12.1,13,15,18,15,12.1,11.9,9,11.9]){
+ const bases=move(x,6);
+ for(const k of interior)assert.ok(bases.has(k),'Missing warm interior trunk '+k+' at '+x);
+}
+movement.dispose();
+console.log('Renderer forward/back: stable uploaded interior trunk bases',interior.length);
