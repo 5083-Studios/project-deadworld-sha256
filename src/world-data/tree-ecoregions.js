@@ -19,7 +19,7 @@ export function validateTreeEcoregion(input){
  num(p.clumping,0,1,"clumping");
  num(p.clumpScaleMeters,4,100,"clump scale");
  num(p.minSeparationMeters,0,MAX_SEPARATION,"minimum separation");
- if((p.ecoId===0&&p.treesPerHectare!==0)||(!p.treesPerHectare&&p.species.length)|| (p.treesPerHectare>0&&!p.species.length))throw RangeError("Empty profiles require zero density and no species");
+ if((p.ecoId===0&&(p.treesPerHectare!==0||p.species.length))||(p.treesPerHectare>0&&!p.species.length))throw RangeError("Rock and Ice must be empty; positive density needs species");
  const ids=new Set();let sum=0;
  for(const s of p.species){
   getTreePreset(s.treeId);
@@ -28,6 +28,7 @@ export function validateTreeEcoregion(input){
   num(s.clumping,0,1,"species clumping");
   num(s.clumpScaleMeters,4,100,"species clump scale");
   num(s.minSeparationMeters,0,MAX_SEPARATION,"species separation");
+  if(!Array.isArray(s.sizeWeights)||s.sizeWeights.length!==3||s.sizeWeights.some(x=>!Number.isFinite(x)||x<0||x>1)||Math.abs(s.sizeWeights.reduce((a,b)=>a+b,0)-1)>1e-6)throw RangeError("Size weights must sum to 1");
   num(s.phenologyVariationDays,0,90,"phenology variation");
   sampleFoliagePhenology(s.phenology,0);
  }
@@ -74,7 +75,7 @@ export function woodlandAt(profile,seed,x,z){
 export function generateTreePatch(profile,seed,{x=0,z=0,width=100,depth=100}={}){
  uint(seed);num(x,-1e8,1e8,"x");num(z,-1e8,1e8,"z");num(width,1,MAX_SIZE,"width");num(depth,1,MAX_SIZE,"depth");
  if(!profile.treesPerHectare)return Object.freeze([]);
- const memo=new Map(),reach=Math.ceil(MAX_SEPARATION/CELL)+1;
+ const memo=new Map(),maxSeparation=Math.max(profile.minSeparationMeters,...profile.species.map(s=>s.minSeparationMeters)),reach=maxSeparation?Math.ceil(maxSeparation/CELL)+1:0;
  const candidate=(i,j)=>{
   const key=i+":"+j;if(memo.has(key))return memo.get(key);
   const px=(i+rand(seed,i,j,11))*CELL,pz=(j+rand(seed,i,j,12))*CELL;
@@ -86,9 +87,9 @@ export function generateTreePatch(profile,seed,{x=0,z=0,width=100,depth=100}={})
    const weights=profile.species.map((s,k)=>s.proportion*lerp(1,0.1+1.8*field(seed,px,pz,s.clumpScaleMeters,100+k),s.clumping));
    let pick=rand(seed,i,j,14)*weights.reduce((a,b)=>a+b,0),k=0;
    while(k<weights.length-1&&(pick>=weights[k]||weights[k]===0)){pick-=weights[k++];}
-   const s=profile.species[k];
+   const s=profile.species[k],size=rand(seed,i,j,19),sizeClass=size<s.sizeWeights[0]?0:size<s.sizeWeights[0]+s.sizeWeights[1]?1:2;
    c={id:key,x:px,z:pz,woodland,treeId:s.treeId,seed:hash(seed,i,j,15),rotation:rand(seed,i,j,16)*Math.PI*2,
-    phenologyOffsetDays:(rand(seed,i,j,17)*2-1)*s.phenologyVariationDays,
+    sizeClass,phenologyOffsetDays:(rand(seed,i,j,17)*2-1)*s.phenologyVariationDays,
     separation:Math.max(profile.minSeparationMeters,s.minSeparationMeters),priority:hash(seed,i,j,18)};
   }
   memo.set(key,c);return c;
