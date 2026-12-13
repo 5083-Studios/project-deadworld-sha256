@@ -183,3 +183,11 @@ for(const seed of [0,1,42,57,123456,4294967295]){
  assert.ok(generatePresetTree("licuala-ramsayi",seed).foliage.instances.length>=15);
  assert.ok(sampleTreePreset("agathis-ovata",seed).skeletonOptions.heightMeters<sampleTreePreset("agathis-australis",seed).skeletonOptions.heightMeters);
 }
+
+// East Asian identity-only extension; existing global sweep covers all LODs and seeds.
+for(const id of ["pinus-koraiensis","pinus-densiflora","pinus-thunbergii","pinus-tabuliformis","pinus-massoniana","pinus-armandii","pinus-pumila","larix-gmelinii","larix-kaempferi","picea-jezoensis","picea-koraiensis","picea-crassifolia","abies-nephrolepis","abies-sachalinensis","abies-koreana","abies-fabri","tsuga-diversifolia","cryptomeria-japonica","chamaecyparis-obtusa","thujopsis-dolabrata","sciadopitys-verticillata","cunninghamia-lanceolata","metasequoia-glyptostroboides","taiwania-cryptomerioides","chamaecyparis-formosensis","betula-ermanii","fagus-crenata","quercus-mongolica","quercus-acutissima","juglans-mandshurica","zelkova-serrata","cercidiphyllum-japonicum","ginkgo-biloba","cinnamomum-camphora","castanopsis-sieboldii","haloxylon-ammodendron","trachycarpus-fortunei","livistona-chinensis"])assert.ok(treePresets.some(p=>p.id===id),id);
+for(const seed of [0,1,42,57,123456,4294967295]){
+ assert.equal(sampleTreePreset("pinus-pumila",seed).skeletonOptions.crownStart,0);
+ assert.ok(sampleTreePreset("haloxylon-ammodendron",seed).skeletonOptions.heightMeters<=3.5);
+ for(const id of ["trachycarpus-fortunei","livistona-chinensis"]){const t=generatePresetTree(id,seed);assert.equal(t.config.skeletonFamily,"palm");assert.ok(t.foliage.instances.length>=24);}
+}
