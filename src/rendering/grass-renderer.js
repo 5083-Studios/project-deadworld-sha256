@@ -215,8 +215,7 @@ attribute float aVariant;
 attribute vec2 aCorner;
 uniform vec4 uCrop;
 uniform float uTile,uScale;
-uniform vec2 uAnchor,uPatchOrigin,uPatchSize;
-uniform vec4 uPatchHeights;
+uniform vec2 uAnchor;
 uniform float uGround;
 uniform mat2 uInverseAxes;
 uniform vec3 uEye;
@@ -224,29 +223,10 @@ uniform mat3 uView;
 uniform mat4 uProjection;
 varying mediump vec2 vUV;
 varying mediump float vDistance;
-float baseHeight(){
-  vec2 p=(aBase.xy-uPatchOrigin)/uPatchSize;
-  if(any(lessThan(p,vec2(0.)))||any(greaterThan(p,vec2(1.))))return aBase.z;
-  vec2 anchor=clamp((uAnchor-uPatchOrigin)/uPatchSize,vec2(0.),vec2(1.));
-  vec2 d=p-anchor;
-  if(length(d)<.000001)return uGround;
-  // Ray from anchor to the cell edge. Interpolate the same four-triangle fan as terrain.
-  vec2 t=vec2(1.e10);
-  if(d.x>0.)t.x=(1.-anchor.x)/d.x;
-  else if(d.x<0.)t.x=-anchor.x/d.x;
-  if(d.y>0.)t.y=(1.-anchor.y)/d.y;
-  else if(d.y<0.)t.y=-anchor.y/d.y;
-  float k=max(1.,min(t.x,t.y));
-  vec2 edge=clamp(anchor+d*k,0.,1.);
-  float h;
-  if(t.x<t.y)h=d.x>0.?mix(uPatchHeights.y,uPatchHeights.z,edge.y):mix(uPatchHeights.x,uPatchHeights.w,edge.y);
-  else h=d.y>0.?mix(uPatchHeights.w,uPatchHeights.z,edge.x):mix(uPatchHeights.x,uPatchHeights.y,edge.x);
-  return mix(uGround,h,1./k);
-}
 void main(){
   vec2 en=uInverseAxes*(aBase.xy-uAnchor);
   vec2 off=uInverseAxes*(aAxis*aCorner.x*uCrop.x/uScale);
-  float up=baseHeight()-uGround-dot(en,en)/(2.*6371000.);
+  float up=aBase.z-uGround-dot(en,en)/(2.*6371000.);
   float row=mix(uCrop.y,uCrop.z,aCorner.y);
   vec3 pos=vec3(en.x+off.x,up+(uTile-4.-row)/uScale-.012,-en.y-off.y);
   vDistance=length(en);vUV=vec2((aVariant*uTile+uTile*.5+aCorner.x*uCrop.x)/(4.*uTile),row/uTile);
@@ -394,12 +374,9 @@ export function createGrassRenderer(gl,program,canvasFactory=()=>document.create
   }
   function draw(s,eye){
     if(!shader||!appliedSettings||![...batches.values()].some(b=>b.count))return;
-    const {terrain,sky,lighting}=s,m=eye.transform,patch=grassCell(terrain.field,terrain.x,terrain.y);
-    if(!patch)return;
+    const {terrain,sky,lighting}=s,m=eye.transform;
     gl.useProgram(shader.p);
     gl.uniform2f(shader.uAnchor,terrain.x,terrain.y);gl.uniform1f(shader.uGround,terrain.ground);
-    gl.uniform2fv(shader.uPatchOrigin,patch.origin);gl.uniform2fv(shader.uPatchSize,patch.size);
-    gl.uniform4fv(shader.uPatchHeights,patch.heights);
     gl.uniformMatrix2fv(shader.uInverseAxes,false,inverseAxes(terrain.axes));
     gl.uniform3f(shader.uEye,m[12],m[13],m[14]);
     gl.uniformMatrix3fv(shader.uView,false,[m[0],m[4],m[8],m[1],m[5],m[9],m[2],m[6],m[10]]);

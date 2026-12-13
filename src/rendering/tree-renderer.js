@@ -82,8 +82,7 @@ attribute vec3 aPos,aNormal,aBase;
 attribute vec4 aSeason;
 attribute vec2 aUV,aRot;
 attribute vec4 aLeaf;
-uniform vec2 uAnchor,uPatchOrigin,uPatchSize;
-uniform vec4 uPatchHeights;
+uniform vec2 uAnchor;
 uniform float uGround;
 uniform mediump float uRange;
 uniform mat2 uInverseAxes;
@@ -95,19 +94,6 @@ varying mediump vec3 vColor;
 varying mediump float vLeaf,vKeep,vDistance,vShade;
 varying mediump vec4 vDither;
 varying mediump vec3 vBarkNormal,vBarkPosition;
-float heightAt(){
- vec2 p=(aBase.xy-uPatchOrigin)/uPatchSize;
- if(any(lessThan(p,vec2(0.)))||any(greaterThan(p,vec2(1.))))return aBase.z;
- vec2 anchor=clamp((uAnchor-uPatchOrigin)/uPatchSize,vec2(0.),vec2(1.));
- vec2 d=p-anchor;if(length(d)<.000001)return uGround;
- vec2 t=vec2(1.e10);
- if(d.x>0.)t.x=(1.-anchor.x)/d.x;else if(d.x<0.)t.x=-anchor.x/d.x;
- if(d.y>0.)t.y=(1.-anchor.y)/d.y;else if(d.y<0.)t.y=-anchor.y/d.y;
- float k=max(1.,min(t.x,t.y));vec2 edge=clamp(anchor+d*k,0.,1.);
- float h;if(t.x<t.y)h=d.x>0.?mix(uPatchHeights.y,uPatchHeights.z,edge.y):mix(uPatchHeights.x,uPatchHeights.w,edge.y);
- else h=d.y>0.?mix(uPatchHeights.w,uPatchHeights.z,edge.x):mix(uPatchHeights.x,uPatchHeights.y,edge.x);
- return mix(uGround,h,1./k);
-}
 void main(){
  vec2 en=uInverseAxes*(aBase.xy-uAnchor);vDistance=length(en);
  bool leaf=aLeaf.w>=0.;vLeaf=leaf?(aLeaf.w>=1.?2.:1.):0.;vKeep=leaf?(fract(aLeaf.w)<aSeason.x&&aSeason.y>0.?1.:0.):1.;
@@ -115,7 +101,7 @@ void main(){
  // Stable model-local surface coordinates, offset by the fixed rotation.
  // No eye, screen pixel, frame number or terrain render-origin dependency.
  vDither=vec4(q+vec3(aRot.x,0.,aRot.y),aSeason.w);
- float up=heightAt()-uGround-dot(en,en)/(2.*6371000.);
+ float up=aBase.z-uGround-dot(en,en)/(2.*6371000.);
  vec3 pos=vec3(en.x+aRot.x*q.x+aRot.y*q.z,up+q.y,-en.y-aRot.y*q.x+aRot.x*q.z);
  vUV=aUV;vColor=leaf?mix(mix(uYoung,uMature,aSeason.y),uFall,aSeason.z):uBark;
  vec3 n=normalize(vec3(aRot.x*aNormal.x+aRot.y*aNormal.z,aNormal.y,-aRot.y*aNormal.x+aRot.x*aNormal.z));
@@ -282,11 +268,10 @@ export function createTreeRenderer(gl,program,{enabled=true,diagnostics=false,re
  }
  function draw(s,eye){
   if(!shader||![...models.values()].some(m=>m.count))return;
-  const {terrain,sky,lighting}=s,patch=grassCell(terrain.field,terrain.x,terrain.y),m=eye.transform;if(!patch)return;
+  const {terrain,sky,lighting}=s,m=eye.transform;
   gl.useProgram(shader.p);
   gl.uniform1f(shader.uRange,settings.distanceMeters);
   gl.uniform2f(shader.uAnchor,terrain.x,terrain.y);gl.uniform1f(shader.uGround,terrain.ground);
-  gl.uniform2fv(shader.uPatchOrigin,patch.origin);gl.uniform2fv(shader.uPatchSize,patch.size);gl.uniform4fv(shader.uPatchHeights,patch.heights);
   gl.uniformMatrix2fv(shader.uInverseAxes,false,inverseAxes(terrain.axes));
   gl.uniform3f(shader.uEye,m[12],m[13],m[14]);gl.uniformMatrix3fv(shader.uView,false,[m[0],m[4],m[8],m[1],m[5],m[9],m[2],m[6],m[10]]);
   gl.uniformMatrix4fv(shader.uProjection,false,eye.projection);gl.uniform3fv(shader.uSun,sky.sun);
