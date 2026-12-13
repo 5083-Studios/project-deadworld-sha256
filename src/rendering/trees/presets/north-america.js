@@ -1,4 +1,4 @@
-// Initial North American visual identities. Reference photographs are links only; no photo assets redistributed.
+// North American visual identities. Nonterminal foliage sizes are crown-scale visual proxies, not literal leaf measurements.
 export const northAmericanTreePresets = [
  {
   "id": "picea-mariana",
@@ -75,16 +75,16 @@ export const northAmericanTreePresets = [
    "family": "needle-sprays",
    "ranges": {
     "lengthMeters": [
-     0.01,
-     0.016
+     0.25,
+     0.48
     ],
     "widthMeters": [
-     0.002,
-     0.003
+     0.035,
+     0.065
     ],
     "clusterMeters": [
-     0.55,
-     1.1
+     0.75,
+     1.35
     ],
     "density": [
      9,
@@ -158,7 +158,19 @@ export const northAmericanTreePresets = [
    "photographs": [
     "https://research.fs.usda.gov/feis/fire-regimes/alaskan-black-spruce"
    ],
-   "notes": "Narrow spire, irregular compact upper crown and sparse lower whorls; fine grey scales, short blue-green needles."
+   "notes": "Narrow spire, irregular compact upper crown and sparse lower whorls; fine grey scales, short blue-green needles.",
+   "botanicalFoliageDimensionsBeforeProxy": {
+    "lengthMeters": [
+     0.01,
+     0.016
+    ],
+    "widthMeters": [
+     0.002,
+     0.003
+    ],
+    "qualification": "Earlier approximate botanical-size input; not individually verified measurements."
+   },
+   "visualScale": "Crown-scale render proxy: blade dimensions intentionally exaggerated to represent many omitted leaves or needle sprays on simplified branch sockets, not botanical measurements."
   }
  },
  {
@@ -236,16 +248,16 @@ export const northAmericanTreePresets = [
    "family": "needle-sprays",
    "ranges": {
     "lengthMeters": [
-     0.014,
-     0.025
+     0.38,
+     0.75
     ],
     "widthMeters": [
-     0.002,
-     0.003
+     0.055,
+     0.105
     ],
     "clusterMeters": [
-     0.65,
-     1.35
+     1.1,
+     2
     ],
     "density": [
      13,
@@ -319,7 +331,19 @@ export const northAmericanTreePresets = [
    "photographs": [
     "https://www.ontario.ca/page/white-spruce"
    ],
-   "notes": "Fuller, broadly pyramidal crown with nearly horizontal layered branches, grey-brown scales; longer needles than black spruce."
+   "notes": "Fuller, broadly pyramidal crown with nearly horizontal layered branches, grey-brown scales; longer needles than black spruce.",
+   "botanicalFoliageDimensionsBeforeProxy": {
+    "lengthMeters": [
+     0.014,
+     0.025
+    ],
+    "widthMeters": [
+     0.002,
+     0.003
+    ],
+    "qualification": "Earlier approximate botanical-size input; not individually verified measurements."
+   },
+   "visualScale": "Crown-scale render proxy: blade dimensions intentionally exaggerated to represent many omitted leaves or needle sprays on simplified branch sockets, not botanical measurements."
   }
  },
  {
@@ -397,16 +421,16 @@ export const northAmericanTreePresets = [
    "family": "needle-sprays",
    "ranges": {
     "lengthMeters": [
-     0.018,
-     0.03
+     0.35,
+     0.65
     ],
     "widthMeters": [
-     0.002,
-     0.004
+     0.055,
+     0.105
     ],
     "clusterMeters": [
-     0.6,
-     1.2
+     0.85,
+     1.7
     ],
     "density": [
      15,
@@ -480,7 +504,19 @@ export const northAmericanTreePresets = [
    "photographs": [
     "https://aimfc.rncan.gc.ca/fr/arbres/fiche/80"
    ],
-   "notes": "Tapering dense pointed crown, spreading branch tiers; flatter dark needles, grey bark approximates younger mature stems; older scales not modeled."
+   "notes": "Tapering dense pointed crown, spreading branch tiers; flatter dark needles, grey bark approximates younger mature stems; older scales not modeled.",
+   "botanicalFoliageDimensionsBeforeProxy": {
+    "lengthMeters": [
+     0.018,
+     0.03
+    ],
+    "widthMeters": [
+     0.002,
+     0.004
+    ],
+    "qualification": "Earlier approximate botanical-size input; not individually verified measurements."
+   },
+   "visualScale": "Crown-scale render proxy: blade dimensions intentionally exaggerated to represent many omitted leaves or needle sprays on simplified branch sockets, not botanical measurements."
   }
  },
  {
@@ -558,16 +594,16 @@ export const northAmericanTreePresets = [
    "family": "needle-clusters",
    "ranges": {
     "lengthMeters": [
-     0.015,
-     0.025
+     0.25,
+     0.5
     ],
     "widthMeters": [
-     0.002,
-     0.003
+     0.025,
+     0.055
     ],
     "clusterMeters": [
-     0.65,
-     1.3
+     0.8,
+     1.6
     ],
     "density": [
      8,
@@ -641,7 +677,19 @@ export const northAmericanTreePresets = [
    "photographs": [
     "https://www.adirondackvic.org/Trees-of-the-Adirondacks-Tamarack-Larix-laricina.html"
    ],
-   "notes": "Open narrow pyramid, thin horizontal limbs, pale soft needle tufts, reddish scaly bark. Needle width enlarged to generator minimum."
+   "notes": "Open narrow pyramid, thin horizontal limbs, pale soft needle tufts, reddish scaly bark. Needle width enlarged to generator minimum.",
+   "botanicalFoliageDimensionsBeforeProxy": {
+    "lengthMeters": [
+     0.015,
+     0.025
+    ],
+    "widthMeters": [
+     0.002,
+     0.003
+    ],
+    "qualification": "Earlier approximate botanical-size input; not individually verified measurements."
+   },
+   "visualScale": "Crown-scale render proxy: blade dimensions intentionally exaggerated to represent many omitted leaves or needle sprays on simplified branch sockets, not botanical measurements."
   }
  },
  {
@@ -719,16 +767,16 @@ export const northAmericanTreePresets = [
    "family": "simple-broadleaf",
    "ranges": {
     "lengthMeters": [
-     0.055,
-     0.1
+     0.48,
+     0.9
     ],
     "widthMeters": [
-     0.035,
-     0.065
+     0.3,
+     0.58
     ],
     "clusterMeters": [
-     0.65,
-     1.35
+     1,
+     1.9
     ],
     "density": [
      12,
@@ -802,7 +850,19 @@ export const northAmericanTreePresets = [
    "photographs": [
     "https://pepinieresavio.com/produits/bouleau-a-papier"
    ],
-   "notes": "White peeling bole, airy irregular oval crown and ascending branches; single-stem form, not basal coppice."
+   "notes": "White peeling bole, airy irregular oval crown and ascending branches; single-stem form, not basal coppice.",
+   "botanicalFoliageDimensionsBeforeProxy": {
+    "lengthMeters": [
+     0.055,
+     0.1
+    ],
+    "widthMeters": [
+     0.035,
+     0.065
+    ],
+    "qualification": "Earlier approximate botanical-size input; not individually verified measurements."
+   },
+   "visualScale": "Crown-scale render proxy: blade dimensions intentionally exaggerated to represent many omitted leaves or needle sprays on simplified branch sockets, not botanical measurements."
   }
  },
  {
@@ -880,16 +940,16 @@ export const northAmericanTreePresets = [
    "family": "lobed-broadleaf",
    "ranges": {
     "lengthMeters": [
-     0.09,
-     0.17
+     0.9,
+     1.55
     ],
     "widthMeters": [
-     0.09,
-     0.16
+     0.7,
+     1.15
     ],
     "clusterMeters": [
-     1.1,
-     2.25
+     1.5,
+     2.8
     ],
     "density": [
      16,
@@ -963,7 +1023,19 @@ export const northAmericanTreePresets = [
    "photographs": [
     "https://scenichillfarmnursery.com/products/sugar-maple"
    ],
-   "notes": "Rounded to oval dense crown with ascending forks, grey fissured mature bark. Existing lobed blade is not exact maple outline."
+   "notes": "Rounded to oval dense crown with ascending forks, grey fissured mature bark. Existing lobed blade is not exact maple outline.",
+   "botanicalFoliageDimensionsBeforeProxy": {
+    "lengthMeters": [
+     0.09,
+     0.17
+    ],
+    "widthMeters": [
+     0.09,
+     0.16
+    ],
+    "qualification": "Earlier approximate botanical-size input; not individually verified measurements."
+   },
+   "visualScale": "Crown-scale render proxy: blade dimensions intentionally exaggerated to represent many omitted leaves or needle sprays on simplified branch sockets, not botanical measurements."
   }
  },
  {
@@ -1041,16 +1113,16 @@ export const northAmericanTreePresets = [
    "family": "lobed-broadleaf",
    "ranges": {
     "lengthMeters": [
-     0.12,
-     0.22
+     1,
+     1.7
     ],
     "widthMeters": [
-     0.065,
-     0.13
+     0.6,
+     1
     ],
     "clusterMeters": [
-     1.15,
-     2.4
+     1.6,
+     3.2
     ],
     "density": [
      14,
@@ -1124,7 +1196,19 @@ export const northAmericanTreePresets = [
    "photographs": [
     "https://www.princetonnj.gov/1382/March-2023---White-Oak"
    ],
-   "notes": "Heavy spreading scaffold limbs, broad rounded crown, grey blocky ridged bark, rounded lobes approximated by existing mesh."
+   "notes": "Heavy spreading scaffold limbs, broad rounded crown, grey blocky ridged bark, rounded lobes approximated by existing mesh.",
+   "botanicalFoliageDimensionsBeforeProxy": {
+    "lengthMeters": [
+     0.12,
+     0.22
+    ],
+    "widthMeters": [
+     0.065,
+     0.13
+    ],
+    "qualification": "Earlier approximate botanical-size input; not individually verified measurements."
+   },
+   "visualScale": "Crown-scale render proxy: blade dimensions intentionally exaggerated to represent many omitted leaves or needle sprays on simplified branch sockets, not botanical measurements."
   }
  },
  {
@@ -1202,16 +1286,16 @@ export const northAmericanTreePresets = [
    "family": "needle-sprays",
    "ranges": {
     "lengthMeters": [
-     0.02,
-     0.035
+     0.65,
+     1.4
     ],
     "widthMeters": [
-     0.002,
-     0.004
+     0.08,
+     0.16
     ],
     "clusterMeters": [
-     1.5,
-     3.8
+     2.3,
+     4.5
     ],
     "density": [
      15,
@@ -1285,7 +1369,19 @@ export const northAmericanTreePresets = [
    "photographs": [
     "https://www.waldwissen.net/de/lebensraum-wald/baeume-und-waldpflanzen/nadelbaeume/vom-exoten-zur-wirtschaftsbaumart"
    ],
-   "notes": "Tall straight forest bole, thick furrowed bark, irregular high crown, flattened sprays. Forest-grown form; not a record-size tree."
+   "notes": "Tall straight forest bole, thick furrowed bark, irregular high crown, flattened sprays. Forest-grown form; not a record-size tree.",
+   "botanicalFoliageDimensionsBeforeProxy": {
+    "lengthMeters": [
+     0.02,
+     0.035
+    ],
+    "widthMeters": [
+     0.002,
+     0.004
+    ],
+    "qualification": "Earlier approximate botanical-size input; not individually verified measurements."
+   },
+   "visualScale": "Crown-scale render proxy: blade dimensions intentionally exaggerated to represent many omitted leaves or needle sprays on simplified branch sockets, not botanical measurements."
   }
  },
  {
@@ -1363,15 +1459,15 @@ export const northAmericanTreePresets = [
    "family": "needle-sprays",
    "ranges": {
     "lengthMeters": [
-     0.012,
-     0.026
+     0.85,
+     1.65
     ],
     "widthMeters": [
-     0.002,
-     0.004
+     0.1,
+     0.2
     ],
     "clusterMeters": [
-     2,
+     3,
      5
     ],
     "density": [
@@ -1446,7 +1542,19 @@ export const northAmericanTreePresets = [
    "photographs": [
     "https://www.debestezaden.nl/product/6700654/kustmammoetboom-sequoia-sempervirens"
    ],
-   "notes": "Massive reddish vertically fibrous bole and narrow elevated canopy; no reiteration, sprouts or exact old-growth buttresses."
+   "notes": "Massive reddish vertically fibrous bole and narrow elevated canopy; no reiteration, sprouts or exact old-growth buttresses.",
+   "botanicalFoliageDimensionsBeforeProxy": {
+    "lengthMeters": [
+     0.012,
+     0.026
+    ],
+    "widthMeters": [
+     0.002,
+     0.004
+    ],
+    "qualification": "Earlier approximate botanical-size input; not individually verified measurements."
+   },
+   "visualScale": "Crown-scale render proxy: blade dimensions intentionally exaggerated to represent many omitted leaves or needle sprays on simplified branch sockets, not botanical measurements."
   }
  },
  {
@@ -1524,16 +1632,16 @@ export const northAmericanTreePresets = [
    "family": "scale-sprays",
    "ranges": {
     "lengthMeters": [
-     0.035,
-     0.06
+     0.65,
+     1.25
     ],
     "widthMeters": [
-     0.012,
-     0.025
+     0.26,
+     0.53
     ],
     "clusterMeters": [
-     1.2,
-     2.8
+     2,
+     3.8
     ],
     "density": [
      13,
@@ -1607,7 +1715,19 @@ export const northAmericanTreePresets = [
    "photographs": [
     "https://www.inaturalist.org/observations/94339857"
    ],
-   "notes": "Drooping flattened scale sprays, tapered silhouette and fibrous reddish trunk. Pendulous family approximates the characteristic hanging tips."
+   "notes": "Drooping flattened scale sprays, tapered silhouette and fibrous reddish trunk. Pendulous family approximates the characteristic hanging tips.",
+   "botanicalFoliageDimensionsBeforeProxy": {
+    "lengthMeters": [
+     0.035,
+     0.06
+    ],
+    "widthMeters": [
+     0.012,
+     0.025
+    ],
+    "qualification": "Earlier approximate botanical-size input; not individually verified measurements."
+   },
+   "visualScale": "Crown-scale render proxy: blade dimensions intentionally exaggerated to represent many omitted leaves or needle sprays on simplified branch sockets, not botanical measurements."
   }
  },
  {
@@ -1624,28 +1744,28 @@ export const northAmericanTreePresets = [
    "family": "candelabra",
    "ranges": {
     "heightMeters": [
-     5,
-     13
+     3.5,
+     9.5
     ],
     "diameterMeters": [
-     0.34,
-     0.7
-    ],
-    "spreadFactor": [
-     0.8,
-     1.25
-    ],
-    "crownStart": [
      0.3,
      0.55
     ],
+    "spreadFactor": [
+     0.65,
+     0.9
+    ],
+    "crownStart": [
+     0.36,
+     0.57
+    ],
     "branchCount": [
      1,
-     7
+     5
     ],
     "branchInclinationDegrees": [
-     52,
-     72
+     63,
+     79
     ],
     "trunkCurvature": [
      0.002,
@@ -1668,12 +1788,12 @@ export const northAmericanTreePresets = [
      0.32
     ],
     "branchAsymmetry": [
-     0.15,
-     0.4
+     0.12,
+     0.32
     ],
     "baseFlare": [
-     0.04,
-     0.24
+     0,
+     0.07
     ],
     "sizeVariation": [
      0,
@@ -1710,12 +1830,15 @@ export const northAmericanTreePresets = [
   "research": {
    "status": "initial-visual-calibration",
    "botanical": [
-    "https://www.nps.gov/sagu/learn/nature/saguaro.htm"
+    "https://research.fs.usda.gov/feis/species-reviews/cargig",
+    "https://www.nps.gov/sagu/learn/nature/saguaro-growth.htm",
+    "https://www.nps.gov/articles/saguaro-cactus-facts.htm"
    ],
    "photographs": [
-    "https://www.nps.gov/articles/000/sagu-saguaro-cacti-plant-story.htm"
+    "https://www.earthdate.org/episodes/iconic-cacti",
+    "https://www.nps.gov/sagu/learn/nature/saguaro-growth.htm"
    ],
-   "notes": "Upright ribbed stem and curved upturned arms. Surface ribbing supplied by material; existing branch shape is a simplified elbow."
+   "notes": "Representative smaller to mid-sized branched specimens, deliberately excluding giant old individuals from the default range. NPS documents common mature heights near 12 m; USDA reports 0.30–0.60 m mature diameters. Photographs show slender upright columns and predominantly upward arms. Existing elbow/rib approximations retained."
   }
  },
  {
@@ -1793,12 +1916,12 @@ export const northAmericanTreePresets = [
    "family": "succulent-rosettes",
    "ranges": {
     "lengthMeters": [
-     0.18,
-     0.38
+     0.48,
+     0.85
     ],
     "widthMeters": [
-     0.012,
-     0.026
+     0.035,
+     0.085
     ],
     "clusterMeters": [
      0.3,
@@ -1876,7 +1999,19 @@ export const northAmericanTreePresets = [
    "photographs": [
     "https://www.highcountrygardens.com/products/perennial-yucca-brevifolia-joshua-tree"
    ],
-   "notes": "Forked irregular trunk, dense terminal spherical spiky rosettes and rough fibrous bark; no retained dead leaves skirt."
+   "notes": "Forked irregular trunk, dense terminal spherical spiky rosettes and rough fibrous bark; no retained dead leaves skirt.",
+   "botanicalFoliageDimensionsBeforeProxy": {
+    "lengthMeters": [
+     0.18,
+     0.38
+    ],
+    "widthMeters": [
+     0.012,
+     0.026
+    ],
+    "qualification": "Earlier approximate botanical-size input; not individually verified measurements."
+   },
+   "visualScale": "Crown-scale render proxy: blade dimensions intentionally exaggerated to represent many omitted leaves or needle sprays on simplified branch sockets, not botanical measurements."
   }
  },
  {
@@ -1893,12 +2028,12 @@ export const northAmericanTreePresets = [
    "family": "palm",
    "ranges": {
     "heightMeters": [
-     5,
-     13
+     3.5,
+     8.5
     ],
     "diameterMeters": [
      0.25,
-     0.48
+     0.4
     ],
     "spreadFactor": [
      1,
@@ -1917,8 +2052,8 @@ export const northAmericanTreePresets = [
      0
     ],
     "trunkCurvature": [
-     0.005,
-     0.05
+     0.002,
+     0.025
     ],
     "branchCurvature": [
      0.08,
@@ -1926,11 +2061,11 @@ export const northAmericanTreePresets = [
     ],
     "trunkInclinationDegrees": [
      0,
-     3
+     2
     ],
     "trunkTaper": [
-     0.03,
-     0.13
+     0.015,
+     0.055
     ],
     "branchTaper": [
      0.85,
@@ -1954,48 +2089,48 @@ export const northAmericanTreePresets = [
    "family": "fan-fronds",
    "ranges": {
     "lengthMeters": [
-     1.3,
-     2.2
+     2.3,
+     3
     ],
     "widthMeters": [
-     1.1,
-     1.85
+     1.75,
+     2.45
     ],
     "clusterMeters": [
      1,
      1
     ],
     "density": [
-     15,
-     24
+     24,
+     30
     ],
     "leafletCount": [
-     16,
-     28
+     24,
+     32
     ],
     "curvature": [
-     0.3,
-     0.5
+     0.32,
+     0.48
     ],
     "droop": [
-     22,
-     45
+     18,
+     27
     ],
     "orientation": [
-     15,
-     35
+     18,
+     30
     ],
     "distribution": [
      0.72,
      0.9
     ],
     "sizeVariation": [
-     0.15,
-     0.28
+     0.08,
+     0.16
     ],
     "angularVariation": [
-     0.2,
-     0.38
+     0.35,
+     0.5
     ],
     "coverage": [
      1,
@@ -2032,12 +2167,14 @@ export const northAmericanTreePresets = [
   "research": {
    "status": "initial-visual-calibration",
    "botanical": [
-    "https://plants.ces.ncsu.edu/plants/sabal-palmetto/"
+    "https://gardeningsolutions.ifas.ufl.edu/plants/trees-and-shrubs/palms-and-cycads/sabal-palmetto/",
+    "https://ask.ifas.ufl.edu/publication/FR357",
+    "https://ask.ifas.ufl.edu/publication/ST575"
    ],
    "photographs": [
-    "https://www.etsy.com/listing/525585069/10-hardy-sabal-palm-tree-cabbage"
+    "https://ask.ifas.ufl.edu/publication/ST575"
    ],
-   "notes": "Solitary ringed trunk, compact head of broad arching fans; persistent leaf bases not separately represented."
+   "notes": "UF/IFAS photo shows a full round, vertically layered crown. UF/IFAS describes 0.9–1.2 m blades, 0.9–1.8 m petioles, 15–30 leaves and 0.25–0.41 m trunk diameter. Select shorter visible trunk heights for this representative preset; total height includes fronds. Longer taller specimens occur naturally. Fan segments approximate costapalmate folding and persistent leaf bases remain unmodeled."
   }
  },
  {
@@ -2115,20 +2252,20 @@ export const northAmericanTreePresets = [
    "family": "pinnate-fronds",
    "ranges": {
     "lengthMeters": [
-     2.2,
-     3
+     3.2,
+     4.4
     ],
     "widthMeters": [
-     0.65,
-     1.05
+     1,
+     1.55
     ],
     "clusterMeters": [
      1,
      1
     ],
     "density": [
-     12,
-     18
+     14,
+     20
     ],
     "leafletCount": [
      24,
@@ -2198,7 +2335,8 @@ export const northAmericanTreePresets = [
    "photographs": [
     "https://idtools.org/palm_id/index.cfm?entityID=3242&packageID=1109"
    ],
-   "notes": "Tall smooth pale stem and large feather crown. Green crownshaft and mid-stem swelling are absent from current generator; provisional approximation."
+   "notes": "Tall smooth pale stem and large feather crown. Green crownshaft and mid-stem swelling are absent from current generator; provisional approximation.",
+   "visualScale": "Full-length crown fronds, initial visual adjustment; separate detailed royal-palm research still pending."
   }
  },
  {
@@ -2276,16 +2414,16 @@ export const northAmericanTreePresets = [
    "family": "pinnate-compound",
    "ranges": {
     "lengthMeters": [
-     0.18,
-     0.34
+     0.65,
+     1.15
     ],
     "widthMeters": [
-     0.12,
-     0.25
+     0.48,
+     0.85
     ],
     "clusterMeters": [
-     0.65,
-     1.3
+     0.9,
+     1.6
     ],
     "density": [
      11,
@@ -2359,7 +2497,19 @@ export const northAmericanTreePresets = [
    "photographs": [
     "https://www.etsy.com/listing/1060420889/gumbo-limbo-tourist-tree-bursera"
    ],
-   "notes": "Copper-red peeling bark and crooked spreading forks, medium-green pinnate leaves, open uneven canopy."
+   "notes": "Copper-red peeling bark and crooked spreading forks, medium-green pinnate leaves, open uneven canopy.",
+   "botanicalFoliageDimensionsBeforeProxy": {
+    "lengthMeters": [
+     0.18,
+     0.34
+    ],
+    "widthMeters": [
+     0.12,
+     0.25
+    ],
+    "qualification": "Earlier approximate botanical-size input; not individually verified measurements."
+   },
+   "visualScale": "Crown-scale render proxy: blade dimensions intentionally exaggerated to represent many omitted leaves or needle sprays on simplified branch sockets, not botanical measurements."
   }
  },
  {
@@ -2437,16 +2587,16 @@ export const northAmericanTreePresets = [
    "family": "palmate-compound",
    "ranges": {
     "lengthMeters": [
-     0.22,
-     0.38
+     1.2,
+     2.2
     ],
     "widthMeters": [
-     0.22,
-     0.4
+     1,
+     1.8
     ],
     "clusterMeters": [
-     1.5,
-     3.6
+     2.3,
+     4.5
     ],
     "density": [
      12,
@@ -2520,7 +2670,19 @@ export const northAmericanTreePresets = [
    "photographs": [
     "https://secovamnews.com/2024/06/27/dia-internacional-de-la-preservacion-de-los-bosques-tropicales/"
    ],
-   "notes": "High clear bole and broad raised crown with near-horizontal branches; large buttresses approximated by root proxies, spines absent."
+   "notes": "High clear bole and broad raised crown with near-horizontal branches; large buttresses approximated by root proxies, spines absent.",
+   "botanicalFoliageDimensionsBeforeProxy": {
+    "lengthMeters": [
+     0.22,
+     0.38
+    ],
+    "widthMeters": [
+     0.22,
+     0.4
+    ],
+    "qualification": "Earlier approximate botanical-size input; not individually verified measurements."
+   },
+   "visualScale": "Crown-scale render proxy: blade dimensions intentionally exaggerated to represent many omitted leaves or needle sprays on simplified branch sockets, not botanical measurements."
   }
  },
  {
@@ -2598,16 +2760,16 @@ export const northAmericanTreePresets = [
    "family": "simple-broadleaf",
    "ranges": {
     "lengthMeters": [
-     0.012,
-     0.025
+     0.055,
+     0.13
     ],
     "widthMeters": [
-     0.012,
-     0.024
+     0.04,
+     0.095
     ],
     "clusterMeters": [
      0.08,
-     0.18
+     0.2
     ],
     "density": [
      8,
@@ -2681,7 +2843,19 @@ export const northAmericanTreePresets = [
    "photographs": [
     "https://pikabu.ru/story/karlikovaya_bereza_obyasnite_svoyu_malenkost_9816823"
    ],
-   "notes": "Low spreading woody tundra scrub, not a full-sized tree; tiny rounded leaves. Height floor .25 m excludes prostrate forms."
+   "notes": "Low spreading woody tundra scrub, not a full-sized tree; tiny rounded leaves. Height floor .25 m excludes prostrate forms.",
+   "botanicalFoliageDimensionsBeforeProxy": {
+    "lengthMeters": [
+     0.012,
+     0.025
+    ],
+    "widthMeters": [
+     0.012,
+     0.024
+    ],
+    "qualification": "Earlier approximate botanical-size input; not individually verified measurements."
+   },
+   "visualScale": "Crown-scale render proxy: blade dimensions intentionally exaggerated to represent many omitted leaves or needle sprays on simplified branch sockets, not botanical measurements."
   }
  },
  {
@@ -2759,16 +2933,16 @@ export const northAmericanTreePresets = [
    "family": "simple-broadleaf",
    "ranges": {
     "lengthMeters": [
-     0.035,
-     0.07
+     0.13,
+     0.28
     ],
     "widthMeters": [
-     0.015,
-     0.035
+     0.06,
+     0.15
     ],
     "clusterMeters": [
-     0.12,
-     0.32
+     0.18,
+     0.42
     ],
     "density": [
      9,
@@ -2842,7 +3016,19 @@ export const northAmericanTreePresets = [
    "photographs": [
     "https://commons.wikimedia.org/wiki/File:Salix_glauca_IMG_3975_Tunturipaju_C.JPG"
    ],
-   "notes": "Low many-stemmed willow thickets; pale silvery oval leaves. Greenland sheltered scrub form, not universal tundra cover."
+   "notes": "Low many-stemmed willow thickets; pale silvery oval leaves. Greenland sheltered scrub form, not universal tundra cover.",
+   "botanicalFoliageDimensionsBeforeProxy": {
+    "lengthMeters": [
+     0.035,
+     0.07
+    ],
+    "widthMeters": [
+     0.015,
+     0.035
+    ],
+    "qualification": "Earlier approximate botanical-size input; not individually verified measurements."
+   },
+   "visualScale": "Crown-scale render proxy: blade dimensions intentionally exaggerated to represent many omitted leaves or needle sprays on simplified branch sockets, not botanical measurements."
   }
  },
  {
@@ -2920,16 +3106,16 @@ export const northAmericanTreePresets = [
    "family": "simple-broadleaf",
    "ranges": {
     "lengthMeters": [
-     0.035,
-     0.065
+     0.26,
+     0.55
     ],
     "widthMeters": [
-     0.022,
-     0.045
+     0.18,
+     0.38
     ],
     "clusterMeters": [
-     0.35,
-     0.85
+     0.5,
+     1
     ],
     "density": [
      10,
@@ -3003,7 +3189,19 @@ export const northAmericanTreePresets = [
    "photographs": [
     "https://www.treesandshrubsonline.org/articles/betula/betula-pubescens/"
    ],
-   "notes": "Sheltered Greenland woodland size class; small crooked white stems and airy rounded canopy. Larger Eurasian form would require range review; not the general tundra shrub."
+   "notes": "Sheltered Greenland woodland size class; small crooked white stems and airy rounded canopy. Larger Eurasian form would require range review; not the general tundra shrub.",
+   "botanicalFoliageDimensionsBeforeProxy": {
+    "lengthMeters": [
+     0.035,
+     0.065
+    ],
+    "widthMeters": [
+     0.022,
+     0.045
+    ],
+    "qualification": "Earlier approximate botanical-size input; not individually verified measurements."
+   },
+   "visualScale": "Crown-scale render proxy: blade dimensions intentionally exaggerated to represent many omitted leaves or needle sprays on simplified branch sockets, not botanical measurements."
   }
  },
  {
@@ -3081,16 +3279,16 @@ export const northAmericanTreePresets = [
    "family": "simple-broadleaf",
    "ranges": {
     "lengthMeters": [
-     0.045,
-     0.08
+     0.5,
+     0.95
     ],
     "widthMeters": [
-     0.04,
-     0.075
+     0.4,
+     0.76
     ],
     "clusterMeters": [
-     0.6,
-     1.4
+     1.1,
+     2.1
     ],
     "density": [
      12,
@@ -3168,7 +3366,19 @@ export const northAmericanTreePresets = [
    "photographs": [
     "https://newfoundland-labradorflora.ca/flora/dview/?id=1091"
    ],
-   "notes": "Slender pale smooth trunks and raised rounded crowns of small leaves; old black scars and leaf trembling not explicitly modeled."
+   "notes": "Slender pale smooth trunks and raised rounded crowns of small leaves; old black scars and leaf trembling not explicitly modeled.",
+   "botanicalFoliageDimensionsBeforeProxy": {
+    "lengthMeters": [
+     0.045,
+     0.08
+    ],
+    "widthMeters": [
+     0.04,
+     0.075
+    ],
+    "qualification": "Earlier approximate botanical-size input; not individually verified measurements."
+   },
+   "visualScale": "Crown-scale render proxy: blade dimensions intentionally exaggerated to represent many omitted leaves or needle sprays on simplified branch sockets, not botanical measurements."
   }
  },
  {
@@ -3246,16 +3456,16 @@ export const northAmericanTreePresets = [
    "family": "needle-clusters",
    "ranges": {
     "lengthMeters": [
-     0.06,
-     0.12
+     0.65,
+     1.2
     ],
     "widthMeters": [
-     0.002,
-     0.003
+     0.055,
+     0.105
     ],
     "clusterMeters": [
-     0.9,
-     2.1
+     1.5,
+     2.8
     ],
     "density": [
      11,
@@ -3329,7 +3539,19 @@ export const northAmericanTreePresets = [
    "photographs": [
     "https://treesplanet.blogspot.com/2018/03/pinus-strobus-weymouth-pine-white-pine.html"
    ],
-   "notes": "Straight leader with long irregular horizontal branches, soft five-needle tufts, dark furrowed mature bark."
+   "notes": "Straight leader with long irregular horizontal branches, soft five-needle tufts, dark furrowed mature bark.",
+   "botanicalFoliageDimensionsBeforeProxy": {
+    "lengthMeters": [
+     0.06,
+     0.12
+    ],
+    "widthMeters": [
+     0.002,
+     0.003
+    ],
+    "qualification": "Earlier approximate botanical-size input; not individually verified measurements."
+   },
+   "visualScale": "Crown-scale render proxy: blade dimensions intentionally exaggerated to represent many omitted leaves or needle sprays on simplified branch sockets, not botanical measurements."
   }
  },
  {
@@ -3407,16 +3629,16 @@ export const northAmericanTreePresets = [
    "family": "needle-clusters",
    "ranges": {
     "lengthMeters": [
-     0.025,
-     0.05
+     0.32,
+     0.65
     ],
     "widthMeters": [
-     0.002,
-     0.004
+     0.035,
+     0.075
     ],
     "clusterMeters": [
-     0.55,
-     1.4
+     0.8,
+     1.6
     ],
     "density": [
      9,
@@ -3490,7 +3712,19 @@ export const northAmericanTreePresets = [
    "photographs": [
     "https://www.ontario.ca/page/jack-pine"
    ],
-   "notes": "Irregular open pine silhouette with twisted branches and short paired needles; dark flaky bark."
+   "notes": "Irregular open pine silhouette with twisted branches and short paired needles; dark flaky bark.",
+   "botanicalFoliageDimensionsBeforeProxy": {
+    "lengthMeters": [
+     0.025,
+     0.05
+    ],
+    "widthMeters": [
+     0.002,
+     0.004
+    ],
+    "qualification": "Earlier approximate botanical-size input; not individually verified measurements."
+   },
+   "visualScale": "Crown-scale render proxy: blade dimensions intentionally exaggerated to represent many omitted leaves or needle sprays on simplified branch sockets, not botanical measurements."
   }
  },
  {
@@ -3568,16 +3802,16 @@ export const northAmericanTreePresets = [
    "family": "needle-clusters",
    "ranges": {
     "lengthMeters": [
-     0.13,
-     0.24
+     0.8,
+     1.45
     ],
     "widthMeters": [
-     0.002,
-     0.004
+     0.065,
+     0.13
     ],
     "clusterMeters": [
-     1.1,
-     2.5
+     1.7,
+     3.3
     ],
     "density": [
      11,
@@ -3651,7 +3885,19 @@ export const northAmericanTreePresets = [
    "photographs": [
     "https://conservationseedlings.mtdnrc.gov/products/ponderosa-pine-east"
    ],
-   "notes": "Straight tall bole, irregular tiers of long tufted needles, orange-brown broad plated bark of mature trees."
+   "notes": "Straight tall bole, irregular tiers of long tufted needles, orange-brown broad plated bark of mature trees.",
+   "botanicalFoliageDimensionsBeforeProxy": {
+    "lengthMeters": [
+     0.13,
+     0.24
+    ],
+    "widthMeters": [
+     0.002,
+     0.004
+    ],
+    "qualification": "Earlier approximate botanical-size input; not individually verified measurements."
+   },
+   "visualScale": "Crown-scale render proxy: blade dimensions intentionally exaggerated to represent many omitted leaves or needle sprays on simplified branch sockets, not botanical measurements."
   }
  },
  {
@@ -3729,16 +3975,16 @@ export const northAmericanTreePresets = [
    "family": "needle-clusters",
    "ranges": {
     "lengthMeters": [
-     0.035,
-     0.07
+     0.45,
+     0.85
     ],
     "widthMeters": [
-     0.002,
-     0.004
+     0.045,
+     0.09
     ],
     "clusterMeters": [
-     0.65,
-     1.55
+     1.1,
+     2.2
     ],
     "density": [
      10,
@@ -3812,7 +4058,19 @@ export const northAmericanTreePresets = [
    "photographs": [
     "https://naturaledge.watersheds.ca/plants/lodgepole-pine/"
    ],
-   "notes": "Interior straight pole-like bole and narrow crown; this is the interior lodgepole form, not wind-pruned coastal shore pine."
+   "notes": "Interior straight pole-like bole and narrow crown; this is the interior lodgepole form, not wind-pruned coastal shore pine.",
+   "botanicalFoliageDimensionsBeforeProxy": {
+    "lengthMeters": [
+     0.035,
+     0.07
+    ],
+    "widthMeters": [
+     0.002,
+     0.004
+    ],
+    "qualification": "Earlier approximate botanical-size input; not individually verified measurements."
+   },
+   "visualScale": "Crown-scale render proxy: blade dimensions intentionally exaggerated to represent many omitted leaves or needle sprays on simplified branch sockets, not botanical measurements."
   }
  },
  {
@@ -3890,16 +4148,16 @@ export const northAmericanTreePresets = [
    "family": "scale-sprays",
    "ranges": {
     "lengthMeters": [
-     0.025,
-     0.05
+     0.3,
+     0.6
     ],
     "widthMeters": [
-     0.009,
-     0.019
+     0.16,
+     0.32
     ],
     "clusterMeters": [
-     0.5,
-     1.05
+     0.7,
+     1.4
     ],
     "density": [
      14,
@@ -3973,7 +4231,19 @@ export const northAmericanTreePresets = [
    "photographs": [
     "https://dendro.cnre.vt.edu/remarkableTree/detail.cfm?AutofieldforPrimaryKey=1593"
    ],
-   "notes": "Compact ascending evergreen crown; older open-grown trees may become broader. Fibrous grey-brown bark."
+   "notes": "Compact ascending evergreen crown; older open-grown trees may become broader. Fibrous grey-brown bark.",
+   "botanicalFoliageDimensionsBeforeProxy": {
+    "lengthMeters": [
+     0.025,
+     0.05
+    ],
+    "widthMeters": [
+     0.009,
+     0.019
+    ],
+    "qualification": "Earlier approximate botanical-size input; not individually verified measurements."
+   },
+   "visualScale": "Crown-scale render proxy: blade dimensions intentionally exaggerated to represent many omitted leaves or needle sprays on simplified branch sockets, not botanical measurements."
   }
  },
  {
@@ -4051,16 +4321,16 @@ export const northAmericanTreePresets = [
    "family": "scale-sprays",
    "ranges": {
     "lengthMeters": [
-     0.025,
-     0.05
+     0.35,
+     0.7
     ],
     "widthMeters": [
-     0.009,
-     0.019
+     0.18,
+     0.38
     ],
     "clusterMeters": [
-     0.5,
-     1.1
+     0.75,
+     1.5
     ],
     "density": [
      12,
@@ -4134,7 +4404,19 @@ export const northAmericanTreePresets = [
    "photographs": [
     "https://servescape.com/products/juniperus-bermudiana-bermuda-cedar"
    ],
-   "notes": "Rounded wide irregular mature island cedar, fibrous peeling bark and grey-green scale foliage."
+   "notes": "Rounded wide irregular mature island cedar, fibrous peeling bark and grey-green scale foliage.",
+   "botanicalFoliageDimensionsBeforeProxy": {
+    "lengthMeters": [
+     0.025,
+     0.05
+    ],
+    "widthMeters": [
+     0.009,
+     0.019
+    ],
+    "qualification": "Earlier approximate botanical-size input; not individually verified measurements."
+   },
+   "visualScale": "Crown-scale render proxy: blade dimensions intentionally exaggerated to represent many omitted leaves or needle sprays on simplified branch sockets, not botanical measurements."
   }
  },
  {
@@ -4212,16 +4494,16 @@ export const northAmericanTreePresets = [
    "family": "needle-clusters",
    "ranges": {
     "lengthMeters": [
-     0.15,
-     0.25
+     0.7,
+     1.35
     ],
     "widthMeters": [
-     0.002,
-     0.004
+     0.06,
+     0.12
     ],
     "clusterMeters": [
-     0.75,
-     1.7
+     1.4,
+     2.6
     ],
     "density": [
      8,
@@ -4295,7 +4577,19 @@ export const northAmericanTreePresets = [
    "photographs": [
     "https://www.botanicalrealm.com/plant-identification/caribbean-pine-pinus-caribaea/"
    ],
-   "notes": "High sparse rounded canopy above long straight clear stem, long needle bundles; distinguishes tropical open pine form."
+   "notes": "High sparse rounded canopy above long straight clear stem, long needle bundles; distinguishes tropical open pine form.",
+   "botanicalFoliageDimensionsBeforeProxy": {
+    "lengthMeters": [
+     0.15,
+     0.25
+    ],
+    "widthMeters": [
+     0.002,
+     0.004
+    ],
+    "qualification": "Earlier approximate botanical-size input; not individually verified measurements."
+   },
+   "visualScale": "Crown-scale render proxy: blade dimensions intentionally exaggerated to represent many omitted leaves or needle sprays on simplified branch sockets, not botanical measurements."
   }
  },
  {
@@ -4373,16 +4667,16 @@ export const northAmericanTreePresets = [
    "family": "needle-clusters",
    "ranges": {
     "lengthMeters": [
-     0.18,
-     0.3
+     0.8,
+     1.45
     ],
     "widthMeters": [
-     0.002,
-     0.004
+     0.075,
+     0.14
     ],
     "clusterMeters": [
-     1,
-     2.2
+     1.5,
+     2.8
     ],
     "density": [
      12,
@@ -4456,7 +4750,19 @@ export const northAmericanTreePresets = [
    "photographs": [
     "https://www.conifers.org/topics/Mexico050205.php"
    ],
-   "notes": "Substantial high rounded crown with long drooping needles, straight brown plated bole."
+   "notes": "Substantial high rounded crown with long drooping needles, straight brown plated bole.",
+   "botanicalFoliageDimensionsBeforeProxy": {
+    "lengthMeters": [
+     0.18,
+     0.3
+    ],
+    "widthMeters": [
+     0.002,
+     0.004
+    ],
+    "qualification": "Earlier approximate botanical-size input; not individually verified measurements."
+   },
+   "visualScale": "Crown-scale render proxy: blade dimensions intentionally exaggerated to represent many omitted leaves or needle sprays on simplified branch sockets, not botanical measurements."
   }
  },
  {
@@ -4534,16 +4840,16 @@ export const northAmericanTreePresets = [
    "family": "needle-clusters",
    "ranges": {
     "lengthMeters": [
-     0.1,
-     0.2
+     0.5,
+     1
     ],
     "widthMeters": [
-     0.002,
-     0.004
+     0.06,
+     0.12
     ],
     "clusterMeters": [
-     0.65,
-     1.55
+     0.95,
+     1.9
     ],
     "density": [
      13,
@@ -4617,7 +4923,19 @@ export const northAmericanTreePresets = [
    "photographs": [
     "https://www.conifers.org/pi/Pinus_hartwegii.php"
    ],
-   "notes": "Mountain pine with flattened rounded crown and dense coarse needle tufts; exposed treeline visual form."
+   "notes": "Mountain pine with flattened rounded crown and dense coarse needle tufts; exposed treeline visual form.",
+   "botanicalFoliageDimensionsBeforeProxy": {
+    "lengthMeters": [
+     0.1,
+     0.2
+    ],
+    "widthMeters": [
+     0.002,
+     0.004
+    ],
+    "qualification": "Earlier approximate botanical-size input; not individually verified measurements."
+   },
+   "visualScale": "Crown-scale render proxy: blade dimensions intentionally exaggerated to represent many omitted leaves or needle sprays on simplified branch sockets, not botanical measurements."
   }
  },
  {
@@ -4695,16 +5013,16 @@ export const northAmericanTreePresets = [
    "family": "leathery-broadleaf",
    "ranges": {
     "lengthMeters": [
-     0.055,
-     0.12
+     0.42,
+     0.82
     ],
     "widthMeters": [
-     0.035,
-     0.075
+     0.28,
+     0.54
     ],
     "clusterMeters": [
-     0.55,
-     1.1
+     0.7,
+     1.5
     ],
     "density": [
      12,
@@ -4778,7 +5096,19 @@ export const northAmericanTreePresets = [
    "photographs": [
     "https://www.acasia.mx/product-page/encino-mexicano"
    ],
-   "notes": "Small Mexican montane oak with rounded spreading canopy, thick obovate leaves and dark fissured bole. Leaf underside not separately modeled."
+   "notes": "Small Mexican montane oak with rounded spreading canopy, thick obovate leaves and dark fissured bole. Leaf underside not separately modeled.",
+   "botanicalFoliageDimensionsBeforeProxy": {
+    "lengthMeters": [
+     0.055,
+     0.12
+    ],
+    "widthMeters": [
+     0.035,
+     0.075
+    ],
+    "qualification": "Earlier approximate botanical-size input; not individually verified measurements."
+   },
+   "visualScale": "Crown-scale render proxy: blade dimensions intentionally exaggerated to represent many omitted leaves or needle sprays on simplified branch sockets, not botanical measurements."
   }
  },
  {
@@ -4856,16 +5186,16 @@ export const northAmericanTreePresets = [
    "family": "simple-broadleaf",
    "ranges": {
     "lengthMeters": [
-     0.08,
-     0.16
+     0.85,
+     1.5
     ],
     "widthMeters": [
-     0.07,
-     0.14
+     0.65,
+     1.05
     ],
     "clusterMeters": [
-     1,
-     2.1
+     1.5,
+     2.9
     ],
     "density": [
      14,
@@ -4939,7 +5269,19 @@ export const northAmericanTreePresets = [
    "photographs": [
     "https://statesymbolsusa.org/symbol-official-item/nebraska/state-tree/cottonwood"
    ],
-   "notes": "Tall riparian tree, upright spreading crown, deeply furrowed trunk and broad triangular foliage approximated by simple leaves."
+   "notes": "Tall riparian tree, upright spreading crown, deeply furrowed trunk and broad triangular foliage approximated by simple leaves.",
+   "botanicalFoliageDimensionsBeforeProxy": {
+    "lengthMeters": [
+     0.08,
+     0.16
+    ],
+    "widthMeters": [
+     0.07,
+     0.14
+    ],
+    "qualification": "Earlier approximate botanical-size input; not individually verified measurements."
+   },
+   "visualScale": "Crown-scale render proxy: blade dimensions intentionally exaggerated to represent many omitted leaves or needle sprays on simplified branch sockets, not botanical measurements."
   }
  },
  {
@@ -5017,16 +5359,16 @@ export const northAmericanTreePresets = [
    "family": "lobed-broadleaf",
    "ranges": {
     "lengthMeters": [
-     0.13,
-     0.25
+     0.95,
+     1.6
     ],
     "widthMeters": [
-     0.075,
-     0.15
+     0.55,
+     0.95
     ],
     "clusterMeters": [
-     1,
-     2.2
+     1.45,
+     2.8
     ],
     "density": [
      13,
@@ -5100,7 +5442,19 @@ export const northAmericanTreePresets = [
    "photographs": [
     "https://www.littleottertreefarm.com/Items/bur-oak"
    ],
-   "notes": "Broad open-grown prairie oak with thick bark, heavy spreading limbs and large lobed leaves; distinctive coarse corky character."
+   "notes": "Broad open-grown prairie oak with thick bark, heavy spreading limbs and large lobed leaves; distinctive coarse corky character.",
+   "botanicalFoliageDimensionsBeforeProxy": {
+    "lengthMeters": [
+     0.13,
+     0.25
+    ],
+    "widthMeters": [
+     0.075,
+     0.15
+    ],
+    "qualification": "Earlier approximate botanical-size input; not individually verified measurements."
+   },
+   "visualScale": "Crown-scale render proxy: blade dimensions intentionally exaggerated to represent many omitted leaves or needle sprays on simplified branch sockets, not botanical measurements."
   }
  },
  {
@@ -5178,16 +5532,16 @@ export const northAmericanTreePresets = [
    "family": "leathery-broadleaf",
    "ranges": {
     "lengthMeters": [
-     0.025,
-     0.07
+     0.5,
+     0.95
     ],
     "widthMeters": [
-     0.018,
-     0.042
+     0.32,
+     0.62
     ],
     "clusterMeters": [
-     0.65,
-     1.4
+     1,
+     2
     ],
     "density": [
      15,
@@ -5261,7 +5615,19 @@ export const northAmericanTreePresets = [
    "photographs": [
     "https://www.pinterest.com/pin/538954280383911830/"
    ],
-   "notes": "Low spreading crooked limbs and dense dome of small stiff cupped leaves; dark rough bark. Spiny leaf margins approximated."
+   "notes": "Low spreading crooked limbs and dense dome of small stiff cupped leaves; dark rough bark. Spiny leaf margins approximated.",
+   "botanicalFoliageDimensionsBeforeProxy": {
+    "lengthMeters": [
+     0.025,
+     0.07
+    ],
+    "widthMeters": [
+     0.018,
+     0.042
+    ],
+    "qualification": "Earlier approximate botanical-size input; not individually verified measurements."
+   },
+   "visualScale": "Crown-scale render proxy: blade dimensions intentionally exaggerated to represent many omitted leaves or needle sprays on simplified branch sockets, not botanical measurements."
   }
  },
  {
@@ -5339,16 +5705,16 @@ export const northAmericanTreePresets = [
    "family": "leathery-broadleaf",
    "ranges": {
     "lengthMeters": [
-     0.045,
-     0.11
+     0.65,
+     1.15
     ],
     "widthMeters": [
-     0.02,
-     0.05
+     0.35,
+     0.7
     ],
     "clusterMeters": [
-     0.85,
-     1.8
+     1.25,
+     2.5
     ],
     "density": [
      16,
@@ -5422,7 +5788,19 @@ export const northAmericanTreePresets = [
    "photographs": [
     "https://gardennplantation.blogspot.com/2020/12/southern-live-oak-tree.html"
    ],
-   "notes": "Extremely wide low canopy with massive near-horizontal twisting branches and thick dark bark; epiphytic Spanish moss absent."
+   "notes": "Extremely wide low canopy with massive near-horizontal twisting branches and thick dark bark; epiphytic Spanish moss absent.",
+   "botanicalFoliageDimensionsBeforeProxy": {
+    "lengthMeters": [
+     0.045,
+     0.11
+    ],
+    "widthMeters": [
+     0.02,
+     0.05
+    ],
+    "qualification": "Earlier approximate botanical-size input; not individually verified measurements."
+   },
+   "visualScale": "Crown-scale render proxy: blade dimensions intentionally exaggerated to represent many omitted leaves or needle sprays on simplified branch sockets, not botanical measurements."
   }
  },
  {
@@ -5500,16 +5878,16 @@ export const northAmericanTreePresets = [
    "family": "bipinnate-compound",
    "ranges": {
     "lengthMeters": [
-     0.11,
-     0.23
+     0.4,
+     0.75
     ],
     "widthMeters": [
-     0.06,
-     0.12
+     0.28,
+     0.52
     ],
     "clusterMeters": [
-     0.4,
-     0.9
+     0.6,
+     1.15
     ],
     "density": [
      9,
@@ -5583,7 +5961,19 @@ export const northAmericanTreePresets = [
    "photographs": [
     "https://www.bomengids.nl/uk/soortenusa/honey_mesquite__prosopis_glandulosa.html"
    ],
-   "notes": "Crooked low spreading or drooping limbs, dark rugged bark and light fine bipinnate canopy; thorns absent."
+   "notes": "Crooked low spreading or drooping limbs, dark rugged bark and light fine bipinnate canopy; thorns absent.",
+   "botanicalFoliageDimensionsBeforeProxy": {
+    "lengthMeters": [
+     0.11,
+     0.23
+    ],
+    "widthMeters": [
+     0.06,
+     0.12
+    ],
+    "qualification": "Earlier approximate botanical-size input; not individually verified measurements."
+   },
+   "visualScale": "Crown-scale render proxy: blade dimensions intentionally exaggerated to represent many omitted leaves or needle sprays on simplified branch sockets, not botanical measurements."
   }
  },
  {
@@ -5597,39 +5987,39 @@ export const northAmericanTreePresets = [
    }
   ],
   "skeleton": {
-   "family": "multi-stem",
+   "family": "tortuous",
    "ranges": {
     "heightMeters": [
-     3.5,
-     7
+     4,
+     6.7
     ],
     "diameterMeters": [
      0.12,
-     0.33
+     0.3
     ],
     "spreadFactor": [
-     0.75,
-     1.18
+     0.85,
+     1.15
     ],
     "crownStart": [
-     0,
-     0
+     0.13,
+     0.3
     ],
     "branchCount": [
-     5,
-     9
+     7,
+     12
     ],
     "branchInclinationDegrees": [
-     30,
-     52
+     22,
+     43
     ],
     "trunkCurvature": [
-     0.03,
-     0.12
+     0.025,
+     0.09
     ],
     "branchCurvature": [
-     0.18,
-     0.36
+     0.12,
+     0.3
     ],
     "trunkInclinationDegrees": [
      0,
@@ -5644,8 +6034,8 @@ export const northAmericanTreePresets = [
      0.9
     ],
     "branchAsymmetry": [
-     0.2,
-     0.42
+     0.24,
+     0.44
     ],
     "baseFlare": [
      0.03,
@@ -5661,20 +6051,20 @@ export const northAmericanTreePresets = [
    "family": "bipinnate-compound",
    "ranges": {
     "lengthMeters": [
-     0.025,
-     0.065
-    ],
-    "widthMeters": [
-     0.012,
-     0.032
-    ],
-    "clusterMeters": [
-     0.2,
+     0.25,
      0.5
     ],
+    "widthMeters": [
+     0.14,
+     0.3
+    ],
+    "clusterMeters": [
+     0.45,
+     0.95
+    ],
     "density": [
-     6,
-     12
+     8,
+     13
     ],
     "leafletCount": [
      3,
@@ -5739,12 +6129,27 @@ export const northAmericanTreePresets = [
   "research": {
    "status": "initial-visual-calibration",
    "botanical": [
-    "https://www.arboretum.arizona.edu/snyder-preserve-parkinsonia-microphylla"
+    "https://arboretum.arizona.edu/snyder-preserve-parkinsonia-microphylla",
+    "https://landscapeplants.oregonstate.edu/plants/parkinsonia-microphyllum",
+    "https://aznps.com/the-plant-list/?species=parkinsonia+microphylla"
    ],
    "photographs": [
-    "https://www.pinterest.com/pin/foothills-palo-verde-parkinsonia-microphylla--394346511139474243/"
+    "https://apps.cals.arizona.edu/arboretum/taxon.aspx?id=67",
+    "https://www.civanogrowers.com/plantcollection/parkinsonia-microphylla"
    ],
-   "notes": "Multi-stemmed airy crown and photosynthetic green bark. Succulent material is a color proxy, not true smooth palo verde bark; flower display absent."
+   "notes": "Low-forking but not ground-attached woody green stems; reference images show a short visible bole with ascending scaffold limbs and a broad fine-textured open crown. Tortuous form permits adjustable crown start; single shared basal bole approximates multiple trunks. Green succulent bark remains a color proxy, flowers and thorns absent.",
+   "botanicalFoliageDimensionsBeforeProxy": {
+    "lengthMeters": [
+     0.025,
+     0.065
+    ],
+    "widthMeters": [
+     0.012,
+     0.032
+    ],
+    "qualification": "Earlier approximate botanical-size input; not individually verified measurements."
+   },
+   "visualScale": "Crown-scale render proxy: blade dimensions intentionally exaggerated to represent many omitted leaves or needle sprays on simplified branch sockets, not botanical measurements."
   }
  },
  {
@@ -5822,16 +6227,16 @@ export const northAmericanTreePresets = [
    "family": "needle-sprays",
    "ranges": {
     "lengthMeters": [
-     0.012,
-     0.022
+     0.45,
+     0.85
     ],
     "widthMeters": [
-     0.002,
-     0.003
+     0.055,
+     0.105
     ],
     "clusterMeters": [
-     0.85,
-     1.9
+     1.2,
+     2.4
     ],
     "density": [
      13,
@@ -5905,7 +6310,19 @@ export const northAmericanTreePresets = [
    "photographs": [
     "https://www.treehelp.com/products/baldcypress-seeds"
    ],
-   "notes": "Feathery light foliage, straight tapering bole with flared base. Characteristic independent cypress knees not implemented."
+   "notes": "Feathery light foliage, straight tapering bole with flared base. Characteristic independent cypress knees not implemented.",
+   "botanicalFoliageDimensionsBeforeProxy": {
+    "lengthMeters": [
+     0.012,
+     0.022
+    ],
+    "widthMeters": [
+     0.002,
+     0.003
+    ],
+    "qualification": "Earlier approximate botanical-size input; not individually verified measurements."
+   },
+   "visualScale": "Crown-scale render proxy: blade dimensions intentionally exaggerated to represent many omitted leaves or needle sprays on simplified branch sockets, not botanical measurements."
   }
  },
  {
@@ -5983,16 +6400,16 @@ export const northAmericanTreePresets = [
    "family": "leathery-broadleaf",
    "ranges": {
     "lengthMeters": [
-     0.07,
-     0.15
+     0.4,
+     0.75
     ],
     "widthMeters": [
-     0.035,
-     0.075
+     0.25,
+     0.48
     ],
     "clusterMeters": [
-     0.45,
-     1.05
+     0.65,
+     1.3
     ],
     "density": [
      12,
@@ -6066,7 +6483,19 @@ export const northAmericanTreePresets = [
    "photographs": [
     "https://oceaninfo.com/plants/red-mangrove/"
    ],
-   "notes": "Provisional low coastal mangrove silhouette and thick glossy leaves. Root proxies cannot reproduce diagnostic curved aerial stilt roots; must not be considered faithful before geometry review."
+   "notes": "Provisional low coastal mangrove silhouette and thick glossy leaves. Root proxies cannot reproduce diagnostic curved aerial stilt roots; must not be considered faithful before geometry review.",
+   "botanicalFoliageDimensionsBeforeProxy": {
+    "lengthMeters": [
+     0.07,
+     0.15
+    ],
+    "widthMeters": [
+     0.035,
+     0.075
+    ],
+    "qualification": "Earlier approximate botanical-size input; not individually verified measurements."
+   },
+   "visualScale": "Crown-scale render proxy: blade dimensions intentionally exaggerated to represent many omitted leaves or needle sprays on simplified branch sockets, not botanical measurements."
   }
  },
  {
@@ -6144,16 +6573,16 @@ export const northAmericanTreePresets = [
    "family": "pinnate-compound",
    "ranges": {
     "lengthMeters": [
-     0.32,
-     0.6
+     1.05,
+     1.85
     ],
     "widthMeters": [
-     0.15,
-     0.34
+     0.65,
+     1.15
     ],
     "clusterMeters": [
-     1.2,
-     2.8
+     1.8,
+     3.5
     ],
     "density": [
      12,
@@ -6227,7 +6656,19 @@ export const northAmericanTreePresets = [
    "photographs": [
     "https://sheffields.com/seeds-for-sale/Swietenia/macrophylla/698928/Big-Leaf-Mahogany%2C-Honduras-Mahogany/Big-Leaf-Mahogany%2C-Honduras-Mahogany"
    ],
-   "notes": "Straight tall bole, broad rounded elevated crown, long glossy pinnate leaves; shallow root proxies approximate buttresses."
+   "notes": "Straight tall bole, broad rounded elevated crown, long glossy pinnate leaves; shallow root proxies approximate buttresses.",
+   "botanicalFoliageDimensionsBeforeProxy": {
+    "lengthMeters": [
+     0.32,
+     0.6
+    ],
+    "widthMeters": [
+     0.15,
+     0.34
+    ],
+    "qualification": "Earlier approximate botanical-size input; not individually verified measurements."
+   },
+   "visualScale": "Crown-scale render proxy: blade dimensions intentionally exaggerated to represent many omitted leaves or needle sprays on simplified branch sockets, not botanical measurements."
   }
  },
  {

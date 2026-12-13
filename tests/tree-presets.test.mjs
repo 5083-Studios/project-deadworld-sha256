@@ -23,3 +23,14 @@ for(const p of treePresets){
 assert.throws(()=>sampleTreePreset("invalid",0),RangeError);
 assert.throws(()=>sampleTreePreset(treePresets[0].id,-1),RangeError);
 console.log(treePresets.length+" presets x 6 seeds x 4 LODs validated");
+
+const palo=sampleTreePreset('parkinsonia-microphylla',42);
+assert.equal(palo.skeletonFamily,'tortuous');assert.ok(palo.skeletonOptions.crownStart>=.13&&palo.skeletonOptions.crownStart<=.30);
+const sag=sampleTreePreset('carnegiea-gigantea',42);assert.ok(sag.skeletonOptions.heightMeters<=9.5&&sag.skeletonOptions.diameterMeters<=.55);
+const sab=generatePresetTree('sabal-palmetto',42);
+assert.ok(sab.foliage.instances.length>=24);
+const elevations=sab.foliage.instances.map(i=>i.matrix[9]/Math.hypot(...i.matrix.slice(8,11)));
+assert.ok(Math.min(...elevations)<-.3&&Math.max(...elevations)>.3,'full fan crown elevation');
+const medium=buildOptimizedTreeFoliageLod(sab.foliage,'medium'),low=buildOptimizedTreeFoliageLod(sab.foliage,'low');
+assert.equal(medium.batches.reduce((n,b)=>n+b.instanceCount,0),sab.foliage.instances.length);
+assert.equal(low.batches.reduce((n,b)=>n+b.instanceCount,0),Math.ceil(sab.foliage.instances.length/2));

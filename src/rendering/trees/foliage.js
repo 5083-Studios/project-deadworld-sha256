@@ -129,10 +129,11 @@ function geometry(family,p,lod){
     blade(root(.92),[0,-p.curvature,1],L*.09,W*.08,p.curvature);
   }else if(shape==="fan"){
     const n=Math.max(3,reduced(p.leafletCount));
-    rachis([0,0,0],[0,0,1],L*.35,W*.025);
+    // Fan frond total length includes its prominent petiole.
+    rachis([0,0,0],[0,0,1],L*.48,W*.025);
     for(let i=0;i<n;i++){
       const a=-1.45+2.9*i/(n-1),d=direction(a,0);
-      blade([0,0,L*.35],d,L*.65*(.75+.25*Math.cos(a)),W/n*2.2,p.curvature);
+      blade([0,0,L*.48],d,L*.52*(.78+.22*Math.cos(a)),W/n*2.5,p.curvature);
     }
   }else if(shape==="rosette"){
     blade([0,0,0],[0,.5,1],L,W,p.curvature,"needle");
@@ -178,7 +179,10 @@ export function generateTreeFoliage(skeleton,family,options={}){
     const [x,y,z]=basis(socket.direction);
     for(let slot=0;slot<p.density;slot++){
       const id=socket.id*32+slot,az=slot*2.399963+(mix(skeleton.seed,id,1)-.5)*p.angularVariation*Math.PI;
-      const incline=(p.orientation-p.droop+(mix(skeleton.seed,id,2)-.5)*p.angularVariation*60)*rad;
+      // Fan palms carry upper, middle and lower fronds, not a flat radial ring.
+      // Cycle three strata rather than contiguous groups, preserving strata at lower LOD.
+      const fanLayer=family==="fan-fronds"?[-42,0,42][slot%3]:0;
+      const incline=Math.max(-80,Math.min(80,p.orientation-p.droop+fanLayer+(mix(skeleton.seed,id,2)-.5)*p.angularVariation*60))*rad;
       const outward=[Math.cos(az)*Math.cos(incline),Math.sin(incline),Math.sin(az)*Math.cos(incline)];
       // Palm axes fan out horizontally even when the terminal socket is vertical.
       const radial=add(mul(x,Math.cos(az)),mul(y,Math.sin(az)));
@@ -193,14 +197,18 @@ export function generateTreeFoliage(skeleton,family,options={}){
   return freeze({family,seed:skeleton.seed,parameters:freeze(p),instances:freeze(instances),bounds:freeze({min:freeze(min),max:freeze(max)})});
 }
 export const MAX_FOLIAGE_TRIANGLES_PER_SPECIMEN=1000000;
+// Fan palms have only one socket. Retain more of their small frond population.
+export function foliageLodStep(family,lod){
+ return lod==="detailed"?1:family==="fan-fronds"?(lod==="medium"?1:2):(lod==="medium"?2:4);
+}
 export function buildTreeFoliageLod(foliage,lod){
   if(!["detailed","medium","low","impostor"].includes(lod))throw RangeError("Unknown foliage LOD");
   if(lod==="impostor")return {lod,kind:"impostor",bounds:foliage.bounds,viewCount:8,geometry:null};
   if(foliage.family==="none")return {lod,kind:"mesh",bounds:foliage.bounds,geometry:null,instanceIds:[],matrices:new Float32Array(0),instanceCount:0};
   const geometryData=geometry(foliage.family,foliage.parameters,lod);
   const p=foliage.parameters;
-  const geometryKey=JSON.stringify([1,foliage.family,lod,p.lengthMeters,p.widthMeters,p.clusterMeters,p.leafletCount,p.curvature]);
-  const step=lod==="detailed"?1:lod==="medium"?2:4;
+  const geometryKey=JSON.stringify([foliage.family==="fan-fronds"?2:1,foliage.family,lod,p.lengthMeters,p.widthMeters,p.clusterMeters,p.leafletCount,p.curvature]);
+  const step=foliageLodStep(foliage.family,lod);
   const items=foliage.instances.filter(x=>x.slot%step===0);
   if(geometryData.indices.length/3*items.length>MAX_FOLIAGE_TRIANGLES_PER_SPECIMEN)throw RangeError("Foliage triangle safety limit exceeded; reduce density or leaflet count");
   const matrices=new Float32Array(items.length*16);

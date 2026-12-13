@@ -33,7 +33,7 @@
 <label for="sizeJitter">Additional skeleton size variation <output id="sizeJitterValue"></output></label><input id="sizeJitter" type="range" min="0" max=".45" step=".01" value=".2">
 <label for="branches">Primary branches <output id="branchesValue"></output></label><input id="branches" type="range" min="0" max="32" step="1" value="18">
 <hr><label for="foliage">Compatible foliage family</label><select id="foliage"></select>
-<div id="foliageControls"></div>
+<p>Preset blade sizes for nonterminal foliage are render proxies for omitted fine twigs and leaves, not literal botanical measurements. Palm and fern lengths include the frond stalk.</p><div id="foliageControls"></div>
 <label><input id="showFoliage" type="checkbox" checked> Show foliage</label>
 <label for="phenology">Phenology preview (illustrative)</label><select id="phenology"><option value="manual">Manual coverage / growth</option><option>evergreen</option><option>temperate-deciduous</option><option>dry-deciduous</option></select>
 <label for="phase">Year phase <output id="phaseValue"></output></label><input id="phase" type="range" min="0" max="1" step=".01" value=".5">
@@ -259,7 +259,7 @@ for(const family of Object.keys(treeSkeletonFamilies)){
 const structuralFields=[["crown","crownStart",100],["lean","trunkInclinationDegrees",1],["trunkCurve","trunkCurvature",100],["branchCurve","branchCurvature",100],["branchAngle","branchInclinationDegrees",1],["trunkTaper","trunkTaper",100],["branchTaper","branchTaper",100],["asymmetry","branchAsymmetry",100]];
 const geometryInputs=["height","diameter","spread","branches",...structuralFields.map(f=>f[0]),"flare","sizeJitter"];
 const foliageFields=[
- ["lengthMeters","Leaf / frond length (m)",.01,8,.01],["widthMeters","Leaf / frond width (m)",.002,5,.001],
+ ["lengthMeters","Visual blade / frond length (m)",.01,8,.01],["widthMeters","Visual blade / frond width (m)",.002,5,.001],
  ["clusterMeters","Shoot length (m)",.02,5,.01],["density","Shoots / fronds per socket",0,32,1],
  ["leafletCount","Leaflets / needles",1,32,1],["curvature","Blade curvature",0,1,.01],
  ["coverage","Socket coverage",0,1,.01],["growth","Growth factor",0,1,.01],

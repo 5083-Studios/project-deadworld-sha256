@@ -1,6 +1,6 @@
 // Surface-only CPU foliage LOD and reusable, material-neutral cluster atlas.
 // No GL or calendar dependencies. All geometry uses the original local metres.
-import {buildTreeFoliageLod,MAX_FOLIAGE_TRIANGLES_PER_SPECIMEN} from "./foliage.js";
+import {buildTreeFoliageLod,MAX_FOLIAGE_TRIANGLES_PER_SPECIMEN,foliageLodStep} from "./foliage.js";
 export const CLUSTER_TILE_SIZE=128;
 const T=CLUSTER_TILE_SIZE,W=T*2,H=T,PAD=4;
 const base=(foliage,lod)=>buildTreeFoliageLod({...foliage,instances:[]},lod);
@@ -83,12 +83,15 @@ export function buildOptimizedTreeFoliageLod(foliage,lod,{legacy=false}={}){
  if(lod==="impostor")return {lod,kind:"impostor",bounds:foliage.bounds,viewCount:8,batches:[],triangles:0,legacyTriangles:0};
  if(foliage.family==="none")return {lod,bounds:foliage.bounds,batches:[],triangles:0,legacyTriangles:0,clusterSource:null,clusterKey:null};
  const original=base(foliage,lod),detail=lod==="detailed"?original:base(foliage,"detailed");
- const step=lod==="detailed"?1:lod==="medium"?2:4;
+ const step=foliageLodStep(foliage.family,lod);
  const items=foliage.instances.filter(x=>x.slot%step===0);
  const legacyTriangles=original.geometry.indices.length/3*items.length;
  const batches=[];
- const solid=legacy?items:lod==="detailed"?items.filter(x=>(x.socketId+x.slot)%8===0):[];
- const textured=legacy?[]:items.filter(x=>lod!=="detailed"||(x.socketId+x.slot)%8!==0);
+ // Fan crowns have few large individual fronds, so use a greater solid share
+ // at detailed LOD while preserving instancing and the existing card path.
+ const divisor=foliage.family==="fan-fronds"?4:8;
+ const solid=legacy?items:lod==="detailed"?items.filter(x=>(x.socketId+x.slot)%divisor===0):[];
+ const textured=legacy?[]:items.filter(x=>lod!=="detailed"||(x.socketId+x.slot)%divisor!==0);
  if(solid.length)batches.push(batch(original.geometry,solid,false,original.geometryKey,foliage.seed));
  const clusterKey=textured.length?"cluster-v1:"+detail.geometryKey:null;
  if(textured.length)batches.push(batch(cards(detail.geometry),textured,true,clusterKey,foliage.seed));
