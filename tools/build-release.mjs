@@ -19,7 +19,8 @@ const requiredAssets=[
   'src/world-data/soil-pilot-LICENSE.md','assets/ui/main-menu.svg',
   'assets/audio/menu-theme.mp3','assets/audio/LICENSE.md',
   'assets/ecosystems/manifest.json','assets/ecosystems/ecosystems.bin','assets/ecosystems/catalog.json',
-  'assets/vegetation/grass-ecoregions.json'
+  'assets/vegetation/grass-ecoregions.json',
+  'assets/vegetation/tree-ecoregions.json'
 ];
 const tilePrefix='assets/terrain/global-v2/';
 

@@ -22,7 +22,8 @@ try {
     'assets/catalogs/stars.bin','assets/catalogs/catalog-license.txt','assets/soil/soil-global.bin.gz',
     'assets/soil/soil-global.json','assets/soil/LICENSE.md','assets/textures/soil.jpg',
     'src/world-data/soil-pilot-LICENSE.md','assets/ui/main-menu.svg','assets/audio/menu-theme.mp3','assets/audio/LICENSE.md',
-    'assets/vegetation/grass-ecoregions.json']) await put(path,path);
+    'assets/vegetation/grass-ecoregions.json','assets/vegetation/tree-ecoregions.json']) await put(path,path);
+  for(const path of ['src/rendering/tree-renderer.js','src/rendering/trees/skeleton.js','src/rendering/trees/presets/north-america.js','src/world-data/tree-ecoregions.js']) await put(path,path);
   await put('launcher.html','<!doctype html><html><head></head><body>launcher</body></html>');
   for(let north=-75;north<=90;north+=15)for(let west=-180;west<=165;west+=15)
     await put(tileRoot+'etopo_2022_v1_15s_'+(north<0?'s':'n')+String(Math.abs(north)).padStart(2,'0')+
@@ -54,10 +55,14 @@ try {
   assert.equal(await readFile(join(out,'release-content',manifest.releaseId,'assets/ui/main-menu.svg'),'utf8'),'assets/ui/main-menu.svg');
   assert(manifest.files.some(f=>f.path==='assets/ui/main-menu.svg'));
   for(const path of ['assets/ecosystems/manifest.json','assets/ecosystems/ecosystems.bin',
-    'assets/ecosystems/catalog.json','assets/vegetation/grass-ecoregions.json']){
+    'assets/ecosystems/catalog.json','assets/vegetation/grass-ecoregions.json','assets/vegetation/tree-ecoregions.json']){
     assert(manifest.files.some(f=>f.path===path));
     assert.deepEqual(await readFile(join(out,'release-content',manifest.releaseId,path)),await readFile(join(root,path)));
     assert.throws(()=>releaseInventory(git('ls-files').toString().trim().split('\n').filter(p=>p!==path)),/Missing tracked/);
+  }
+  for(const path of ['src/rendering/tree-renderer.js','src/rendering/trees/skeleton.js','src/rendering/trees/presets/north-america.js','src/world-data/tree-ecoregions.js']){
+    assert(manifest.files.some(f=>f.path===path));
+    assert.equal(await readFile(join(out,'release-content',manifest.releaseId,path),'utf8'),path);
   }
   assert(!manifest.files.some(f=>f.path.endsWith('.zip')));
   assert.equal(manifest.files.filter(f=>f.path.endsWith('_surface.bin')).length,288);
