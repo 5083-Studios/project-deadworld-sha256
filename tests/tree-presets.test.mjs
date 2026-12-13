@@ -212,3 +212,12 @@ for(const seed of [0,1,42,57,123456,4294967295]){
  assert.equal(sampleTreePreset("prunus-scoparia",seed).skeletonOptions.crownStart,0);
  assert.equal(sampleTreePreset("cedrus-libani",seed).skeletonFamily,"tiered");
 }
+
+// Second Middle Eastern increment: Cyprus, Hyrcanian and southern Arabian forms.
+for(const id of ["cedrus-brevifolia","quercus-alnifolia","quercus-calliprinos","albizia-julibrissin","gleditsia-caspica","dracaena-serrulata","boswellia-elongata","moringa-peregrina","ficus-vasta"])assert.ok(treePresets.some(p=>p.id===id),id);
+for(const seed of [0,1,42,57,123456,4294967295]){
+ assert.equal(sampleTreePreset("quercus-alnifolia",seed).skeletonFamily,"multi-stem");
+ assert.equal(sampleTreePreset("dracaena-serrulata",seed).foliageFamily,"succulent-rosettes");
+ assert.ok(sampleTreePreset("prosopis-cineraria",seed).foliageOptions.leafletCount<=6);
+ assert.equal(sampleTreePreset("albizia-julibrissin",seed).skeletonFamily,"umbrella");
+}

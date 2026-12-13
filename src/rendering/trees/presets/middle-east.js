@@ -2042,12 +2042,12 @@ export const middleEasternTreePresets = [
      1.4
     ],
     "density": [
-     6,
-     10
-    ],
-    "leafletCount": [
      5,
      8
+    ],
+    "leafletCount": [
+     4,
+     6
     ],
     "curvature": [
      0.08,
@@ -2113,7 +2113,7 @@ export const middleEasternTreePresets = [
    "photographs": [
     "https://finecity.ae/products/prosopis-cineraria-ghaf-national-tree-of-uae"
    ],
-   "notes": "Light feathery irregular broad crown, grey bark and crooked bole; large open-grown form, small leaflets proxy.",
+   "notes": "Light feathery irregular broad crown, grey bark and crooked bole; large open-grown form, small leaflets proxy. Bounded compound geometry: 5–8 shoots and 4–6 leaflet proxy pairs, with crown-scale length unchanged.",
    "visualScale": "Crown-scale render proxies for omitted branching and foliage; not literal blade dimensions. Terminal succulent foliage uses restrained dimensions."
   }
  },
@@ -3415,6 +3415,1475 @@ export const middleEasternTreePresets = [
     "https://botany.cz/cs/euphorbiaceae/"
    ],
    "notes": "Low wide umbrella of fine upright photosynthetic stems, not actual rosette leaves; geometry proxy; no cactus introduced.",
+   "visualScale": "Crown-scale render proxies for omitted branching and foliage; not literal blade dimensions. Terminal succulent foliage uses restrained dimensions."
+  }
+ },
+ {
+  "id": "cedrus-brevifolia",
+  "species": [
+   {
+    "scientificName": "Cedrus brevifolia",
+    "commonNames": [
+     "Cyprus cedar"
+    ]
+   }
+  ],
+  "skeleton": {
+   "family": "tiered",
+   "ranges": {
+    "heightMeters": [
+     13,
+     25
+    ],
+    "diameterMeters": [
+     0.45,
+     1.05
+    ],
+    "spreadFactor": [
+     0.68,
+     0.97
+    ],
+    "crownStart": [
+     0.28,
+     0.43
+    ],
+    "branchCount": [
+     16,
+     22
+    ],
+    "branchInclinationDegrees": [
+     1,
+     13
+    ],
+    "trunkCurvature": [
+     0.02,
+     0.08
+    ],
+    "branchCurvature": [
+     0.07,
+     0.18
+    ],
+    "trunkInclinationDegrees": [
+     0,
+     3
+    ],
+    "trunkTaper": [
+     0.69,
+     0.87
+    ],
+    "branchTaper": [
+     0.7,
+     0.86
+    ],
+    "branchAsymmetry": [
+     0.1,
+     0.25
+    ],
+    "baseFlare": [
+     0.03,
+     0.2
+    ],
+    "sizeVariation": [
+     0,
+     0
+    ]
+   }
+  },
+  "foliage": {
+   "family": "needle-clusters",
+   "ranges": {
+    "lengthMeters": [
+     0.45,
+     0.82
+    ],
+    "widthMeters": [
+     0.045,
+     0.085
+    ],
+    "clusterMeters": [
+     1.15,
+     1.95
+    ],
+    "density": [
+     12,
+     18
+    ],
+    "leafletCount": [
+     6,
+     9
+    ],
+    "curvature": [
+     0.08,
+     0.2
+    ],
+    "droop": [
+     5,
+     17
+    ],
+    "orientation": [
+     5,
+     19
+    ],
+    "distribution": [
+     0.65,
+     0.87
+    ],
+    "sizeVariation": [
+     0.12,
+     0.25
+    ],
+    "angularVariation": [
+     0.15,
+     0.35
+    ],
+    "coverage": [
+     1,
+     1
+    ],
+    "growth": [
+     1,
+     1
+    ]
+   }
+  },
+  "bark": {
+   "family": "fine-scaly",
+   "ranges": {
+    "variation": [
+     0.06,
+     0.13
+    ],
+    "maturity": [
+     0.85,
+     1
+    ]
+   }
+  },
+  "material": {
+   "family": "blue-needles",
+   "ranges": {
+    "variation": [
+     0.08,
+     0.16
+    ]
+   }
+  },
+  "research": {
+   "status": "provisional-regional-calibration",
+   "botanical": [
+    "https://www.conifers.org/pi/Cedrus_brevifolia.php",
+    "https://www.treesandshrubsonline.org/articles/cedrus/cedrus-brevifolia/"
+   ],
+   "photographs": [
+    "https://www.conifers.org/pi/Cedrus_brevifolia.php"
+   ],
+   "notes": "Cyprus endemic with finer shorter needles, smaller build, bluish layered foliage; sometimes classified as C. libani subsp. brevifolia; distinct visual identity, not counted as another taxon under that synonym.",
+   "visualScale": "Crown-scale render proxies for omitted branching and foliage; not literal blade dimensions. Terminal succulent foliage uses restrained dimensions."
+  }
+ },
+ {
+  "id": "quercus-alnifolia",
+  "species": [
+   {
+    "scientificName": "Quercus alnifolia",
+    "commonNames": [
+     "Cyprus golden oak"
+    ]
+   }
+  ],
+  "skeleton": {
+   "family": "multi-stem",
+   "ranges": {
+    "heightMeters": [
+     3,
+     7
+    ],
+    "diameterMeters": [
+     0.15,
+     0.42
+    ],
+    "spreadFactor": [
+     0.9,
+     1.25
+    ],
+    "crownStart": [
+     0,
+     0
+    ],
+    "branchCount": [
+     8,
+     14
+    ],
+    "branchInclinationDegrees": [
+     32,
+     52
+    ],
+    "trunkCurvature": [
+     0.035,
+     0.12
+    ],
+    "branchCurvature": [
+     0.1,
+     0.24
+    ],
+    "trunkInclinationDegrees": [
+     0,
+     6
+    ],
+    "trunkTaper": [
+     0.69,
+     0.87
+    ],
+    "branchTaper": [
+     0.7,
+     0.86
+    ],
+    "branchAsymmetry": [
+     0.15,
+     0.35
+    ],
+    "baseFlare": [
+     0.03,
+     0.2
+    ],
+    "sizeVariation": [
+     0,
+     0
+    ]
+   }
+  },
+  "foliage": {
+   "family": "leathery-broadleaf",
+   "ranges": {
+    "lengthMeters": [
+     0.43,
+     0.76
+    ],
+    "widthMeters": [
+     0.28,
+     0.49
+    ],
+    "clusterMeters": [
+     0.47,
+     0.85
+    ],
+    "density": [
+     12,
+     18
+    ],
+    "leafletCount": [
+     6,
+     8
+    ],
+    "curvature": [
+     0.08,
+     0.2
+    ],
+    "droop": [
+     5,
+     17
+    ],
+    "orientation": [
+     5,
+     19
+    ],
+    "distribution": [
+     0.65,
+     0.87
+    ],
+    "sizeVariation": [
+     0.12,
+     0.25
+    ],
+    "angularVariation": [
+     0.15,
+     0.35
+    ],
+    "coverage": [
+     1,
+     1
+    ],
+    "growth": [
+     1,
+     1
+    ]
+   }
+  },
+  "bark": {
+   "family": "fine-scaly",
+   "ranges": {
+    "variation": [
+     0.06,
+     0.13
+    ],
+    "maturity": [
+     0.85,
+     1
+    ]
+   }
+  },
+  "material": {
+   "family": "sclerophyll",
+   "ranges": {
+    "variation": [
+     0.08,
+     0.16
+    ]
+   }
+  },
+  "research": {
+   "status": "provisional-regional-calibration",
+   "botanical": [
+    "https://www.treesandshrubsonline.org/articles/quercus/quercus-alnifolia/",
+    "https://publications.gov.cy/assets/user/publications/2025/2025_198/HTML/18/"
+   ],
+   "photographs": [
+    "https://www.pinterest.com/pin/cyprus-quercus-alnifolia--376754325053436798/"
+   ],
+   "notes": "Compact dense evergreen shrub-tree, glossy round leaves with golden underside (not represented by current material); low stems and rounded crown.",
+   "visualScale": "Crown-scale render proxies for omitted branching and foliage; not literal blade dimensions. Terminal succulent foliage uses restrained dimensions."
+  }
+ },
+ {
+  "id": "quercus-calliprinos",
+  "species": [
+   {
+    "scientificName": "Quercus calliprinos",
+    "commonNames": [
+     "Palestine oak",
+     "Hermes oak"
+    ]
+   }
+  ],
+  "skeleton": {
+   "family": "tortuous",
+   "ranges": {
+    "heightMeters": [
+     4,
+     11
+    ],
+    "diameterMeters": [
+     0.26,
+     0.85
+    ],
+    "spreadFactor": [
+     1,
+     1.4
+    ],
+    "crownStart": [
+     0.19,
+     0.36
+    ],
+    "branchCount": [
+     9,
+     15
+    ],
+    "branchInclinationDegrees": [
+     14,
+     36
+    ],
+    "trunkCurvature": [
+     0.07,
+     0.19
+    ],
+    "branchCurvature": [
+     0.2,
+     0.4
+    ],
+    "trunkInclinationDegrees": [
+     0,
+     6
+    ],
+    "trunkTaper": [
+     0.69,
+     0.87
+    ],
+    "branchTaper": [
+     0.7,
+     0.86
+    ],
+    "branchAsymmetry": [
+     0.15,
+     0.35
+    ],
+    "baseFlare": [
+     0.03,
+     0.2
+    ],
+    "sizeVariation": [
+     0,
+     0
+    ]
+   }
+  },
+  "foliage": {
+   "family": "leathery-broadleaf",
+   "ranges": {
+    "lengthMeters": [
+     0.52,
+     0.95
+    ],
+    "widthMeters": [
+     0.29,
+     0.5
+    ],
+    "clusterMeters": [
+     0.72,
+     1.25
+    ],
+    "density": [
+     12,
+     18
+    ],
+    "leafletCount": [
+     7,
+     9
+    ],
+    "curvature": [
+     0.08,
+     0.2
+    ],
+    "droop": [
+     5,
+     17
+    ],
+    "orientation": [
+     5,
+     19
+    ],
+    "distribution": [
+     0.65,
+     0.87
+    ],
+    "sizeVariation": [
+     0.12,
+     0.25
+    ],
+    "angularVariation": [
+     0.15,
+     0.35
+    ],
+    "coverage": [
+     1,
+     1
+    ],
+    "growth": [
+     1,
+     1
+    ]
+   }
+  },
+  "bark": {
+   "family": "dark-irregular-cracked",
+   "ranges": {
+    "variation": [
+     0.06,
+     0.13
+    ],
+    "maturity": [
+     0.85,
+     1
+    ]
+   }
+  },
+  "material": {
+   "family": "sclerophyll",
+   "ranges": {
+    "variation": [
+     0.08,
+     0.16
+    ]
+   }
+  },
+  "research": {
+   "status": "provisional-regional-calibration",
+   "botanical": [
+    "https://www.rhs.org.uk/plants/24356/quercus-calliprinos/details",
+    "https://goodlifegarden.ucdavis.edu/dedications/mosaic-tree-plaque"
+   ],
+   "photographs": [
+    "https://www.plantarium.ru/page/image/id/166094.html"
+   ],
+   "notes": "Mature eastern Mediterranean tree form with broad irregular rounded crown and thick bole; distinct taller morphotype from existing kermes oak scrub, sometimes treated as Q. coccifera subsp. calliprinos. Smaller scrub not duplicated.",
+   "visualScale": "Crown-scale render proxies for omitted branching and foliage; not literal blade dimensions. Terminal succulent foliage uses restrained dimensions."
+  }
+ },
+ {
+  "id": "albizia-julibrissin",
+  "species": [
+   {
+    "scientificName": "Albizia julibrissin",
+    "commonNames": [
+     "Persian silk tree",
+     "Silk tree"
+    ]
+   }
+  ],
+  "skeleton": {
+   "family": "umbrella",
+   "ranges": {
+    "heightMeters": [
+     6,
+     12
+    ],
+    "diameterMeters": [
+     0.24,
+     0.58
+    ],
+    "spreadFactor": [
+     0.82,
+     1.2
+    ],
+    "crownStart": [
+     0.39,
+     0.58
+    ],
+    "branchCount": [
+     8,
+     12
+    ],
+    "branchInclinationDegrees": [
+     5,
+     20
+    ],
+    "trunkCurvature": [
+     0.03,
+     0.1
+    ],
+    "branchCurvature": [
+     0.13,
+     0.25
+    ],
+    "trunkInclinationDegrees": [
+     0,
+     6
+    ],
+    "trunkTaper": [
+     0.69,
+     0.87
+    ],
+    "branchTaper": [
+     0.7,
+     0.86
+    ],
+    "branchAsymmetry": [
+     0.15,
+     0.35
+    ],
+    "baseFlare": [
+     0.03,
+     0.2
+    ],
+    "sizeVariation": [
+     0,
+     0
+    ]
+   }
+  },
+  "foliage": {
+   "family": "bipinnate-compound",
+   "ranges": {
+    "lengthMeters": [
+     0.85,
+     1.45
+    ],
+    "widthMeters": [
+     0.49,
+     0.86
+    ],
+    "clusterMeters": [
+     1.1,
+     1.8
+    ],
+    "density": [
+     5,
+     8
+    ],
+    "leafletCount": [
+     4,
+     6
+    ],
+    "curvature": [
+     0.08,
+     0.2
+    ],
+    "droop": [
+     5,
+     17
+    ],
+    "orientation": [
+     5,
+     19
+    ],
+    "distribution": [
+     0.65,
+     0.87
+    ],
+    "sizeVariation": [
+     0.12,
+     0.25
+    ],
+    "angularVariation": [
+     0.15,
+     0.35
+    ],
+    "coverage": [
+     1,
+     1
+    ],
+    "growth": [
+     1,
+     1
+    ]
+   }
+  },
+  "bark": {
+   "family": "smooth-grey",
+   "ranges": {
+    "variation": [
+     0.06,
+     0.13
+    ],
+    "maturity": [
+     0.85,
+     1
+    ]
+   }
+  },
+  "material": {
+   "family": "temperate-deciduous",
+   "ranges": {
+    "variation": [
+     0.08,
+     0.16
+    ]
+   }
+  },
+  "research": {
+   "status": "provisional-regional-calibration",
+   "botanical": [
+    "https://www.worldfloraonline.org/taxon/wfo-0000173835",
+    "https://www.treesandshrubsonline.org/articles/albizia/albizia-julibrissin/"
+   ],
+   "photographs": [
+    "https://csemetecentrum.hu/selyemakac-albizia-julibrissin"
+   ],
+   "notes": "Broad horizontally spreading crown, finely divided leaves, smooth grey bole; flowers excluded, shared Asian range.",
+   "visualScale": "Crown-scale render proxies for omitted branching and foliage; not literal blade dimensions. Terminal succulent foliage uses restrained dimensions."
+  }
+ },
+ {
+  "id": "gleditsia-caspica",
+  "species": [
+   {
+    "scientificName": "Gleditsia caspica",
+    "commonNames": [
+     "Caspian locust"
+    ]
+   }
+  ],
+  "skeleton": {
+   "family": "decurrent",
+   "ranges": {
+    "heightMeters": [
+     8,
+     18
+    ],
+    "diameterMeters": [
+     0.32,
+     0.7
+    ],
+    "spreadFactor": [
+     0.85,
+     1.14
+    ],
+    "crownStart": [
+     0.27,
+     0.43
+    ],
+    "branchCount": [
+     9,
+     15
+    ],
+    "branchInclinationDegrees": [
+     22,
+     39
+    ],
+    "trunkCurvature": [
+     0.02,
+     0.1
+    ],
+    "branchCurvature": [
+     0.12,
+     0.27
+    ],
+    "trunkInclinationDegrees": [
+     0,
+     6
+    ],
+    "trunkTaper": [
+     0.69,
+     0.87
+    ],
+    "branchTaper": [
+     0.7,
+     0.86
+    ],
+    "branchAsymmetry": [
+     0.15,
+     0.35
+    ],
+    "baseFlare": [
+     0.03,
+     0.2
+    ],
+    "sizeVariation": [
+     0,
+     0
+    ]
+   }
+  },
+  "foliage": {
+   "family": "pinnate-compound",
+   "ranges": {
+    "lengthMeters": [
+     0.83,
+     1.45
+    ],
+    "widthMeters": [
+     0.39,
+     0.73
+    ],
+    "clusterMeters": [
+     1,
+     1.8
+    ],
+    "density": [
+     8,
+     13
+    ],
+    "leafletCount": [
+     6,
+     9
+    ],
+    "curvature": [
+     0.08,
+     0.2
+    ],
+    "droop": [
+     5,
+     17
+    ],
+    "orientation": [
+     5,
+     19
+    ],
+    "distribution": [
+     0.65,
+     0.87
+    ],
+    "sizeVariation": [
+     0.12,
+     0.25
+    ],
+    "angularVariation": [
+     0.15,
+     0.35
+    ],
+    "coverage": [
+     1,
+     1
+    ],
+    "growth": [
+     1,
+     1
+    ]
+   }
+  },
+  "bark": {
+   "family": "interlocking-ridges",
+   "ranges": {
+    "variation": [
+     0.06,
+     0.13
+    ],
+    "maturity": [
+     0.85,
+     1
+    ]
+   }
+  },
+  "material": {
+   "family": "temperate-deciduous",
+   "ranges": {
+    "variation": [
+     0.08,
+     0.16
+    ]
+   }
+  },
+  "research": {
+   "status": "provisional-regional-calibration",
+   "botanical": [
+    "https://www.treesandshrubsonline.org/articles/gleditsia/gleditsia-caspica/",
+    "https://bcarboretum.org/plants/genus/Gleditsia/species/caspica"
+   ],
+   "photographs": [
+    "https://davisla.wordpress.com/2015/10/05/gleditsia-caspica/"
+   ],
+   "notes": "Rounded open compound-leaf canopy, stout branching; prominent woody trunk thorns are not supported, height range provisional.",
+   "visualScale": "Crown-scale render proxies for omitted branching and foliage; not literal blade dimensions. Terminal succulent foliage uses restrained dimensions."
+  }
+ },
+ {
+  "id": "dracaena-serrulata",
+  "species": [
+   {
+    "scientificName": "Dracaena serrulata",
+    "commonNames": [
+     "Arabian dragon tree"
+    ]
+   }
+  ],
+  "skeleton": {
+   "family": "tortuous",
+   "ranges": {
+    "heightMeters": [
+     3.5,
+     7.5
+    ],
+    "diameterMeters": [
+     0.3,
+     0.68
+    ],
+    "spreadFactor": [
+     0.65,
+     0.98
+    ],
+    "crownStart": [
+     0.49,
+     0.65
+    ],
+    "branchCount": [
+     9,
+     16
+    ],
+    "branchInclinationDegrees": [
+     26,
+     47
+    ],
+    "trunkCurvature": [
+     0.035,
+     0.12
+    ],
+    "branchCurvature": [
+     0.08,
+     0.22
+    ],
+    "trunkInclinationDegrees": [
+     0,
+     6
+    ],
+    "trunkTaper": [
+     0.52,
+     0.68
+    ],
+    "branchTaper": [
+     0.46,
+     0.65
+    ],
+    "branchAsymmetry": [
+     0.08,
+     0.18
+    ],
+    "baseFlare": [
+     0.03,
+     0.2
+    ],
+    "sizeVariation": [
+     0,
+     0
+    ]
+   }
+  },
+  "foliage": {
+   "family": "succulent-rosettes",
+   "ranges": {
+    "lengthMeters": [
+     0.65,
+     1.05
+    ],
+    "widthMeters": [
+     0.045,
+     0.075
+    ],
+    "clusterMeters": [
+     1,
+     1
+    ],
+    "density": [
+     13,
+     20
+    ],
+    "leafletCount": [
+     1,
+     1
+    ],
+    "curvature": [
+     0.08,
+     0.16
+    ],
+    "droop": [
+     0,
+     8
+    ],
+    "orientation": [
+     42,
+     63
+    ],
+    "distribution": [
+     0.72,
+     0.9
+    ],
+    "sizeVariation": [
+     0.12,
+     0.25
+    ],
+    "angularVariation": [
+     0.1,
+     0.26
+    ],
+    "coverage": [
+     1,
+     1
+    ],
+    "growth": [
+     1,
+     1
+    ]
+   }
+  },
+  "bark": {
+   "family": "smooth-grey",
+   "ranges": {
+    "variation": [
+     0.06,
+     0.13
+    ],
+    "maturity": [
+     0.85,
+     1
+    ]
+   }
+  },
+  "material": {
+   "family": "glaucous",
+   "ranges": {
+    "variation": [
+     0.08,
+     0.16
+    ]
+   }
+  },
+  "research": {
+   "status": "provisional-regional-calibration",
+   "botanical": [
+    "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A534365-1/general-information"
+   ],
+   "photographs": [
+    "https://caudex-and-co.forumactif.org/t357-dracaena-serrulata-oman-dhofar"
+   ],
+   "notes": "Fewer, more ascending thick branches and coarser distinct sword-leaf tufts than Socotran dragon blood; height estimate provisional.",
+   "visualScale": "Crown-scale render proxies for omitted branching and foliage; not literal blade dimensions. Terminal succulent foliage uses restrained dimensions."
+  }
+ },
+ {
+  "id": "boswellia-elongata",
+  "species": [
+   {
+    "scientificName": "Boswellia elongata",
+    "commonNames": [
+     "Socotran frankincense tree"
+    ]
+   }
+  ],
+  "skeleton": {
+   "family": "tortuous",
+   "ranges": {
+    "heightMeters": [
+     3.5,
+     7.5
+    ],
+    "diameterMeters": [
+     0.25,
+     0.68
+    ],
+    "spreadFactor": [
+     0.95,
+     1.27
+    ],
+    "crownStart": [
+     0.37,
+     0.56
+    ],
+    "branchCount": [
+     7,
+     12
+    ],
+    "branchInclinationDegrees": [
+     9,
+     27
+    ],
+    "trunkCurvature": [
+     0.07,
+     0.2
+    ],
+    "branchCurvature": [
+     0.22,
+     0.4
+    ],
+    "trunkInclinationDegrees": [
+     0,
+     6
+    ],
+    "trunkTaper": [
+     0.69,
+     0.87
+    ],
+    "branchTaper": [
+     0.7,
+     0.86
+    ],
+    "branchAsymmetry": [
+     0.15,
+     0.35
+    ],
+    "baseFlare": [
+     0.03,
+     0.2
+    ],
+    "sizeVariation": [
+     0,
+     0
+    ]
+   }
+  },
+  "foliage": {
+   "family": "pinnate-compound",
+   "ranges": {
+    "lengthMeters": [
+     0.42,
+     0.83
+    ],
+    "widthMeters": [
+     0.24,
+     0.46
+    ],
+    "clusterMeters": [
+     0.45,
+     0.85
+    ],
+    "density": [
+     6,
+     10
+    ],
+    "leafletCount": [
+     6,
+     9
+    ],
+    "curvature": [
+     0.08,
+     0.2
+    ],
+    "droop": [
+     5,
+     17
+    ],
+    "orientation": [
+     5,
+     19
+    ],
+    "distribution": [
+     0.65,
+     0.87
+    ],
+    "sizeVariation": [
+     0.12,
+     0.25
+    ],
+    "angularVariation": [
+     0.15,
+     0.35
+    ],
+    "coverage": [
+     1,
+     1
+    ],
+    "growth": [
+     1,
+     1
+    ]
+   }
+  },
+  "bark": {
+   "family": "reddish-papery",
+   "ranges": {
+    "variation": [
+     0.06,
+     0.13
+    ],
+    "maturity": [
+     0.85,
+     1
+    ]
+   }
+  },
+  "material": {
+   "family": "dry-deciduous",
+   "ranges": {
+    "variation": [
+     0.08,
+     0.16
+    ]
+   }
+  },
+  "research": {
+   "status": "provisional-regional-calibration",
+   "botanical": [
+    "https://padme.rbge.org.uk/boswellia/speciespage.php?id=elongata",
+    "https://nph.onlinelibrary.wiley.com/doi/10.1002/ppp3.10563"
+   ],
+   "photographs": [
+    "https://www.viaggio-vacanza.it/tour_a_socotra_yemen/05_homhil_adenium_obesum_albero_incenso.htm"
+   ],
+   "notes": "Higher crooked trunk and horizontally spreading open crown, distinguished from low-forking B. sacra; pale peeling bark proxy.",
+   "visualScale": "Crown-scale render proxies for omitted branching and foliage; not literal blade dimensions. Terminal succulent foliage uses restrained dimensions."
+  }
+ },
+ {
+  "id": "moringa-peregrina",
+  "species": [
+   {
+    "scientificName": "Moringa peregrina",
+    "commonNames": [
+     "Arabian moringa",
+     "Ben tree"
+    ]
+   }
+  ],
+  "skeleton": {
+   "family": "decurrent",
+   "ranges": {
+    "heightMeters": [
+     3,
+     10
+    ],
+    "diameterMeters": [
+     0.1,
+     0.31
+    ],
+    "spreadFactor": [
+     0.57,
+     0.85
+    ],
+    "crownStart": [
+     0.28,
+     0.46
+    ],
+    "branchCount": [
+     7,
+     12
+    ],
+    "branchInclinationDegrees": [
+     36,
+     57
+    ],
+    "trunkCurvature": [
+     0.015,
+     0.095
+    ],
+    "branchCurvature": [
+     0.1,
+     0.23
+    ],
+    "trunkInclinationDegrees": [
+     0,
+     6
+    ],
+    "trunkTaper": [
+     0.69,
+     0.87
+    ],
+    "branchTaper": [
+     0.7,
+     0.86
+    ],
+    "branchAsymmetry": [
+     0.15,
+     0.35
+    ],
+    "baseFlare": [
+     0.03,
+     0.2
+    ],
+    "sizeVariation": [
+     0,
+     0
+    ]
+   }
+  },
+  "foliage": {
+   "family": "bipinnate-compound",
+   "ranges": {
+    "lengthMeters": [
+     0.37,
+     0.75
+    ],
+    "widthMeters": [
+     0.18,
+     0.37
+    ],
+    "clusterMeters": [
+     0.48,
+     0.86
+    ],
+    "density": [
+     3,
+     6
+    ],
+    "leafletCount": [
+     3,
+     5
+    ],
+    "curvature": [
+     0.08,
+     0.2
+    ],
+    "droop": [
+     5,
+     17
+    ],
+    "orientation": [
+     5,
+     19
+    ],
+    "distribution": [
+     0.65,
+     0.87
+    ],
+    "sizeVariation": [
+     0.12,
+     0.25
+    ],
+    "angularVariation": [
+     0.15,
+     0.35
+    ],
+    "coverage": [
+     1,
+     1
+    ],
+    "growth": [
+     1,
+     1
+    ]
+   }
+  },
+  "bark": {
+   "family": "smooth-grey",
+   "ranges": {
+    "variation": [
+     0.06,
+     0.13
+    ],
+    "maturity": [
+     0.85,
+     1
+    ]
+   }
+  },
+  "material": {
+   "family": "silver-pubescent",
+   "ranges": {
+    "variation": [
+     0.08,
+     0.16
+    ]
+   }
+  },
+  "research": {
+   "status": "provisional-regional-calibration",
+   "botanical": [
+    "https://www.frontiersin.org/journals/pharmacology/articles/10.3389/fphar.2018.00465/full",
+    "https://medicinalplants.doh.gov.ae/en/Encyclopedia-of-medicine-plant-of-UAE/Moringa-peregrina"
+   ],
+   "photographs": [
+    "https://inaturalist.nz/taxa/425986-Moringa-peregrina"
+   ],
+   "notes": "Very open upright arid slope tree, grey-green stem, extremely fine sparse foliage; tiny leaflets and rachises approximated.",
+   "visualScale": "Crown-scale render proxies for omitted branching and foliage; not literal blade dimensions. Terminal succulent foliage uses restrained dimensions."
+  }
+ },
+ {
+  "id": "ficus-vasta",
+  "species": [
+   {
+    "scientificName": "Ficus vasta",
+    "commonNames": [
+     "Vasta fig",
+     "Giant fig"
+    ]
+   }
+  ],
+  "skeleton": {
+   "family": "decurrent",
+   "ranges": {
+    "heightMeters": [
+     12,
+     24
+    ],
+    "diameterMeters": [
+     0.8,
+     2.3
+    ],
+    "spreadFactor": [
+     1.05,
+     1.45
+    ],
+    "crownStart": [
+     0.22,
+     0.4
+    ],
+    "branchCount": [
+     12,
+     18
+    ],
+    "branchInclinationDegrees": [
+     12,
+     28
+    ],
+    "trunkCurvature": [
+     0.03,
+     0.12
+    ],
+    "branchCurvature": [
+     0.15,
+     0.3
+    ],
+    "trunkInclinationDegrees": [
+     0,
+     6
+    ],
+    "trunkTaper": [
+     0.69,
+     0.87
+    ],
+    "branchTaper": [
+     0.7,
+     0.86
+    ],
+    "branchAsymmetry": [
+     0.15,
+     0.35
+    ],
+    "baseFlare": [
+     0.15,
+     0.45
+    ],
+    "sizeVariation": [
+     0,
+     0
+    ]
+   }
+  },
+  "foliage": {
+   "family": "leathery-broadleaf",
+   "ranges": {
+    "lengthMeters": [
+     1.35,
+     2.25
+    ],
+    "widthMeters": [
+     0.85,
+     1.45
+    ],
+    "clusterMeters": [
+     1.7,
+     2.7
+    ],
+    "density": [
+     10,
+     16
+    ],
+    "leafletCount": [
+     7,
+     9
+    ],
+    "curvature": [
+     0.08,
+     0.2
+    ],
+    "droop": [
+     5,
+     17
+    ],
+    "orientation": [
+     5,
+     19
+    ],
+    "distribution": [
+     0.65,
+     0.87
+    ],
+    "sizeVariation": [
+     0.12,
+     0.25
+    ],
+    "angularVariation": [
+     0.15,
+     0.35
+    ],
+    "coverage": [
+     1,
+     1
+    ],
+    "growth": [
+     1,
+     1
+    ]
+   }
+  },
+  "bark": {
+   "family": "smooth-tropical",
+   "ranges": {
+    "variation": [
+     0.06,
+     0.13
+    ],
+    "maturity": [
+     0.85,
+     1
+    ]
+   }
+  },
+  "material": {
+   "family": "tropical-glossy",
+   "ranges": {
+    "variation": [
+     0.08,
+     0.16
+    ]
+   }
+  },
+  "research": {
+   "status": "provisional-regional-calibration",
+   "botanical": [
+    "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A853932-1"
+   ],
+   "photographs": [
+    "https://www.lekve.net/et/aksum54.html"
+   ],
+   "notes": "Large thick low-forking fig with very broad dark crown; Ethiopian reference is same native taxon; height and diameter provisional for Arabian specimens.",
    "visualScale": "Crown-scale render proxies for omitted branching and foliage; not literal blade dimensions. Terminal succulent foliage uses restrained dimensions."
   }
  }
