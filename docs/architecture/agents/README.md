@@ -1,5 +1,9 @@
 # Agent project bootstrap
 
+Both dedicated AI projects and generic AI sessions follow the same [identity and session bootstrap](../../../AGENTS.md#agent-identity-and-session-bootstrap). In a generic session, provide repository access and begin the initial prompt with `@ROLE` (for example, `@architect Review issue #50`), using the exact role suffix from the [developer registry](../developers.md). The model must read the root `AGENTS.md` before acting; the prompt prefix is not a platform-specific agent launcher. Existing dedicated projects remain unchanged.
+
+## Dedicated project instructions
+
 Use the following common project instructions, replacing `agent:ROLE` with the exact role tag from the [developer registry](../developers.md). The tag is the only role-specific instruction required in the external project. Do not copy the role specification into project settings.
 
 ```text
