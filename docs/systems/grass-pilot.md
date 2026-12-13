@@ -1,5 +1,7 @@
 # Procedural grass pilot (agent:surface)
 
+> **Current entry:** [Live vegetation task index](vegetation.md). This file retains detailed contracts and chronological pilot records; later settings and integration supersede earlier stages. Retrieve only relevant sections. Current graphics descriptors are in the linked source.
+
 Status: live WebGL Surface pilot integrated into main in [PR #38](https://github.com/5083-Studios/project-deadworld/pull/38) on 2026-12-11; all 847 ecosystem identities configured (including explicit empty profiles), Runtime post-Play activation, UI graphics settings, multi-ecosystem placement and procedural ecotones integrated. Native package/browser/GLSL, visual and Quest performance acceptance pending. Earlier branch-specific task records below are historical. The [startup contract](game-startup.md) owns active-world loading/lifetime; Surface owns vegetation semantics and rendering. Existing vegetation/repeated-props GPU budget is unchanged. R-04, R-08, R-11, F-06/F-07/F-10, ADR-002; [ecosystem atlas](../../tools/ecosystems/README.md), [performance](../architecture/performance.md). Owner requested one recipe per ecosystem, three seasonal behaviors, Montréal real-data-informed profile.
 
 ## Contract

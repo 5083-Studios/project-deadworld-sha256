@@ -1,5 +1,7 @@
 # Global live tree placement — initial geographic integration
 
+> **Current entry:** [Live vegetation](vegetation.md) summarizes latest development integration and outstanding verification. This file retains placement/resource contracts and calibration/visibility history; final integration supersedes earlier stages.
+
 Owner-authorized Surface-only extension on surface/tree-pilot (R-04/R-08/R-11; F-02/F-06/F-07/F-10). Existing Runtime post-Play vegetation loading, shared-frame calls, disposal and game graphics options unchanged. All 847 existing profiles and presets unchanged; live WebGL now uses local ECO1 profiles rather than ID 334 alone. Canvas fallback remains tree-free as before.
 
 ## Placement and boundaries

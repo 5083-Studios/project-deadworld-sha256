@@ -9,7 +9,9 @@ Baseline 0.1 — 2026-12-04. **Accepted by the project owner.** This is a docume
 | Any feature | Repository `AGENTS.md`, developer registry and own role specification, requirements, foundations, development standard, affected system specification |
 | Input, VR, rendering | [Input role](agents/input.md) for player controls, foundations, development standard, [performance budgets](performance.md), [player input](../systems/player-input.md), [character height](../systems/character.md), [terrain geometry](../systems/terrain-mesh-integration.md) as applicable |
 | Character attributes, physiology, health | [Character role](agents/character.md), foundations, lifecycle, [character height](../systems/character.md) and applicable direct consumer contracts |
-| World content, generation, streaming | World data, lifecycle, affected content specifications; [grass pilot](../systems/grass-pilot.md) and [startup](../systems/game-startup.md) for vegetation |
+| World content, generation, streaming | World data, lifecycle, affected content specifications; [live vegetation](../systems/vegetation.md) and [startup](../systems/game-startup.md) for vegetation |
+| Vegetation recipes, placement, graphics | [Live vegetation](../systems/vegetation.md) and task-specific paths; historical pilot/research only as needed |
+| Terrain grounding, future physical placement | [Terrain geometry](../systems/terrain-mesh-integration.md), [global terrain](../systems/terrain-global-runtime.md), [ADR-011](adr/011-terrain-elevation-grounding.md) (Proposed) |
 | Time, decay, save, activation | Lifecycle, applicable state-owner specification |
 | Sandbox options, initialization | [ADR-004](adr/004-modular-sandbox-configuration.md), [startup contract](../systems/game-startup.md), foundations, lifecycle for persistence, affected system specifications |
 | Game launcher, release packaging, hosting, deployment | [ADR-006](adr/006-release-delivery-ownership.md), [ADR-009](adr/009-stable-release-entry.md), [ADR-010](adr/010-release-retention-and-activation.md), [launcher](../systems/release-launcher.md), [storage](../systems/release-storage.md); [build/hosting](../../tools/README-release.md) and ADR-002 when relevant |
@@ -25,7 +27,7 @@ Baseline 0.1 — 2026-12-04. **Accepted by the project owner.** This is a docume
 - [Performance budgets](performance.md): mandatory initial VR envelopes, workload allocations and acceptance gates (#15).
 - [Development standard](development.md): task scope, context budget, tests, performance and system specification template.
 - [Repository assessment and rollout](rollout.md): observed implementation and bounded migration candidates.
-- [Decision records](adr/README.md): accepted ADRs, not implementation authorizations.
+- [Decision records](adr/README.md): accepted and proposed ADRs with explicit status, not implementation authorizations.
 
 - [Character height](../systems/character.md): integrated immutable anatomical height and ownership (#13).
 - [Player input](../systems/player-input.md): implemented forward-swing pilot and eye calibration (#10/#14).
@@ -45,6 +47,4 @@ System specifications and contract indexes are added only when a system is intro
 - [XR performance experiments](../systems/xr-performance.md): runtime diagnostics, default geometry frame contract and opt-in layer settings (#15).
 - [Terrain geometry](../systems/terrain-mesh-integration.md): current WebGL mesh renderer, bounded fallback and remaining acceptance gates (ADR-008).
 
-- [Procedural grass pilot](../systems/grass-pilot.md): integrated WebGL pilot, all 847 ecosystem identities, seasonal generation, graphics settings and lifecycle; physical VR acceptance pending.
-
-- [Procedural tree skeleton pilot](../systems/tree-skeleton-pilot.md): isolated Surface branch, 12 parametric growth forms and four LOD tiers; impostor and live renderer pending.
+- [Live vegetation](../systems/vegetation.md): current worldwide grass/tree integration, ownership, settings, resource bounds and task-specific retrieval. Historical [grass pilot](../systems/grass-pilot.md), [tree skeleton pilot](../systems/tree-skeleton-pilot.md) and [global tree rendering](../systems/tree-global-rendering.md) retain detailed contracts and evidence. Physical VR acceptance pending.

@@ -69,7 +69,7 @@ See [global soil atlas pilot](docs/systems/soil-global-pilot.md) for the offline
 
 ## Worldwide tree rendering
 
-Trees render alongside grass in the WebGL game after Play, when local terrain and soil data are ready. Placement uses the local ECO1 recipes, including treeless profiles, mixed ecotones, seasonal phenology and the existing Graphics tree quality, range, density and progressive distance-thinning options. Canvas remains tree-free. See [global live tree rendering](docs/systems/tree-global-rendering.md) for constraints, calibration and verification history.
+Trees render alongside grass in the WebGL game after Play, when local terrain and soil data are ready. Placement uses the local ECO1 recipes, including treeless profiles, mixed ecotones, seasonal phenology and the existing Graphics tree quality, range, density and progressive distance-thinning options. Canvas remains tree-free. See [live vegetation](docs/systems/vegetation.md) for current contracts and task paths; [global tree rendering](docs/systems/tree-global-rendering.md) preserves calibration and verification history.
 
 For a matched development comparison, open `http://localhost:8000/?debug=1&treePerf=1&xrPerf=1`; append `&trees=0` to disable trees for the comparison. Montréal (`45.50170, -73.56730`) and Amazonia (`-3, -60`) are useful contrasting test sites. For packaged tests see [worldwide tree release tests](tools/README-release.md#worldwide-tree-rendering-release-tests-44-45-46).
 

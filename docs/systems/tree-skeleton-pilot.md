@@ -1,5 +1,7 @@
 # Procedural tree skeleton pilot (agent:surface)
 
+> **Historical pilot and detailed component references.** Worldwide trees are integrated into main (#49); isolated-branch status below describes the original pilot. Start with [Live vegetation](vegetation.md), then retrieve only relevant geometry, tooling or regional sections. Original anchors and evidence retained.
+
 Status: owner-authorized isolated pilot on surface/tree-pilot; not integrated into the game. R-04, R-08, R-11, F-02/F-06/F-07/F-10; [grass pilot](grass-pilot.md), [performance](../architecture/performance.md).
 
 ## Purpose and family selection
