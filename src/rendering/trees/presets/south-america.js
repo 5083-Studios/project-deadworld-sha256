@@ -503,6 +503,13 @@ export const southAmericanTreePresets = [
      "Açaí-do-Amazonas",
      "Solitary açaí"
     ]
+   },
+   {
+    "scientificName": "Euterpe edulis",
+    "commonNames": [
+     "Juçara palm",
+     "Palmito juçara"
+    ]
    }
   ],
   "skeleton": {
@@ -649,12 +656,14 @@ export const southAmericanTreePresets = [
    "status": "provisional-regional-calibration",
    "botanical": [
     "https://www.nparks.gov.sg/florafaunaweb/flora/2/6/2628",
-    "https://pmc.ncbi.nlm.nih.gov/articles/PMC12349038/"
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC12349038/",
+    "https://journals.sagepub.com/doi/10.1177/194008291000300402",
+    "https://onlinelibrary.wiley.com/doi/full/10.1002/ece3.4248"
    ],
    "photographs": [
     "https://www.nparks.gov.sg/florafaunaweb/flora/2/6/2628"
    ],
-   "notes": "Single slender ringed stem represents one stem of the natural clump; grouped stems not part of identity. E. precatoria shares the slender single-stem render identity; natural E. oleracea clumps remain a future placement concern. Viewed photograph of cultivated riverside açaí palms; long bare stems and narrow arching crowns support the single-stem visual approximation.",
+   "notes": "Single slender ringed stem represents one stem of the natural clump; grouped stems not part of identity. E. precatoria shares the slender single-stem render identity; natural E. oleracea clumps remain a future placement concern. Viewed photograph of cultivated riverside açaí palms; long bare stems and narrow arching crowns support the single-stem visual approximation. E. edulis also shares this visual stem proxy (similar height and diameter; crownshaft not independently modeled).",
    "visualScale": "Whole-frond visual proxy; no botanical measurement claim."
   }
  },
@@ -5608,7 +5617,7 @@ export const southAmericanTreePresets = [
     ],
     "branchCount": [
      8,
-     13
+     11
     ],
     "branchInclinationDegrees": [
      5,
@@ -5652,24 +5661,24 @@ export const southAmericanTreePresets = [
    "family": "bipinnate-compound",
    "ranges": {
     "lengthMeters": [
-     0.7,
-     1.35
+     0.85,
+     1.5
     ],
     "widthMeters": [
-     0.5,
-     0.9
+     0.6,
+     1.05
     ],
     "clusterMeters": [
      0.8,
      1.5
     ],
     "density": [
-     8,
-     13
+     7,
+     10
     ],
     "leafletCount": [
-     5,
-     8
+     4,
+     5
     ],
     "curvature": [
      0.1,
@@ -5734,7 +5743,7 @@ export const southAmericanTreePresets = [
     "https://www.sciencedirect.com/org/science/article/pii/S1314201116000278"
    ],
    "photographs": [],
-   "notes": "Atlantic forest tree; broad open crown, compound foliage, dark flaking plates; mature thorns omitted.",
+   "notes": "Atlantic forest tree; broad open crown, compound foliage, dark flaking plates; mature thorns omitted. Detailed compound mesh workload bounded by fewer, larger visual clusters.",
    "visualScale": "Crown-scale render proxy: enlarged blades represent omitted foliage on sparse branch sockets, not literal leaf dimensions."
   }
  },
@@ -8175,6 +8184,818 @@ export const southAmericanTreePresets = [
    ],
    "photographs": [],
    "notes": "Riverine willow with narrow upright framework and pendant narrow-leaf shoots; weeping family used with restrained spread.",
+   "visualScale": "Crown-scale render proxy: enlarged blades represent omitted foliage on sparse branch sockets, not literal leaf dimensions."
+  }
+ },
+ {
+  "id": "vochysia-divergens",
+  "species": [
+   {
+    "scientificName": "Vochysia divergens",
+    "commonNames": [
+     "Cambará"
+    ]
+   }
+  ],
+  "skeleton": {
+   "family": "decurrent",
+   "ranges": {
+    "heightMeters": [
+     8,
+     19
+    ],
+    "diameterMeters": [
+     0.25,
+     0.7
+    ],
+    "spreadFactor": [
+     0.7,
+     1.05
+    ],
+    "crownStart": [
+     0.28,
+     0.47
+    ],
+    "branchCount": [
+     10,
+     16
+    ],
+    "branchInclinationDegrees": [
+     12,
+     30
+    ],
+    "trunkCurvature": [
+     0.035,
+     0.13
+    ],
+    "branchCurvature": [
+     0.18,
+     0.35
+    ],
+    "trunkInclinationDegrees": [
+     0,
+     5
+    ],
+    "trunkTaper": [
+     0.66,
+     0.85
+    ],
+    "branchTaper": [
+     0.7,
+     0.87
+    ],
+    "branchAsymmetry": [
+     0.15,
+     0.33
+    ],
+    "baseFlare": [
+     0.04,
+     0.24
+    ],
+    "sizeVariation": [
+     0,
+     0
+    ]
+   }
+  },
+  "foliage": {
+   "family": "leathery-broadleaf",
+   "ranges": {
+    "lengthMeters": [
+     0.65,
+     1.2
+    ],
+    "widthMeters": [
+     0.37,
+     0.7
+    ],
+    "clusterMeters": [
+     1,
+     1.8
+    ],
+    "density": [
+     12,
+     18
+    ],
+    "leafletCount": [
+     7,
+     9
+    ],
+    "curvature": [
+     0.1,
+     0.24
+    ],
+    "droop": [
+     8,
+     18
+    ],
+    "orientation": [
+     5,
+     18
+    ],
+    "distribution": [
+     0.68,
+     0.9
+    ],
+    "sizeVariation": [
+     0.15,
+     0.28
+    ],
+    "angularVariation": [
+     0.2,
+     0.4
+    ],
+    "coverage": [
+     1,
+     1
+    ],
+    "growth": [
+     1,
+     1
+    ]
+   }
+  },
+  "bark": {
+   "family": "fine-vertical-fissures",
+   "ranges": {
+    "variation": [
+     0.08,
+     0.14
+    ],
+    "maturity": [
+     0.85,
+     1
+    ]
+   }
+  },
+  "material": {
+   "family": "tropical-glossy",
+   "ranges": {
+    "variation": [
+     0.1,
+     0.17
+    ]
+   }
+  },
+  "research": {
+   "status": "provisional-regional-calibration",
+   "botanical": [
+    "https://new.scielo.br/j/cflo/a/4X9zSBMvbhyDJbKHnjZ9sYQ/?ilang=pt_BR&lang=pt",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC11805406/"
+   ],
+   "photographs": [],
+   "notes": "Pantanal cambarazal dominant; dense rounded evergreen appearance, mature trunk/crown calibration provisional. Yellow inflorescences unsupported.",
+   "visualScale": "Crown-scale render proxy: enlarged blades represent omitted foliage on sparse branch sockets, not literal leaf dimensions."
+  }
+ },
+ {
+  "id": "macrolobium-acaciifolium",
+  "species": [
+   {
+    "scientificName": "Macrolobium acaciifolium",
+    "commonNames": [
+     "Arapari"
+    ]
+   }
+  ],
+  "skeleton": {
+   "family": "tropical-emergent",
+   "ranges": {
+    "heightMeters": [
+     16,
+     30
+    ],
+    "diameterMeters": [
+     0.4,
+     0.95
+    ],
+    "spreadFactor": [
+     0.65,
+     0.9
+    ],
+    "crownStart": [
+     0.36,
+     0.58
+    ],
+    "branchCount": [
+     11,
+     17
+    ],
+    "branchInclinationDegrees": [
+     18,
+     35
+    ],
+    "trunkCurvature": [
+     0.02,
+     0.08
+    ],
+    "branchCurvature": [
+     0.12,
+     0.27
+    ],
+    "trunkInclinationDegrees": [
+     0,
+     5
+    ],
+    "trunkTaper": [
+     0.75,
+     0.88
+    ],
+    "branchTaper": [
+     0.7,
+     0.87
+    ],
+    "branchAsymmetry": [
+     0.15,
+     0.33
+    ],
+    "baseFlare": [
+     0.18,
+     0.5
+    ],
+    "sizeVariation": [
+     0,
+     0
+    ]
+   }
+  },
+  "foliage": {
+   "family": "pinnate-compound",
+   "ranges": {
+    "lengthMeters": [
+     0.95,
+     1.7
+    ],
+    "widthMeters": [
+     0.55,
+     1.05
+    ],
+    "clusterMeters": [
+     1.15,
+     2.2
+    ],
+    "density": [
+     8,
+     14
+    ],
+    "leafletCount": [
+     6,
+     9
+    ],
+    "curvature": [
+     0.1,
+     0.24
+    ],
+    "droop": [
+     8,
+     18
+    ],
+    "orientation": [
+     5,
+     18
+    ],
+    "distribution": [
+     0.68,
+     0.9
+    ],
+    "sizeVariation": [
+     0.15,
+     0.28
+    ],
+    "angularVariation": [
+     0.2,
+     0.4
+    ],
+    "coverage": [
+     1,
+     1
+    ],
+    "growth": [
+     1,
+     1
+    ]
+   }
+  },
+  "bark": {
+   "family": "fine-vertical-fissures",
+   "ranges": {
+    "variation": [
+     0.08,
+     0.14
+    ],
+    "maturity": [
+     0.85,
+     1
+    ]
+   }
+  },
+  "material": {
+   "family": "tropical-glossy",
+   "ranges": {
+    "variation": [
+     0.1,
+     0.17
+    ]
+   }
+  },
+  "research": {
+   "status": "provisional-regional-calibration",
+   "botanical": [
+    "https://pubmed.ncbi.nlm.nih.gov/16025354/"
+   ],
+   "photographs": [],
+   "notes": "Dominant Amazonian igapó and várzea canopy legume; compound foliage and spreading crown. Exact dimensions and visual review pending.",
+   "visualScale": "Crown-scale render proxy: enlarged blades represent omitted foliage on sparse branch sockets, not literal leaf dimensions."
+  }
+ },
+ {
+  "id": "podocarpus-oleifolius",
+  "species": [
+   {
+    "scientificName": "Podocarpus oleifolius",
+    "commonNames": [
+     "Pino de pasto",
+     "Andean podocarp"
+    ]
+   }
+  ],
+  "skeleton": {
+   "family": "excurrent",
+   "ranges": {
+    "heightMeters": [
+     12,
+     26
+    ],
+    "diameterMeters": [
+     0.3,
+     0.9
+    ],
+    "spreadFactor": [
+     0.7,
+     1.05
+    ],
+    "crownStart": [
+     0.22,
+     0.44
+    ],
+    "branchCount": [
+     15,
+     23
+    ],
+    "branchInclinationDegrees": [
+     8,
+     26
+    ],
+    "trunkCurvature": [
+     0.015,
+     0.07
+    ],
+    "branchCurvature": [
+     0.07,
+     0.19
+    ],
+    "trunkInclinationDegrees": [
+     0,
+     5
+    ],
+    "trunkTaper": [
+     0.66,
+     0.85
+    ],
+    "branchTaper": [
+     0.7,
+     0.87
+    ],
+    "branchAsymmetry": [
+     0.15,
+     0.33
+    ],
+    "baseFlare": [
+     0.04,
+     0.24
+    ],
+    "sizeVariation": [
+     0,
+     0
+    ]
+   }
+  },
+  "foliage": {
+   "family": "needle-sprays",
+   "ranges": {
+    "lengthMeters": [
+     0.45,
+     0.9
+    ],
+    "widthMeters": [
+     0.1,
+     0.2
+    ],
+    "clusterMeters": [
+     0.9,
+     1.8
+    ],
+    "density": [
+     11,
+     18
+    ],
+    "leafletCount": [
+     12,
+     20
+    ],
+    "curvature": [
+     0.06,
+     0.17
+    ],
+    "droop": [
+     8,
+     18
+    ],
+    "orientation": [
+     5,
+     18
+    ],
+    "distribution": [
+     0.68,
+     0.9
+    ],
+    "sizeVariation": [
+     0.15,
+     0.28
+    ],
+    "angularVariation": [
+     0.2,
+     0.4
+    ],
+    "coverage": [
+     1,
+     1
+    ],
+    "growth": [
+     1,
+     1
+    ]
+   }
+  },
+  "bark": {
+   "family": "fine-scaly",
+   "ranges": {
+    "variation": [
+     0.08,
+     0.14
+    ],
+    "maturity": [
+     0.85,
+     1
+    ]
+   }
+  },
+  "material": {
+   "family": "dark-needles",
+   "ranges": {
+    "variation": [
+     0.1,
+     0.17
+    ]
+   }
+  },
+  "research": {
+   "status": "provisional-regional-calibration",
+   "botanical": [
+    "https://www.conifers.org/po/Podocarpus_oleifolius.php",
+    "https://www.treesandshrubsonline.org/articles/podocarpus/podocarpus-oleifolius/"
+   ],
+   "photographs": [
+    "https://www.treesandshrubsonline.org/articles/podocarpus/podocarpus-oleifolius/"
+   ],
+   "notes": "Dense cloud-forest conifer with long flattened lanceolate leaves, represented as enlarged needle sprays.",
+   "visualScale": "Crown-scale render proxy: enlarged blades represent omitted foliage on sparse branch sockets, not literal leaf dimensions."
+  }
+ },
+ {
+  "id": "vachellia-caven",
+  "species": [
+   {
+    "scientificName": "Vachellia caven",
+    "commonNames": [
+     "Espinillo",
+     "Aromo",
+     "Espino"
+    ]
+   }
+  ],
+  "skeleton": {
+   "family": "tortuous",
+   "ranges": {
+    "heightMeters": [
+     3,
+     7
+    ],
+    "diameterMeters": [
+     0.12,
+     0.35
+    ],
+    "spreadFactor": [
+     1.05,
+     1.42
+    ],
+    "crownStart": [
+     0.14,
+     0.31
+    ],
+    "branchCount": [
+     6,
+     10
+    ],
+    "branchInclinationDegrees": [
+     5,
+     25
+    ],
+    "trunkCurvature": [
+     0.15,
+     0.29
+    ],
+    "branchCurvature": [
+     0.22,
+     0.42
+    ],
+    "trunkInclinationDegrees": [
+     2,
+     14
+    ],
+    "trunkTaper": [
+     0.66,
+     0.85
+    ],
+    "branchTaper": [
+     0.7,
+     0.87
+    ],
+    "branchAsymmetry": [
+     0.35,
+     0.57
+    ],
+    "baseFlare": [
+     0.04,
+     0.24
+    ],
+    "sizeVariation": [
+     0,
+     0
+    ]
+   }
+  },
+  "foliage": {
+   "family": "bipinnate-compound",
+   "ranges": {
+    "lengthMeters": [
+     0.48,
+     0.85
+    ],
+    "widthMeters": [
+     0.3,
+     0.6
+    ],
+    "clusterMeters": [
+     0.45,
+     0.85
+    ],
+    "density": [
+     6,
+     10
+    ],
+    "leafletCount": [
+     4,
+     5
+    ],
+    "curvature": [
+     0.1,
+     0.24
+    ],
+    "droop": [
+     8,
+     18
+    ],
+    "orientation": [
+     5,
+     18
+    ],
+    "distribution": [
+     0.68,
+     0.9
+    ],
+    "sizeVariation": [
+     0.15,
+     0.28
+    ],
+    "angularVariation": [
+     0.2,
+     0.4
+    ],
+    "coverage": [
+     1,
+     1
+    ],
+    "growth": [
+     1,
+     1
+    ]
+   }
+  },
+  "bark": {
+   "family": "dark-irregular-cracked",
+   "ranges": {
+    "variation": [
+     0.08,
+     0.14
+    ],
+    "maturity": [
+     0.85,
+     1
+    ]
+   }
+  },
+  "material": {
+   "family": "dry-deciduous",
+   "ranges": {
+    "variation": [
+     0.1,
+     0.17
+    ]
+   }
+  },
+  "research": {
+   "status": "provisional-regional-calibration",
+   "botanical": [
+    "https://www.anbg.gov.au/jmiller/factsheets/Vachellia/caven.htm",
+    "https://www.treesandshrubsonline.org/articles/vachellia/vachellia-caven/"
+   ],
+   "photographs": [
+    "https://www.treesandshrubsonline.org/articles/vachellia/vachellia-caven/"
+   ],
+   "notes": "Small southern savanna and matorral tree with rounded thorny crown and fine compound foliage. Thorns and flowers unavailable.",
+   "visualScale": "Crown-scale render proxy: enlarged blades represent omitted foliage on sparse branch sockets, not literal leaf dimensions."
+  }
+ },
+ {
+  "id": "phytolacca-dioica",
+  "species": [
+   {
+    "scientificName": "Phytolacca dioica",
+    "commonNames": [
+     "Ombú",
+     "Bella sombra"
+    ]
+   }
+  ],
+  "skeleton": {
+   "family": "decurrent",
+   "ranges": {
+    "heightMeters": [
+     6,
+     10
+    ],
+    "diameterMeters": [
+     0.9,
+     1.9
+    ],
+    "spreadFactor": [
+     1,
+     1.45
+    ],
+    "crownStart": [
+     0.22,
+     0.43
+    ],
+    "branchCount": [
+     8,
+     13
+    ],
+    "branchInclinationDegrees": [
+     16,
+     35
+    ],
+    "trunkCurvature": [
+     0.04,
+     0.12
+    ],
+    "branchCurvature": [
+     0.12,
+     0.25
+    ],
+    "trunkInclinationDegrees": [
+     0,
+     5
+    ],
+    "trunkTaper": [
+     0.68,
+     0.85
+    ],
+    "branchTaper": [
+     0.7,
+     0.87
+    ],
+    "branchAsymmetry": [
+     0.15,
+     0.33
+    ],
+    "baseFlare": [
+     0.65,
+     1.1
+    ],
+    "sizeVariation": [
+     0,
+     0
+    ]
+   }
+  },
+  "foliage": {
+   "family": "simple-broadleaf",
+   "ranges": {
+    "lengthMeters": [
+     1.05,
+     1.85
+    ],
+    "widthMeters": [
+     0.65,
+     1.1
+    ],
+    "clusterMeters": [
+     1,
+     1.8
+    ],
+    "density": [
+     10,
+     16
+    ],
+    "leafletCount": [
+     7,
+     9
+    ],
+    "curvature": [
+     0.1,
+     0.24
+    ],
+    "droop": [
+     8,
+     18
+    ],
+    "orientation": [
+     5,
+     18
+    ],
+    "distribution": [
+     0.68,
+     0.9
+    ],
+    "sizeVariation": [
+     0.15,
+     0.28
+    ],
+    "angularVariation": [
+     0.2,
+     0.4
+    ],
+    "coverage": [
+     1,
+     1
+    ],
+    "growth": [
+     1,
+     1
+    ]
+   }
+  },
+  "bark": {
+   "family": "smooth-grey",
+   "ranges": {
+    "variation": [
+     0.08,
+     0.14
+    ],
+    "maturity": [
+     0.85,
+     1
+    ]
+   }
+  },
+  "material": {
+   "family": "tropical-glossy",
+   "ranges": {
+    "variation": [
+     0.1,
+     0.17
+    ]
+   }
+  },
+  "research": {
+   "status": "provisional-regional-calibration",
+   "botanical": [
+    "https://ecocrop.apps.fao.org/ecocrop/srv/en/cropView?id=28399",
+    "https://hortflora.rbg.vic.gov.au/taxon/ad8e209a-5340-11e7-b82b-005056b0018f"
+   ],
+   "photographs": [],
+   "notes": "Distinctive massive swollen ground-level trunk, low spreading dome and simple leaves; current flare approximates basal swelling only.",
    "visualScale": "Crown-scale render proxy: enlarged blades represent omitted foliage on sparse branch sockets, not literal leaf dimensions."
   }
  }
