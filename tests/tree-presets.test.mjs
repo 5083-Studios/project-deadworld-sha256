@@ -221,3 +221,13 @@ for(const seed of [0,1,42,57,123456,4294967295]){
  assert.ok(sampleTreePreset("prosopis-cineraria",seed).foliageOptions.leafletCount<=6);
  assert.equal(sampleTreePreset("albizia-julibrissin",seed).skeletonFamily,"umbrella");
 }
+
+// Russia/Central Asia regional identities, covered by the global seed/LOD sweep.
+for(const id of ["malus-sieversii","juglans-regia","juniperus-semiglobosa","haloxylon-persicum","populus-pruinosa","betula-dahurica","betula-costata","picea-glehnii"]){
+ const p=treePresets.find(p=>p.id===id);assert.ok(p,id);assert.ok(p.research.botanical.length&&p.research.photographs.length);
+ assert.ok(generatePresetTree(id,42).foliage.instances.length>0);
+ assert.equal(generatePresetTree(id,42,{coverage:0,growth:1,senescence:0}).foliage.instances.length,0);
+}
+assert.equal(sampleTreePreset("populus-pruinosa",42).foliageMaterial,"silver-pubescent");
+assert.equal(sampleTreePreset("betula-dahurica",42).barkMaterial,"dark-irregular-cracked");
+assert.ok(sampleTreePreset("haloxylon-persicum",42).skeletonOptions.heightMeters<=4.5);
