@@ -163,3 +163,13 @@ for(const seed of [0,1,42,57,123456,4294967295]){
  assert.equal(sampleTreePreset("casuarina-junghuhniana",seed).skeletonFamily,"excurrent");
  assert.ok(generatePresetTree("tetrameles-nudiflora",seed).skeleton.paths.some(p=>p.kind==="root"));
 }
+
+// Oceania identity-only extension: global sweep exercises all LODs.
+for(const id of ["eucalyptus-regnans","eucalyptus-diversicolor","eucalyptus-marginata","eucalyptus-camaldulensis","corymbia-aparrerinja","eucalyptus-tetrodonta","eucalyptus-pauciflora","eucalyptus-dumosa","adansonia-gregorii","acacia-aneura","acacia-harpophylla","allocasuarina-decaisneana","xanthorrhoea-preissii","araucaria-bidwillii","araucaria-cunninghamii","araucaria-heterophylla","araucaria-columnaris","agathis-australis","agathis-robusta","dacrydium-cupressinum","dacrycarpus-dacrydioides","podocarpus-totara","lophozonia-menziesii","fuscospora-fusca","nothofagus-cunninghamii","lagarostrobos-franklinii","metrosideros-excelsa","cordyline-australis","rhopalostylis-sapida","alsophila-dealbata","acacia-koa","metrosideros-polymorpha","pritchardia-martii","pritchardia-pacifica","pisonia-grandis","agathis-macrophylla","campnosperma-brevipetiolata","octomeles-sumatrana","alstonia-scholaris"]) assert.ok(treePresets.some(p=>p.id===id),id);
+for(const seed of [0,1,42,57,123456,4294967295]){
+ const ash=sampleTreePreset("eucalyptus-regnans",seed),mallee=sampleTreePreset("eucalyptus-dumosa",seed),boab=sampleTreePreset("adansonia-gregorii",seed);
+ assert.ok(ash.skeletonOptions.heightMeters>mallee.skeletonOptions.heightMeters&&mallee.skeletonOptions.crownStart===0);
+ assert.ok(boab.skeletonOptions.diameterMeters>=2);
+ assert.equal(sampleTreePreset("xanthorrhoea-preissii",seed).foliageFamily,"succulent-rosettes");
+ assert.ok(generatePresetTree("rhopalostylis-sapida",seed).foliage.instances.length>=14);
+}
