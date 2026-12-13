@@ -70,3 +70,7 @@ See [global soil atlas pilot](docs/systems/soil-global-pilot.md) for the offline
 ## Tree ecosystem preview (surface/tree-pilot)
 
 Serve the repository root over HTTP and open [the tree ecoregion viewer](tools/vegetation/tree-ecoregion-preview.html) at `http://localhost:8000/tools/vegetation/tree-ecoregion-preview.html`. Inspect seeded woodland patches and species distribution overhead, walk/orbit the actual low-LOD stand preview, and adjust density, composition, size classes and seasonal phenology. The Montréal profile is provisional; this is not integrated into gameplay. See [tree pilot specification](docs/systems/tree-skeleton-pilot.md#ecoregion-placement-pilot-and-standalone-stand-viewer--owner-approved).
+
+### Live Montréal tree diagnostic
+
+On `surface/tree-pilot`, the raw repository game at `http://localhost:8000/?debug=1&treePerf=1&xrPerf=1` now renders trees alongside grass within ECO1 ID 334 after Play and terrain readiness. Use Montréal coordinates `45.50170, -73.56730`, July daytime. Compare the same scene with `&trees=0`; tree geometry is a provisional 40 m low-LOD pilot. Verified release launcher asset inclusion is pending Runtime [issue #44](https://github.com/5083-Studios/project-deadworld/issues/44). See [live tree pilot details](docs/systems/tree-skeleton-pilot.md#live-montréal-tree-pilot-alongside-grass--owner-approved) for test scope and limitations.
