@@ -36,7 +36,7 @@ export function foliageDefaults(family){
   const {shape,...p}=f;
   return freeze({...p,coverage:1,growth:1,droop:terminal.has(family)?20:10,orientation:terminal.has(family)?25:12,distribution:.8,sizeVariation:.25,angularVariation:.35});
 }
-const limits={lengthMeters:[.01,8],widthMeters:[.002,5],clusterMeters:[.02,5],density:[0,32],leafletCount:[1,32],curvature:[0,1],coverage:[0,1],growth:[0,1],droop:[0,90],orientation:[-90,90],distribution:[0,1],sizeVariation:[0,.75],angularVariation:[0,1]};
+const limits={lengthMeters:[.01,8],widthMeters:[.002,5.4],clusterMeters:[.02,5],density:[0,32],leafletCount:[1,32],curvature:[0,1],coverage:[0,1],growth:[0,1],droop:[0,90],orientation:[-90,90],distribution:[0,1],sizeVariation:[0,.75],angularVariation:[0,1]};
 function parameters(family,options){
   const p={...foliageDefaults(family)};
   for(const [k,v] of Object.entries(options)){

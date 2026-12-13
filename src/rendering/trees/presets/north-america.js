@@ -75,12 +75,12 @@ export const northAmericanTreePresets = [
    "family": "needle-sprays",
    "ranges": {
     "lengthMeters": [
-     0.25,
-     0.48
+     0.275,
+     0.528
     ],
     "widthMeters": [
-     0.035,
-     0.065
+     0.0385,
+     0.0715
     ],
     "clusterMeters": [
      0.75,
@@ -248,12 +248,12 @@ export const northAmericanTreePresets = [
    "family": "needle-sprays",
    "ranges": {
     "lengthMeters": [
-     0.38,
-     0.75
+     0.418,
+     0.825
     ],
     "widthMeters": [
-     0.055,
-     0.105
+     0.0605,
+     0.1155
     ],
     "clusterMeters": [
      1.1,
@@ -421,12 +421,12 @@ export const northAmericanTreePresets = [
    "family": "needle-sprays",
    "ranges": {
     "lengthMeters": [
-     0.35,
-     0.65
+     0.385,
+     0.715
     ],
     "widthMeters": [
-     0.055,
-     0.105
+     0.0605,
+     0.1155
     ],
     "clusterMeters": [
      0.85,
@@ -594,12 +594,12 @@ export const northAmericanTreePresets = [
    "family": "needle-clusters",
    "ranges": {
     "lengthMeters": [
-     0.25,
-     0.5
+     0.275,
+     0.55
     ],
     "widthMeters": [
-     0.025,
-     0.055
+     0.0275,
+     0.0605
     ],
     "clusterMeters": [
      0.8,
@@ -767,12 +767,12 @@ export const northAmericanTreePresets = [
    "family": "simple-broadleaf",
    "ranges": {
     "lengthMeters": [
-     0.48,
-     0.9
+     0.528,
+     0.99
     ],
     "widthMeters": [
-     0.3,
-     0.58
+     0.33,
+     0.638
     ],
     "clusterMeters": [
      1,
@@ -940,12 +940,12 @@ export const northAmericanTreePresets = [
    "family": "lobed-broadleaf",
    "ranges": {
     "lengthMeters": [
-     0.9,
-     1.55
+     0.99,
+     1.705
     ],
     "widthMeters": [
-     0.7,
-     1.15
+     0.77,
+     1.265
     ],
     "clusterMeters": [
      1.5,
@@ -1113,12 +1113,12 @@ export const northAmericanTreePresets = [
    "family": "lobed-broadleaf",
    "ranges": {
     "lengthMeters": [
-     1,
-     1.7
+     1.1,
+     1.87
     ],
     "widthMeters": [
-     0.6,
-     1
+     0.66,
+     1.1
     ],
     "clusterMeters": [
      1.6,
@@ -1286,12 +1286,12 @@ export const northAmericanTreePresets = [
    "family": "needle-sprays",
    "ranges": {
     "lengthMeters": [
-     0.65,
-     1.4
+     0.715,
+     1.54
     ],
     "widthMeters": [
-     0.08,
-     0.16
+     0.088,
+     0.176
     ],
     "clusterMeters": [
      2.3,
@@ -1459,12 +1459,12 @@ export const northAmericanTreePresets = [
    "family": "needle-sprays",
    "ranges": {
     "lengthMeters": [
-     0.85,
-     1.65
+     0.935,
+     1.815
     ],
     "widthMeters": [
-     0.1,
-     0.2
+     0.11,
+     0.22
     ],
     "clusterMeters": [
      3,
@@ -1632,12 +1632,12 @@ export const northAmericanTreePresets = [
    "family": "scale-sprays",
    "ranges": {
     "lengthMeters": [
-     0.65,
-     1.25
+     0.715,
+     1.375
     ],
     "widthMeters": [
-     0.26,
-     0.53
+     0.286,
+     0.583
     ],
     "clusterMeters": [
      2,
@@ -1916,12 +1916,12 @@ export const northAmericanTreePresets = [
    "family": "succulent-rosettes",
    "ranges": {
     "lengthMeters": [
-     0.48,
-     0.85
+     0.528,
+     0.935
     ],
     "widthMeters": [
-     0.035,
-     0.085
+     0.0385,
+     0.0935
     ],
     "clusterMeters": [
      0.3,
@@ -2089,12 +2089,12 @@ export const northAmericanTreePresets = [
    "family": "fan-fronds",
    "ranges": {
     "lengthMeters": [
-     2.3,
-     3
+     2.53,
+     3.3
     ],
     "widthMeters": [
-     1.75,
-     2.45
+     1.925,
+     2.695
     ],
     "clusterMeters": [
      1,
@@ -2252,12 +2252,12 @@ export const northAmericanTreePresets = [
    "family": "pinnate-fronds",
    "ranges": {
     "lengthMeters": [
-     3.2,
-     4.4
+     3.52,
+     4.84
     ],
     "widthMeters": [
-     1,
-     1.55
+     1.1,
+     1.705
     ],
     "clusterMeters": [
      1,
@@ -2414,12 +2414,12 @@ export const northAmericanTreePresets = [
    "family": "pinnate-compound",
    "ranges": {
     "lengthMeters": [
-     0.65,
-     1.15
+     0.715,
+     1.265
     ],
     "widthMeters": [
-     0.48,
-     0.85
+     0.528,
+     0.935
     ],
     "clusterMeters": [
      0.9,
@@ -2587,12 +2587,12 @@ export const northAmericanTreePresets = [
    "family": "palmate-compound",
    "ranges": {
     "lengthMeters": [
-     1.2,
-     2.2
+     3.6,
+     6.6
     ],
     "widthMeters": [
-     1,
-     1.8
+     3,
+     5.4
     ],
     "clusterMeters": [
      2.3,
@@ -2760,12 +2760,12 @@ export const northAmericanTreePresets = [
    "family": "simple-broadleaf",
    "ranges": {
     "lengthMeters": [
-     0.055,
-     0.13
+     0.0605,
+     0.143
     ],
     "widthMeters": [
-     0.04,
-     0.095
+     0.044,
+     0.1045
     ],
     "clusterMeters": [
      0.08,
@@ -2933,12 +2933,12 @@ export const northAmericanTreePresets = [
    "family": "simple-broadleaf",
    "ranges": {
     "lengthMeters": [
-     0.13,
-     0.28
+     0.143,
+     0.308
     ],
     "widthMeters": [
-     0.06,
-     0.15
+     0.066,
+     0.165
     ],
     "clusterMeters": [
      0.18,
@@ -3106,12 +3106,12 @@ export const northAmericanTreePresets = [
    "family": "simple-broadleaf",
    "ranges": {
     "lengthMeters": [
-     0.26,
-     0.55
+     0.286,
+     0.605
     ],
     "widthMeters": [
-     0.18,
-     0.38
+     0.198,
+     0.418
     ],
     "clusterMeters": [
      0.5,
@@ -3279,12 +3279,12 @@ export const northAmericanTreePresets = [
    "family": "simple-broadleaf",
    "ranges": {
     "lengthMeters": [
-     0.5,
-     0.95
+     0.55,
+     1.045
     ],
     "widthMeters": [
-     0.4,
-     0.76
+     0.44,
+     0.836
     ],
     "clusterMeters": [
      1.1,
@@ -3456,12 +3456,12 @@ export const northAmericanTreePresets = [
    "family": "needle-clusters",
    "ranges": {
     "lengthMeters": [
-     0.65,
-     1.2
+     1.3,
+     2.4
     ],
     "widthMeters": [
-     0.055,
-     0.105
+     0.11,
+     0.21
     ],
     "clusterMeters": [
      1.5,
@@ -3629,12 +3629,12 @@ export const northAmericanTreePresets = [
    "family": "needle-clusters",
    "ranges": {
     "lengthMeters": [
-     0.32,
-     0.65
+     0.64,
+     1.3
     ],
     "widthMeters": [
-     0.035,
-     0.075
+     0.07,
+     0.15
     ],
     "clusterMeters": [
      0.8,
@@ -3802,12 +3802,12 @@ export const northAmericanTreePresets = [
    "family": "needle-clusters",
    "ranges": {
     "lengthMeters": [
-     0.8,
-     1.45
+     0.88,
+     1.595
     ],
     "widthMeters": [
-     0.065,
-     0.13
+     0.0715,
+     0.143
     ],
     "clusterMeters": [
      1.7,
@@ -3975,12 +3975,12 @@ export const northAmericanTreePresets = [
    "family": "needle-clusters",
    "ranges": {
     "lengthMeters": [
-     0.45,
-     0.85
+     0.495,
+     0.935
     ],
     "widthMeters": [
-     0.045,
-     0.09
+     0.0495,
+     0.099
     ],
     "clusterMeters": [
      1.1,
@@ -4148,12 +4148,12 @@ export const northAmericanTreePresets = [
    "family": "scale-sprays",
    "ranges": {
     "lengthMeters": [
-     0.3,
-     0.6
+     0.33,
+     0.66
     ],
     "widthMeters": [
-     0.16,
-     0.32
+     0.176,
+     0.352
     ],
     "clusterMeters": [
      0.7,
@@ -4321,12 +4321,12 @@ export const northAmericanTreePresets = [
    "family": "scale-sprays",
    "ranges": {
     "lengthMeters": [
-     0.35,
-     0.7
+     0.385,
+     0.77
     ],
     "widthMeters": [
-     0.18,
-     0.38
+     0.198,
+     0.418
     ],
     "clusterMeters": [
      0.75,
@@ -4494,12 +4494,12 @@ export const northAmericanTreePresets = [
    "family": "needle-clusters",
    "ranges": {
     "lengthMeters": [
-     0.7,
-     1.35
+     1.4,
+     2.7
     ],
     "widthMeters": [
-     0.06,
-     0.12
+     0.12,
+     0.24
     ],
     "clusterMeters": [
      1.4,
@@ -4667,12 +4667,12 @@ export const northAmericanTreePresets = [
    "family": "needle-clusters",
    "ranges": {
     "lengthMeters": [
-     0.8,
-     1.45
+     0.88,
+     1.595
     ],
     "widthMeters": [
-     0.075,
-     0.14
+     0.0825,
+     0.154
     ],
     "clusterMeters": [
      1.5,
@@ -4840,12 +4840,12 @@ export const northAmericanTreePresets = [
    "family": "needle-clusters",
    "ranges": {
     "lengthMeters": [
-     0.5,
-     1
+     0.55,
+     1.1
     ],
     "widthMeters": [
-     0.06,
-     0.12
+     0.066,
+     0.132
     ],
     "clusterMeters": [
      0.95,
@@ -5013,12 +5013,12 @@ export const northAmericanTreePresets = [
    "family": "leathery-broadleaf",
    "ranges": {
     "lengthMeters": [
-     0.42,
-     0.82
+     0.462,
+     0.902
     ],
     "widthMeters": [
-     0.28,
-     0.54
+     0.308,
+     0.594
     ],
     "clusterMeters": [
      0.7,
@@ -5186,12 +5186,12 @@ export const northAmericanTreePresets = [
    "family": "simple-broadleaf",
    "ranges": {
     "lengthMeters": [
-     0.85,
-     1.5
+     0.935,
+     1.65
     ],
     "widthMeters": [
-     0.65,
-     1.05
+     0.715,
+     1.155
     ],
     "clusterMeters": [
      1.5,
@@ -5359,12 +5359,12 @@ export const northAmericanTreePresets = [
    "family": "lobed-broadleaf",
    "ranges": {
     "lengthMeters": [
-     0.95,
-     1.6
+     1.045,
+     1.76
     ],
     "widthMeters": [
-     0.55,
-     0.95
+     0.605,
+     1.045
     ],
     "clusterMeters": [
      1.45,
@@ -5532,12 +5532,12 @@ export const northAmericanTreePresets = [
    "family": "leathery-broadleaf",
    "ranges": {
     "lengthMeters": [
-     0.5,
-     0.95
+     0.55,
+     1.045
     ],
     "widthMeters": [
-     0.32,
-     0.62
+     0.352,
+     0.682
     ],
     "clusterMeters": [
      1,
@@ -5705,12 +5705,12 @@ export const northAmericanTreePresets = [
    "family": "leathery-broadleaf",
    "ranges": {
     "lengthMeters": [
-     0.65,
-     1.15
+     0.715,
+     1.265
     ],
     "widthMeters": [
-     0.35,
-     0.7
+     0.385,
+     0.77
     ],
     "clusterMeters": [
      1.25,
@@ -5878,12 +5878,12 @@ export const northAmericanTreePresets = [
    "family": "bipinnate-compound",
    "ranges": {
     "lengthMeters": [
-     0.4,
-     0.75
+     0.8,
+     1.5
     ],
     "widthMeters": [
-     0.28,
-     0.52
+     0.56,
+     1.04
     ],
     "clusterMeters": [
      0.6,
@@ -6051,12 +6051,12 @@ export const northAmericanTreePresets = [
    "family": "bipinnate-compound",
    "ranges": {
     "lengthMeters": [
-     0.25,
-     0.5
+     0.275,
+     0.55
     ],
     "widthMeters": [
-     0.14,
-     0.3
+     0.154,
+     0.33
     ],
     "clusterMeters": [
      0.45,
@@ -6227,12 +6227,12 @@ export const northAmericanTreePresets = [
    "family": "needle-sprays",
    "ranges": {
     "lengthMeters": [
-     0.45,
-     0.85
+     0.495,
+     0.935
     ],
     "widthMeters": [
-     0.055,
-     0.105
+     0.0605,
+     0.1155
     ],
     "clusterMeters": [
      1.2,
@@ -6573,12 +6573,12 @@ export const northAmericanTreePresets = [
    "family": "pinnate-compound",
    "ranges": {
     "lengthMeters": [
-     1.05,
-     1.85
+     1.155,
+     2.035
     ],
     "widthMeters": [
-     0.65,
-     1.15
+     0.715,
+     1.265
     ],
     "clusterMeters": [
      1.8,

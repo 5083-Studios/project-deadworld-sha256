@@ -72,3 +72,6 @@ check(Math.abs(sampleFoliagePhenology(multi,.925).coverage-.5)<1e-9,"wrap interp
 rejects(()=>sampleFoliagePhenology([],0),"empty profile");
 rejects(()=>sampleFoliagePhenology([multi[1],multi[0]],0),"unordered profile");
 console.log("Compatible foliage combinations passed:",combinations,"Maximum default foliage triangles:",maxTriangles,"Phenology and validation checks passed");
+
+check(generateTreeFoliage(s,"palmate-compound",{widthMeters:5.4}).parameters.widthMeters===5.4,"expanded visual proxy width");
+rejects(()=>generateTreeFoliage(s,"palmate-compound",{widthMeters:5.400001}),"width cap");

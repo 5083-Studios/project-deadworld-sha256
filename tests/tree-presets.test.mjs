@@ -34,3 +34,20 @@ assert.ok(Math.min(...elevations)<-.3&&Math.max(...elevations)>.3,'full fan crow
 const medium=buildOptimizedTreeFoliageLod(sab.foliage,'medium'),low=buildOptimizedTreeFoliageLod(sab.foliage,'low');
 assert.equal(medium.batches.reduce((n,b)=>n+b.instanceCount,0),sab.foliage.instances.length);
 assert.equal(low.batches.reduce((n,b)=>n+b.instanceCount,0),Math.ceil(sab.foliage.instances.length/2));
+
+// Owner-approved second visual size pass; both range endpoints and exceptions.
+const sizeRanges={
+ "pinus-caribaea":[[1.4,2.7],[.12,.24]],
+ "pinus-strobus":[[1.3,2.4],[.11,.21]],
+ "pinus-banksiana":[[.64,1.3],[.07,.15]],
+ "prosopis-glandulosa":[[.8,1.5],[.56,1.04]],
+ "ceiba-pentandra":[[3.6,6.6],[3,5.4]],
+ "rhizophora-mangle":[[.4,.75],[.25,.48]],
+ "cyathea-arborea":[[1.6,3],[.65,1]],
+ "acer-saccharum":[[.99,1.705],[.77,1.265]]
+};
+for(const [id,[length,width]] of Object.entries(sizeRanges)){
+ const ranges=treePresets.find(p=>p.id===id).foliage.ranges;
+ assert.deepEqual(ranges.lengthMeters,length);assert.deepEqual(ranges.widthMeters,width);
+}
+assert.deepEqual(treePresets.find(p=>p.id==="carnegiea-gigantea").foliage.ranges,{});

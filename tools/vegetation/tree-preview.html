@@ -259,7 +259,7 @@ for(const family of Object.keys(treeSkeletonFamilies)){
 const structuralFields=[["crown","crownStart",100],["lean","trunkInclinationDegrees",1],["trunkCurve","trunkCurvature",100],["branchCurve","branchCurvature",100],["branchAngle","branchInclinationDegrees",1],["trunkTaper","trunkTaper",100],["branchTaper","branchTaper",100],["asymmetry","branchAsymmetry",100]];
 const geometryInputs=["height","diameter","spread","branches",...structuralFields.map(f=>f[0]),"flare","sizeJitter"];
 const foliageFields=[
- ["lengthMeters","Visual blade / frond length (m)",.01,8,.01],["widthMeters","Visual blade / frond width (m)",.002,5,.001],
+ ["lengthMeters","Visual blade / frond length (m)",.01,8,.01],["widthMeters","Visual blade / frond width (m)",.002,5.4,.001],
  ["clusterMeters","Shoot length (m)",.02,5,.01],["density","Shoots / fronds per socket",0,32,1],
  ["leafletCount","Leaflets / needles",1,32,1],["curvature","Blade curvature",0,1,.01],
  ["coverage","Socket coverage",0,1,.01],["growth","Growth factor",0,1,.01],
