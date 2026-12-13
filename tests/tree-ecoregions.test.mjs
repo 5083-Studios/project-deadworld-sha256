@@ -22,6 +22,11 @@ assert.ok(decid);assert.equal(treeSeason(p,decid,.5).coverage,1);assert.equal(tr
 assert.throws(()=>validateTreeEcoregion({...p,species:[{...p.species[0],proportion:.5}]}));
 assert.throws(()=>validateTreeEcoregion({...p,species:[{...p.species[0],treeId:"unknown",proportion:1}]}));
 assert.throws(()=>createTreeEcoregionCatalog({...data,profiles:[p,p]}));
+const zeroDensity=validateTreeEcoregion({...p,treesPerHectare:0});
+assert.deepEqual(generateTreePatch(zeroDensity,42,rect),[]);
+const large=validateTreeEcoregion({...p,species:p.species.map(s=>({...s,sizeWeights:[0,0,1]}))});
+assert.ok(generateTreePatch(large,42,rect).every(t=>t.sizeClass===2));
+assert.throws(()=>validateTreeEcoregion({...p,species:p.species.map(s=>({...s,sizeWeights:[1,1,1]}))}));
 const noPatches=validateTreeEcoregion({...p,woodland:{...p.woodland,patchesPerKm2:0,outsideDensityFraction:0}});
 assert.deepEqual(generateTreePatch(noPatches,42,rect),[]);
 const dense=validateTreeEcoregion({...p,woodland:{...p.woodland,patchesPerKm2:0,outsideDensityFraction:1},clumping:0,treesPerHectare:2500,minSeparationMeters:0,species:p.species.map(s=>({...s,minSeparationMeters:0}))});
