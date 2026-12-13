@@ -221,3 +221,27 @@ assert.equal(c.profileFor(412).treesPerHectare,0);
 assert.equal(c.profileFor(568).species.length,0);
 assert.equal(trees.length,1133);
 console.log("North American profile regressions passed:",northAmericanIds.length);
+
+// Oceania / Malay Archipelago: exact identities, deterministic placement and seasonal contrast.
+const oceanianIds=[135,136,137,138,139,140,141,143,144,145,146,147,148,149,150,151,152,153,154,155,156,157,158,159,160,161,162,163,165,166,167,168,169,170,171,172,173,174,175,176,177,178,179,180,181,182,183,184,185,186,187,188,189,190,191,192,193,194,195,197,198,199,200,201,202,203,204,205,206,207,208,209,210,211,212,213,214,215,216,217,219,220,221,227,229,230,231,240,241,245,246,247,248,262,267,273,276,277,278,279,280,281,288,289,303,305,313,322,618,619,620,621,622,623,624,625,626,627,629,630,631,632,633,634,635,636,637,638,639,640];
+for(const id of oceanianIds){
+ const profile=c.profileFor(id);
+ assert.ok(profile,"Missing Oceanian/Malay ecosystem "+id);
+ assert.equal(profile.name,ecosystemNames.get(id));
+ const patch=generateTreePatch(profile,42);
+ assert.deepEqual(patch,generateTreePatch(profile,42));
+ for(const tree of patch){
+  assert.ok(profile.species.some(s=>s.treeId===tree.treeId));
+  assert.equal(tree.woodland,woodlandAt(profile,42,tree.x,tree.z));
+ }
+ for(const s of profile.species)for(const phase of [0,.25,.5,.75,1])
+  assert.ok(Object.values(seasonAtSample(profile,s.treeId,phase)).every(v=>Number.isFinite(v)&&v>=-1e-9&&v<=1+1e-9));
+ if(!profile.treesPerHectare)assert.deepEqual(patch,[]);
+}
+assert.ok(seasonAt(186,"adansonia-gregorii",.1).coverage>seasonAt(186,"adansonia-gregorii",.6).coverage);
+assert.equal(seasonAt(186,"eucalyptus-tetrodonta",.6).coverage,1);
+assert.ok(generateTreePatch(c.profileFor(219),42).length>generateTreePatch(c.profileFor(210),42).length);
+assert.ok(c.profileFor(280).species.every(s=>s.treeId!=="shorea-albida"));
+assert.equal(c.profileFor(217).woodland.outsideDensityFraction,0);
+assert.equal(trees.length,1133);
+console.log("Oceania/Malay Archipelago profile regressions passed:",oceanianIds.length);
