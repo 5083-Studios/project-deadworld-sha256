@@ -240,3 +240,9 @@ for(const id of ["cedrus-deodara","pinus-wallichiana","pinus-roxburghii","abies-
 }
 assert.equal(sampleTreePreset('phoenix-sylvestris',42).skeletonFamily,'palm');
 assert.ok(sampleTreePreset('pinus-roxburghii',42).skeletonOptions.crownStart>.5);
+
+// Mainland Southeast Asia: global sweep above exercises all seeds and LODs.
+for(const id of ["dipterocarpus-obtusifolius","dipterocarpus-tuberculatus","shorea-siamensis","shorea-obtusa","dipterocarpus-alatus","hopea-odorata","anisoptera-costata","pterocarpus-macrocarpus","dalbergia-cochinchinensis","xylia-xylocarpa","afzelia-xylocarpa","lagerstroemia-speciosa","tectona-hamiltoniana","terminalia-oliveri","barringtonia-acutangula","melaleuca-cajuputi","fokienia-hodginsii","keteleeria-evelyniana","pinus-dalatensis","pinus-krempfii","dacrydium-elatum","schima-wallichii","cycas-siamensis","caryota-urens"]) assert.ok(treePresets.some(p=>p.id===id),id);
+assert.equal(sampleTreePreset('pinus-krempfii',42).skeletonFamily,'umbrella');
+assert.equal(sampleTreePreset('melaleuca-cajuputi',42).barkMaterial,'white-papery');
+assert.ok(sampleTreePreset('cycas-siamensis',42).foliageOptions.crownLayering>=.8);
