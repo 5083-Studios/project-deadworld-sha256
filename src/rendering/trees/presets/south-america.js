@@ -494,6 +494,13 @@ export const southAmericanTreePresets = [
      "Açaí",
      "Assai palm"
     ]
+   },
+   {
+    "scientificName": "Euterpe precatoria",
+    "commonNames": [
+     "Açaí-do-Amazonas",
+     "Solitary açaí"
+    ]
    }
   ],
   "skeleton": {
@@ -639,10 +646,11 @@ export const southAmericanTreePresets = [
   "research": {
    "status": "provisional-regional-calibration",
    "botanical": [
-    "https://www.nparks.gov.sg/florafaunaweb/flora/2/6/2628"
+    "https://www.nparks.gov.sg/florafaunaweb/flora/2/6/2628",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC12349038/"
    ],
    "photographs": [],
-   "notes": "Single slender ringed stem represents one stem of the natural clump; grouped stems not part of identity.",
+   "notes": "Single slender ringed stem represents one stem of the natural clump; grouped stems not part of identity. E. precatoria shares the slender single-stem render identity; natural E. oleracea clumps remain a future placement concern.",
    "visualScale": "Whole-frond visual proxy; no botanical measurement claim."
   }
  },
@@ -4913,6 +4921,2431 @@ export const southAmericanTreePresets = [
    "photographs": [],
    "notes": "Island endemic, slender ringed stem and arched feather foliage; provisional dimensions.",
    "visualScale": "Whole-frond visual proxy; no botanical measurement claim."
+  }
+ },
+ {
+  "id": "eschweilera-coriacea",
+  "species": [
+   {
+    "scientificName": "Eschweilera coriacea",
+    "commonNames": [
+     "Matamatá",
+     "Kakaralli"
+    ]
+   }
+  ],
+  "skeleton": {
+   "family": "tropical-emergent",
+   "ranges": {
+    "heightMeters": [
+     18,
+     35
+    ],
+    "diameterMeters": [
+     0.35,
+     0.9
+    ],
+    "spreadFactor": [
+     0.54,
+     0.83
+    ],
+    "crownStart": [
+     0.45,
+     0.64
+    ],
+    "branchCount": [
+     11,
+     17
+    ],
+    "branchInclinationDegrees": [
+     8,
+     22
+    ],
+    "trunkCurvature": [
+     0.015,
+     0.055
+    ],
+    "branchCurvature": [
+     0.1,
+     0.24
+    ],
+    "trunkInclinationDegrees": [
+     0,
+     5
+    ],
+    "trunkTaper": [
+     0.75,
+     0.88
+    ],
+    "branchTaper": [
+     0.7,
+     0.87
+    ],
+    "branchAsymmetry": [
+     0.15,
+     0.33
+    ],
+    "baseFlare": [
+     0.18,
+     0.75
+    ],
+    "sizeVariation": [
+     0,
+     0
+    ]
+   }
+  },
+  "foliage": {
+   "family": "leathery-broadleaf",
+   "ranges": {
+    "lengthMeters": [
+     0.9,
+     1.7
+    ],
+    "widthMeters": [
+     0.52,
+     0.9
+    ],
+    "clusterMeters": [
+     1.35,
+     2.5
+    ],
+    "density": [
+     11,
+     17
+    ],
+    "leafletCount": [
+     7,
+     10
+    ],
+    "curvature": [
+     0.1,
+     0.24
+    ],
+    "droop": [
+     8,
+     18
+    ],
+    "orientation": [
+     5,
+     18
+    ],
+    "distribution": [
+     0.68,
+     0.9
+    ],
+    "sizeVariation": [
+     0.15,
+     0.28
+    ],
+    "angularVariation": [
+     0.2,
+     0.4
+    ],
+    "coverage": [
+     1,
+     1
+    ],
+    "growth": [
+     1,
+     1
+    ]
+   }
+  },
+  "bark": {
+   "family": "mottled-exfoliating",
+   "ranges": {
+    "variation": [
+     0.08,
+     0.14
+    ],
+    "maturity": [
+     0.85,
+     1
+    ]
+   }
+  },
+  "material": {
+   "family": "tropical-glossy",
+   "ranges": {
+    "variation": [
+     0.1,
+     0.17
+    ]
+   }
+  },
+  "research": {
+   "status": "provisional-regional-calibration",
+   "botanical": [
+    "https://sweetgum.nybg.org/science/projects/fg/monograph-details/?irn=28487"
+   ],
+   "photographs": [],
+   "notes": "Abundant Amazon and Guiana canopy tree; dark lenticellate bark flakes in irregular plates, optional buttress proxies.",
+   "visualScale": "Crown-scale render proxy: enlarged blades represent omitted foliage on sparse branch sockets, not literal leaf dimensions."
+  }
+ },
+ {
+  "id": "iriartea-deltoidea",
+  "species": [
+   {
+    "scientificName": "Iriartea deltoidea",
+    "commonNames": [
+     "Pambil",
+     "Barrigona"
+    ]
+   }
+  ],
+  "skeleton": {
+   "family": "palm",
+   "ranges": {
+    "heightMeters": [
+     13,
+     24
+    ],
+    "diameterMeters": [
+     0.2,
+     0.45
+    ],
+    "spreadFactor": [
+     0.2,
+     0.2
+    ],
+    "crownStart": [
+     1,
+     1
+    ],
+    "branchCount": [
+     0,
+     0
+    ],
+    "branchInclinationDegrees": [
+     0,
+     0
+    ],
+    "trunkCurvature": [
+     0.015,
+     0.07
+    ],
+    "branchCurvature": [
+     0,
+     0
+    ],
+    "trunkInclinationDegrees": [
+     0,
+     3
+    ],
+    "trunkTaper": [
+     0.03,
+     0.15
+    ],
+    "branchTaper": [
+     0.7,
+     0.87
+    ],
+    "branchAsymmetry": [
+     0,
+     0
+    ],
+    "baseFlare": [
+     0.08,
+     0.22
+    ],
+    "sizeVariation": [
+     0,
+     0
+    ]
+   }
+  },
+  "foliage": {
+   "family": "pinnate-fronds",
+   "ranges": {
+    "lengthMeters": [
+     3.2,
+     4.6
+    ],
+    "widthMeters": [
+     1.3,
+     2
+    ],
+    "clusterMeters": [
+     1,
+     1
+    ],
+    "density": [
+     9,
+     15
+    ],
+    "leafletCount": [
+     18,
+     26
+    ],
+    "curvature": [
+     0.25,
+     0.42
+    ],
+    "droop": [
+     20,
+     35
+    ],
+    "orientation": [
+     22,
+     40
+    ],
+    "distribution": [
+     0.68,
+     0.9
+    ],
+    "sizeVariation": [
+     0.1,
+     0.22
+    ],
+    "angularVariation": [
+     0.22,
+     0.38
+    ],
+    "coverage": [
+     1,
+     1
+    ],
+    "growth": [
+     1,
+     1
+    ]
+   }
+  },
+  "bark": {
+   "family": "smooth-grey",
+   "ranges": {
+    "variation": [
+     0.08,
+     0.14
+    ],
+    "maturity": [
+     0.85,
+     1
+    ]
+   }
+  },
+  "material": {
+   "family": "palm",
+   "ranges": {
+    "variation": [
+     0.1,
+     0.17
+    ]
+   }
+  },
+  "research": {
+   "status": "provisional-regional-calibration",
+   "botanical": [
+    "https://sweetgum.nybg.org/science/world-flora/monographs-details/?irn=19076"
+   ],
+   "photographs": [],
+   "notes": "Common Amazon palm with broad uneven pinnae and stem swelling. Stilt root cone and mid-stem swelling cannot be represented with current palm geometry.",
+   "visualScale": "Whole-frond visual proxy; no botanical measurement claim."
+  }
+ },
+ {
+  "id": "socratea-exorrhiza",
+  "species": [
+   {
+    "scientificName": "Socratea exorrhiza",
+    "commonNames": [
+     "Walking palm",
+     "Palma caminante"
+    ]
+   }
+  ],
+  "skeleton": {
+   "family": "palm",
+   "ranges": {
+    "heightMeters": [
+     10,
+     20
+    ],
+    "diameterMeters": [
+     0.13,
+     0.19
+    ],
+    "spreadFactor": [
+     0.2,
+     0.2
+    ],
+    "crownStart": [
+     1,
+     1
+    ],
+    "branchCount": [
+     0,
+     0
+    ],
+    "branchInclinationDegrees": [
+     0,
+     0
+    ],
+    "trunkCurvature": [
+     0.005,
+     0.035
+    ],
+    "branchCurvature": [
+     0,
+     0
+    ],
+    "trunkInclinationDegrees": [
+     0,
+     3
+    ],
+    "trunkTaper": [
+     0.04,
+     0.16
+    ],
+    "branchTaper": [
+     0.7,
+     0.87
+    ],
+    "branchAsymmetry": [
+     0,
+     0
+    ],
+    "baseFlare": [
+     0,
+     0.12
+    ],
+    "sizeVariation": [
+     0,
+     0
+    ]
+   }
+  },
+  "foliage": {
+   "family": "pinnate-fronds",
+   "ranges": {
+    "lengthMeters": [
+     2.6,
+     3.8
+    ],
+    "widthMeters": [
+     1.1,
+     1.65
+    ],
+    "clusterMeters": [
+     1,
+     1
+    ],
+    "density": [
+     7,
+     12
+    ],
+    "leafletCount": [
+     16,
+     24
+    ],
+    "curvature": [
+     0.22,
+     0.38
+    ],
+    "droop": [
+     20,
+     35
+    ],
+    "orientation": [
+     22,
+     40
+    ],
+    "distribution": [
+     0.68,
+     0.9
+    ],
+    "sizeVariation": [
+     0.1,
+     0.22
+    ],
+    "angularVariation": [
+     0.22,
+     0.38
+    ],
+    "coverage": [
+     1,
+     1
+    ],
+    "growth": [
+     1,
+     1
+    ]
+   }
+  },
+  "bark": {
+   "family": "smooth-grey",
+   "ranges": {
+    "variation": [
+     0.08,
+     0.14
+    ],
+    "maturity": [
+     0.85,
+     1
+    ]
+   }
+  },
+  "material": {
+   "family": "palm",
+   "ranges": {
+    "variation": [
+     0.1,
+     0.17
+    ]
+   }
+  },
+  "research": {
+   "status": "provisional-regional-calibration",
+   "botanical": [
+    "https://sweetgum.nybg.org/science/world-flora/monographs-details/?irn=19093",
+    "https://panamabiota.org/stri/taxa/index.php?clid=71&taxauthid=1&tid=69753"
+   ],
+   "photographs": [],
+   "notes": "Slender stilt-rooted palm, open terminal crown. Distinctive diagonal root cone is unsupported, so visual identity is incomplete.",
+   "visualScale": "Whole-frond visual proxy; no botanical measurement claim."
+  }
+ },
+ {
+  "id": "eperua-falcata",
+  "species": [
+   {
+    "scientificName": "Eperua falcata",
+    "commonNames": [
+     "Wallaba",
+     "Wapa"
+    ]
+   }
+  ],
+  "skeleton": {
+   "family": "tropical-emergent",
+   "ranges": {
+    "heightMeters": [
+     18,
+     32
+    ],
+    "diameterMeters": [
+     0.4,
+     1
+    ],
+    "spreadFactor": [
+     0.6,
+     0.93
+    ],
+    "crownStart": [
+     0.42,
+     0.62
+    ],
+    "branchCount": [
+     10,
+     16
+    ],
+    "branchInclinationDegrees": [
+     18,
+     35
+    ],
+    "trunkCurvature": [
+     0.02,
+     0.08
+    ],
+    "branchCurvature": [
+     0.12,
+     0.27
+    ],
+    "trunkInclinationDegrees": [
+     0,
+     5
+    ],
+    "trunkTaper": [
+     0.75,
+     0.88
+    ],
+    "branchTaper": [
+     0.7,
+     0.87
+    ],
+    "branchAsymmetry": [
+     0.15,
+     0.33
+    ],
+    "baseFlare": [
+     0.18,
+     0.5
+    ],
+    "sizeVariation": [
+     0,
+     0
+    ]
+   }
+  },
+  "foliage": {
+   "family": "pinnate-compound",
+   "ranges": {
+    "lengthMeters": [
+     1.2,
+     2.15
+    ],
+    "widthMeters": [
+     0.7,
+     1.25
+    ],
+    "clusterMeters": [
+     1.4,
+     2.5
+    ],
+    "density": [
+     9,
+     15
+    ],
+    "leafletCount": [
+     4,
+     6
+    ],
+    "curvature": [
+     0.1,
+     0.24
+    ],
+    "droop": [
+     8,
+     18
+    ],
+    "orientation": [
+     5,
+     18
+    ],
+    "distribution": [
+     0.68,
+     0.9
+    ],
+    "sizeVariation": [
+     0.15,
+     0.28
+    ],
+    "angularVariation": [
+     0.2,
+     0.4
+    ],
+    "coverage": [
+     1,
+     1
+    ],
+    "growth": [
+     1,
+     1
+    ]
+   }
+  },
+  "bark": {
+   "family": "fine-vertical-fissures",
+   "ranges": {
+    "variation": [
+     0.08,
+     0.14
+    ],
+    "maturity": [
+     0.85,
+     1
+    ]
+   }
+  },
+  "material": {
+   "family": "tropical-glossy",
+   "ranges": {
+    "variation": [
+     0.1,
+     0.17
+    ]
+   }
+  },
+  "research": {
+   "status": "provisional-regional-calibration",
+   "botanical": [
+    "https://guycon.org/wp-content/uploads/2012/09/van-berlo-2013-phylogeography-of-the-neotropical-tree-species-eperua-falcata-fabaceae-across-the-guianas.pdf"
+   ],
+   "photographs": [],
+   "notes": "Guianan Wallaba forest dominant; elevated spreading crown, paired leaflets. Dimensions provisional.",
+   "visualScale": "Crown-scale render proxy: enlarged blades represent omitted foliage on sparse branch sockets, not literal leaf dimensions."
+  }
+ },
+ {
+  "id": "paubrasilia-echinata",
+  "species": [
+   {
+    "scientificName": "Paubrasilia echinata",
+    "commonNames": [
+     "Brazilwood",
+     "Pau-brasil"
+    ]
+   }
+  ],
+  "skeleton": {
+   "family": "tortuous",
+   "ranges": {
+    "heightMeters": [
+     6,
+     15
+    ],
+    "diameterMeters": [
+     0.15,
+     0.4
+    ],
+    "spreadFactor": [
+     0.8,
+     1.2
+    ],
+    "crownStart": [
+     0.26,
+     0.46
+    ],
+    "branchCount": [
+     8,
+     13
+    ],
+    "branchInclinationDegrees": [
+     5,
+     25
+    ],
+    "trunkCurvature": [
+     0.06,
+     0.19
+    ],
+    "branchCurvature": [
+     0.15,
+     0.3
+    ],
+    "trunkInclinationDegrees": [
+     2,
+     14
+    ],
+    "trunkTaper": [
+     0.66,
+     0.85
+    ],
+    "branchTaper": [
+     0.7,
+     0.87
+    ],
+    "branchAsymmetry": [
+     0.35,
+     0.57
+    ],
+    "baseFlare": [
+     0.04,
+     0.24
+    ],
+    "sizeVariation": [
+     0,
+     0
+    ]
+   }
+  },
+  "foliage": {
+   "family": "bipinnate-compound",
+   "ranges": {
+    "lengthMeters": [
+     0.7,
+     1.35
+    ],
+    "widthMeters": [
+     0.5,
+     0.9
+    ],
+    "clusterMeters": [
+     0.8,
+     1.5
+    ],
+    "density": [
+     8,
+     13
+    ],
+    "leafletCount": [
+     5,
+     8
+    ],
+    "curvature": [
+     0.1,
+     0.24
+    ],
+    "droop": [
+     8,
+     18
+    ],
+    "orientation": [
+     5,
+     18
+    ],
+    "distribution": [
+     0.68,
+     0.9
+    ],
+    "sizeVariation": [
+     0.15,
+     0.28
+    ],
+    "angularVariation": [
+     0.2,
+     0.4
+    ],
+    "coverage": [
+     1,
+     1
+    ],
+    "growth": [
+     1,
+     1
+    ]
+   }
+  },
+  "bark": {
+   "family": "large-scaly-plates",
+   "ranges": {
+    "variation": [
+     0.08,
+     0.14
+    ],
+    "maturity": [
+     0.85,
+     1
+    ]
+   }
+  },
+  "material": {
+   "family": "sclerophyll",
+   "ranges": {
+    "variation": [
+     0.1,
+     0.17
+    ]
+   }
+  },
+  "research": {
+   "status": "provisional-regional-calibration",
+   "botanical": [
+    "https://floradobrasil2020.jbrj.gov.br/FB602728",
+    "https://www.sciencedirect.com/org/science/article/pii/S1314201116000278"
+   ],
+   "photographs": [],
+   "notes": "Atlantic forest tree; broad open crown, compound foliage, dark flaking plates; mature thorns omitted.",
+   "visualScale": "Crown-scale render proxy: enlarged blades represent omitted foliage on sparse branch sockets, not literal leaf dimensions."
+  }
+ },
+ {
+  "id": "attalea-speciosa",
+  "species": [
+   {
+    "scientificName": "Attalea speciosa",
+    "commonNames": [
+     "Babaçu",
+     "Babassu"
+    ]
+   }
+  ],
+  "skeleton": {
+   "family": "palm",
+   "ranges": {
+    "heightMeters": [
+     10,
+     22
+    ],
+    "diameterMeters": [
+     0.4,
+     0.5
+    ],
+    "spreadFactor": [
+     0.2,
+     0.2
+    ],
+    "crownStart": [
+     1,
+     1
+    ],
+    "branchCount": [
+     0,
+     0
+    ],
+    "branchInclinationDegrees": [
+     0,
+     0
+    ],
+    "trunkCurvature": [
+     0.01,
+     0.045
+    ],
+    "branchCurvature": [
+     0,
+     0
+    ],
+    "trunkInclinationDegrees": [
+     0,
+     3
+    ],
+    "trunkTaper": [
+     0.02,
+     0.12
+    ],
+    "branchTaper": [
+     0.7,
+     0.87
+    ],
+    "branchAsymmetry": [
+     0,
+     0
+    ],
+    "baseFlare": [
+     0,
+     0.1
+    ],
+    "sizeVariation": [
+     0,
+     0
+    ]
+   }
+  },
+  "foliage": {
+   "family": "pinnate-fronds",
+   "ranges": {
+    "lengthMeters": [
+     4,
+     6
+    ],
+    "widthMeters": [
+     1.3,
+     2
+    ],
+    "clusterMeters": [
+     1,
+     1
+    ],
+    "density": [
+     18,
+     25
+    ],
+    "leafletCount": [
+     24,
+     32
+    ],
+    "curvature": [
+     0.24,
+     0.42
+    ],
+    "droop": [
+     15,
+     30
+    ],
+    "orientation": [
+     32,
+     50
+    ],
+    "distribution": [
+     0.68,
+     0.9
+    ],
+    "sizeVariation": [
+     0.1,
+     0.22
+    ],
+    "angularVariation": [
+     0.22,
+     0.38
+    ],
+    "coverage": [
+     1,
+     1
+    ],
+    "growth": [
+     1,
+     1
+    ]
+   }
+  },
+  "bark": {
+   "family": "rough-fibrous-palm",
+   "ranges": {
+    "variation": [
+     0.08,
+     0.14
+    ],
+    "maturity": [
+     0.85,
+     1
+    ]
+   }
+  },
+  "material": {
+   "family": "palm",
+   "ranges": {
+    "variation": [
+     0.1,
+     0.17
+    ]
+   }
+  },
+  "research": {
+   "status": "provisional-regional-calibration",
+   "botanical": [
+    "https://www.echocommunity.org/en/resources/0ccd43a8-7ffe-4d45-ba54-1b940221f550"
+   ],
+   "photographs": [],
+   "notes": "Babaçu forest palm, stout stem and large ascending feather fronds; leaf-base texture approximation.",
+   "visualScale": "Whole-frond visual proxy; no botanical measurement claim."
+  }
+ },
+ {
+  "id": "copernicia-alba",
+  "species": [
+   {
+    "scientificName": "Copernicia alba",
+    "commonNames": [
+     "Carandá",
+     "Caranday palm"
+    ]
+   }
+  ],
+  "skeleton": {
+   "family": "palm",
+   "ranges": {
+    "heightMeters": [
+     8,
+     20
+    ],
+    "diameterMeters": [
+     0.2,
+     0.34
+    ],
+    "spreadFactor": [
+     0.2,
+     0.2
+    ],
+    "crownStart": [
+     1,
+     1
+    ],
+    "branchCount": [
+     0,
+     0
+    ],
+    "branchInclinationDegrees": [
+     0,
+     0
+    ],
+    "trunkCurvature": [
+     0.005,
+     0.035
+    ],
+    "branchCurvature": [
+     0,
+     0
+    ],
+    "trunkInclinationDegrees": [
+     0,
+     3
+    ],
+    "trunkTaper": [
+     0.03,
+     0.12
+    ],
+    "branchTaper": [
+     0.7,
+     0.87
+    ],
+    "branchAsymmetry": [
+     0,
+     0
+    ],
+    "baseFlare": [
+     0,
+     0.1
+    ],
+    "sizeVariation": [
+     0,
+     0
+    ]
+   }
+  },
+  "foliage": {
+   "family": "fan-fronds",
+   "ranges": {
+    "lengthMeters": [
+     1.65,
+     2.6
+    ],
+    "widthMeters": [
+     1.3,
+     2.1
+    ],
+    "clusterMeters": [
+     1,
+     1
+    ],
+    "density": [
+     20,
+     28
+    ],
+    "leafletCount": [
+     18,
+     28
+    ],
+    "curvature": [
+     0.12,
+     0.26
+    ],
+    "droop": [
+     12,
+     24
+    ],
+    "orientation": [
+     22,
+     38
+    ],
+    "distribution": [
+     0.68,
+     0.9
+    ],
+    "sizeVariation": [
+     0.1,
+     0.22
+    ],
+    "angularVariation": [
+     0.22,
+     0.38
+    ],
+    "coverage": [
+     1,
+     1
+    ],
+    "growth": [
+     1,
+     1
+    ]
+   }
+  },
+  "bark": {
+   "family": "ringed-palm",
+   "ranges": {
+    "variation": [
+     0.08,
+     0.14
+    ],
+    "maturity": [
+     0.85,
+     1
+    ]
+   }
+  },
+  "material": {
+   "family": "glaucous",
+   "ranges": {
+    "variation": [
+     0.1,
+     0.17
+    ]
+   }
+  },
+  "research": {
+   "status": "provisional-regional-calibration",
+   "botanical": [
+    "https://www.nparks.gov.sg/florafaunaweb/flora/2/6/2616",
+    "https://www.scielo.br/scielo.php?pid=S1519-69842005000200018&script=sci_arttext"
+   ],
+   "photographs": [],
+   "notes": "Pantanal palm savanna dominant; silver-green stiff rounded fan crown and slender grey stem.",
+   "visualScale": "Whole-frond visual proxy; no botanical measurement claim."
+  }
+ },
+ {
+  "id": "tabebuia-aurea",
+  "species": [
+   {
+    "scientificName": "Tabebuia aurea",
+    "commonNames": [
+     "Paratudo",
+     "Caraíba"
+    ]
+   }
+  ],
+  "skeleton": {
+   "family": "decurrent",
+   "ranges": {
+    "heightMeters": [
+     5,
+     13
+    ],
+    "diameterMeters": [
+     0.22,
+     0.55
+    ],
+    "spreadFactor": [
+     0.75,
+     1.1
+    ],
+    "crownStart": [
+     0.26,
+     0.48
+    ],
+    "branchCount": [
+     7,
+     12
+    ],
+    "branchInclinationDegrees": [
+     16,
+     38
+    ],
+    "trunkCurvature": [
+     0.08,
+     0.2
+    ],
+    "branchCurvature": [
+     0.16,
+     0.3
+    ],
+    "trunkInclinationDegrees": [
+     0,
+     5
+    ],
+    "trunkTaper": [
+     0.66,
+     0.85
+    ],
+    "branchTaper": [
+     0.7,
+     0.87
+    ],
+    "branchAsymmetry": [
+     0.15,
+     0.33
+    ],
+    "baseFlare": [
+     0.04,
+     0.24
+    ],
+    "sizeVariation": [
+     0,
+     0
+    ]
+   }
+  },
+  "foliage": {
+   "family": "palmate-compound",
+   "ranges": {
+    "lengthMeters": [
+     0.68,
+     1.3
+    ],
+    "widthMeters": [
+     0.6,
+     1.05
+    ],
+    "clusterMeters": [
+     0.75,
+     1.5
+    ],
+    "density": [
+     7,
+     12
+    ],
+    "leafletCount": [
+     5,
+     7
+    ],
+    "curvature": [
+     0.1,
+     0.24
+    ],
+    "droop": [
+     8,
+     18
+    ],
+    "orientation": [
+     5,
+     18
+    ],
+    "distribution": [
+     0.68,
+     0.9
+    ],
+    "sizeVariation": [
+     0.15,
+     0.28
+    ],
+    "angularVariation": [
+     0.2,
+     0.4
+    ],
+    "coverage": [
+     1,
+     1
+    ],
+    "growth": [
+     1,
+     1
+    ]
+   }
+  },
+  "bark": {
+   "family": "thick-corky",
+   "ranges": {
+    "variation": [
+     0.08,
+     0.14
+    ],
+    "maturity": [
+     0.85,
+     1
+    ]
+   }
+  },
+  "material": {
+   "family": "glaucous",
+   "ranges": {
+    "variation": [
+     0.1,
+     0.17
+    ]
+   }
+  },
+  "research": {
+   "status": "provisional-regional-calibration",
+   "botanical": [
+    "https://www.scielo.br/scielo.php?pid=S1519-69842005000200018&script=sci_arttext"
+   ],
+   "photographs": [],
+   "notes": "Pantanal tecoma savanna dominant, thick bark and grey-green palmately compound foliage; yellow flowers unavailable; dimensions provisional.",
+   "visualScale": "Crown-scale render proxy: enlarged blades represent omitted foliage on sparse branch sockets, not literal leaf dimensions."
+  }
+ },
+ {
+  "id": "alnus-acuminata",
+  "species": [
+   {
+    "scientificName": "Alnus acuminata",
+    "commonNames": [
+     "Andean alder",
+     "Aliso"
+    ]
+   }
+  ],
+  "skeleton": {
+   "family": "decurrent",
+   "ranges": {
+    "heightMeters": [
+     12,
+     28
+    ],
+    "diameterMeters": [
+     0.25,
+     0.55
+    ],
+    "spreadFactor": [
+     0.58,
+     0.83
+    ],
+    "crownStart": [
+     0.29,
+     0.48
+    ],
+    "branchCount": [
+     12,
+     19
+    ],
+    "branchInclinationDegrees": [
+     12,
+     32
+    ],
+    "trunkCurvature": [
+     0.015,
+     0.07
+    ],
+    "branchCurvature": [
+     0.14,
+     0.28
+    ],
+    "trunkInclinationDegrees": [
+     0,
+     5
+    ],
+    "trunkTaper": [
+     0.66,
+     0.85
+    ],
+    "branchTaper": [
+     0.7,
+     0.87
+    ],
+    "branchAsymmetry": [
+     0.15,
+     0.33
+    ],
+    "baseFlare": [
+     0.04,
+     0.24
+    ],
+    "sizeVariation": [
+     0,
+     0
+    ]
+   }
+  },
+  "foliage": {
+   "family": "simple-broadleaf",
+   "ranges": {
+    "lengthMeters": [
+     0.85,
+     1.45
+    ],
+    "widthMeters": [
+     0.48,
+     0.85
+    ],
+    "clusterMeters": [
+     1.15,
+     2.2
+    ],
+    "density": [
+     10,
+     16
+    ],
+    "leafletCount": [
+     7,
+     9
+    ],
+    "curvature": [
+     0.1,
+     0.24
+    ],
+    "droop": [
+     8,
+     18
+    ],
+    "orientation": [
+     5,
+     18
+    ],
+    "distribution": [
+     0.68,
+     0.9
+    ],
+    "sizeVariation": [
+     0.15,
+     0.28
+    ],
+    "angularVariation": [
+     0.2,
+     0.4
+    ],
+    "coverage": [
+     1,
+     1
+    ],
+    "growth": [
+     1,
+     1
+    ]
+   }
+  },
+  "bark": {
+   "family": "smooth-lenticellate",
+   "ranges": {
+    "variation": [
+     0.08,
+     0.14
+    ],
+    "maturity": [
+     0.85,
+     1
+    ]
+   }
+  },
+  "material": {
+   "family": "temperate-deciduous",
+   "ranges": {
+    "variation": [
+     0.1,
+     0.17
+    ]
+   }
+  },
+  "research": {
+   "status": "provisional-regional-calibration",
+   "botanical": [
+    "https://apps.worldagroforestry.org/treedb2/speciesprofile.php/AFTPDFS/docs/docs/?Spid=194",
+    "https://ecocrop.apps.fao.org/ecocrop/srv/en/cropView?id=3020"
+   ],
+   "photographs": [],
+   "notes": "Andean pioneer with pale grey lenticellate trunk and light crown; no calendar assigned.",
+   "visualScale": "Crown-scale render proxy: enlarged blades represent omitted foliage on sparse branch sockets, not literal leaf dimensions."
+  }
+ },
+ {
+  "id": "quillaja-saponaria",
+  "species": [
+   {
+    "scientificName": "Quillaja saponaria",
+    "commonNames": [
+     "Quillay",
+     "Soapbark tree"
+    ]
+   }
+  ],
+  "skeleton": {
+   "family": "decurrent",
+   "ranges": {
+    "heightMeters": [
+     7,
+     17
+    ],
+    "diameterMeters": [
+     0.25,
+     0.65
+    ],
+    "spreadFactor": [
+     0.8,
+     1.2
+    ],
+    "crownStart": [
+     0.21,
+     0.41
+    ],
+    "branchCount": [
+     8,
+     14
+    ],
+    "branchInclinationDegrees": [
+     12,
+     30
+    ],
+    "trunkCurvature": [
+     0.1,
+     0.24
+    ],
+    "branchCurvature": [
+     0.18,
+     0.34
+    ],
+    "trunkInclinationDegrees": [
+     0,
+     5
+    ],
+    "trunkTaper": [
+     0.66,
+     0.85
+    ],
+    "branchTaper": [
+     0.7,
+     0.87
+    ],
+    "branchAsymmetry": [
+     0.15,
+     0.33
+    ],
+    "baseFlare": [
+     0.04,
+     0.24
+    ],
+    "sizeVariation": [
+     0,
+     0
+    ]
+   }
+  },
+  "foliage": {
+   "family": "leathery-broadleaf",
+   "ranges": {
+    "lengthMeters": [
+     0.52,
+     0.95
+    ],
+    "widthMeters": [
+     0.28,
+     0.53
+    ],
+    "clusterMeters": [
+     0.8,
+     1.5
+    ],
+    "density": [
+     10,
+     16
+    ],
+    "leafletCount": [
+     7,
+     9
+    ],
+    "curvature": [
+     0.1,
+     0.24
+    ],
+    "droop": [
+     8,
+     18
+    ],
+    "orientation": [
+     5,
+     18
+    ],
+    "distribution": [
+     0.68,
+     0.9
+    ],
+    "sizeVariation": [
+     0.15,
+     0.28
+    ],
+    "angularVariation": [
+     0.2,
+     0.4
+    ],
+    "coverage": [
+     1,
+     1
+    ],
+    "growth": [
+     1,
+     1
+    ]
+   }
+  },
+  "bark": {
+   "family": "fine-vertical-fissures",
+   "ranges": {
+    "variation": [
+     0.08,
+     0.14
+    ],
+    "maturity": [
+     0.85,
+     1
+    ]
+   }
+  },
+  "material": {
+   "family": "sclerophyll",
+   "ranges": {
+    "variation": [
+     0.1,
+     0.17
+    ]
+   }
+  },
+  "research": {
+   "status": "provisional-regional-calibration",
+   "botanical": [
+    "https://dendro.cnre.vt.edu/DENDROLOGY/syllabus/factsheet.cfm?ID=709",
+    "https://simbio.mma.gob.cl/Ecosistemas/Details/44"
+   ],
+   "photographs": [
+    "https://landscapeplants.oregonstate.edu/plants/quillaja-saponaria"
+   ],
+   "notes": "Chilean matorral dominant; twisted bole and dense irregular small-leaf crown.",
+   "visualScale": "Crown-scale render proxy: enlarged blades represent omitted foliage on sparse branch sockets, not literal leaf dimensions."
+  }
+ },
+ {
+  "id": "lithraea-caustica",
+  "species": [
+   {
+    "scientificName": "Lithraea caustica",
+    "commonNames": [
+     "Litre"
+    ]
+   }
+  ],
+  "skeleton": {
+   "family": "decurrent",
+   "ranges": {
+    "heightMeters": [
+     3.5,
+     8
+    ],
+    "diameterMeters": [
+     0.12,
+     0.35
+    ],
+    "spreadFactor": [
+     0.85,
+     1.25
+    ],
+    "crownStart": [
+     0.15,
+     0.32
+    ],
+    "branchCount": [
+     6,
+     11
+    ],
+    "branchInclinationDegrees": [
+     12,
+     30
+    ],
+    "trunkCurvature": [
+     0.12,
+     0.26
+    ],
+    "branchCurvature": [
+     0.18,
+     0.35
+    ],
+    "trunkInclinationDegrees": [
+     0,
+     5
+    ],
+    "trunkTaper": [
+     0.66,
+     0.85
+    ],
+    "branchTaper": [
+     0.7,
+     0.87
+    ],
+    "branchAsymmetry": [
+     0.15,
+     0.33
+    ],
+    "baseFlare": [
+     0.04,
+     0.24
+    ],
+    "sizeVariation": [
+     0,
+     0
+    ]
+   }
+  },
+  "foliage": {
+   "family": "leathery-broadleaf",
+   "ranges": {
+    "lengthMeters": [
+     0.36,
+     0.68
+    ],
+    "widthMeters": [
+     0.22,
+     0.43
+    ],
+    "clusterMeters": [
+     0.5,
+     0.95
+    ],
+    "density": [
+     9,
+     14
+    ],
+    "leafletCount": [
+     7,
+     9
+    ],
+    "curvature": [
+     0.1,
+     0.24
+    ],
+    "droop": [
+     8,
+     18
+    ],
+    "orientation": [
+     5,
+     18
+    ],
+    "distribution": [
+     0.68,
+     0.9
+    ],
+    "sizeVariation": [
+     0.15,
+     0.28
+    ],
+    "angularVariation": [
+     0.2,
+     0.4
+    ],
+    "coverage": [
+     1,
+     1
+    ],
+    "growth": [
+     1,
+     1
+    ]
+   }
+  },
+  "bark": {
+   "family": "smooth-grey",
+   "ranges": {
+    "variation": [
+     0.08,
+     0.14
+    ],
+    "maturity": [
+     0.85,
+     1
+    ]
+   }
+  },
+  "material": {
+   "family": "sclerophyll",
+   "ranges": {
+    "variation": [
+     0.1,
+     0.17
+    ]
+   }
+  },
+  "research": {
+   "status": "provisional-regional-calibration",
+   "botanical": [
+    "https://simbio.mma.gob.cl/Ecosistemas/Details/44"
+   ],
+   "photographs": [],
+   "notes": "Low dense sclerophyllous matorral tree; dimensions and bark provisional.",
+   "visualScale": "Crown-scale render proxy: enlarged blades represent omitted foliage on sparse branch sockets, not literal leaf dimensions."
+  }
+ },
+ {
+  "id": "nothomyrcia-fernandeziana",
+  "species": [
+   {
+    "scientificName": "Nothomyrcia fernandeziana",
+    "commonNames": [
+     "Luma de Juan Fernández",
+     "Lumilla"
+    ]
+   }
+  ],
+  "skeleton": {
+   "family": "decurrent",
+   "ranges": {
+    "heightMeters": [
+     8,
+     19
+    ],
+    "diameterMeters": [
+     0.18,
+     0.5
+    ],
+    "spreadFactor": [
+     0.65,
+     0.95
+    ],
+    "crownStart": [
+     0.28,
+     0.49
+    ],
+    "branchCount": [
+     11,
+     17
+    ],
+    "branchInclinationDegrees": [
+     20,
+     42
+    ],
+    "trunkCurvature": [
+     0.025,
+     0.1
+    ],
+    "branchCurvature": [
+     0.12,
+     0.24
+    ],
+    "trunkInclinationDegrees": [
+     0,
+     5
+    ],
+    "trunkTaper": [
+     0.66,
+     0.85
+    ],
+    "branchTaper": [
+     0.7,
+     0.87
+    ],
+    "branchAsymmetry": [
+     0.15,
+     0.33
+    ],
+    "baseFlare": [
+     0.04,
+     0.24
+    ],
+    "sizeVariation": [
+     0,
+     0
+    ]
+   }
+  },
+  "foliage": {
+   "family": "leathery-broadleaf",
+   "ranges": {
+    "lengthMeters": [
+     0.44,
+     0.85
+    ],
+    "widthMeters": [
+     0.2,
+     0.4
+    ],
+    "clusterMeters": [
+     0.85,
+     1.5
+    ],
+    "density": [
+     12,
+     18
+    ],
+    "leafletCount": [
+     8,
+     10
+    ],
+    "curvature": [
+     0.1,
+     0.24
+    ],
+    "droop": [
+     8,
+     18
+    ],
+    "orientation": [
+     5,
+     18
+    ],
+    "distribution": [
+     0.68,
+     0.9
+    ],
+    "sizeVariation": [
+     0.15,
+     0.28
+    ],
+    "angularVariation": [
+     0.2,
+     0.4
+    ],
+    "coverage": [
+     1,
+     1
+    ],
+    "growth": [
+     1,
+     1
+    ]
+   }
+  },
+  "bark": {
+   "family": "smooth-grey",
+   "ranges": {
+    "variation": [
+     0.08,
+     0.14
+    ],
+    "maturity": [
+     0.85,
+     1
+    ]
+   }
+  },
+  "material": {
+   "family": "sclerophyll",
+   "ranges": {
+    "variation": [
+     0.1,
+     0.17
+    ]
+   }
+  },
+  "research": {
+   "status": "provisional-regional-calibration",
+   "botanical": [
+    "https://sweetgum.nybg.org/science/world-flora/monographs-details/?irn=11096",
+    "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A170488-2"
+   ],
+   "photographs": [
+    "https://fundacionphilippi.cl/catalogo/nothomyrcia-fernandeziana/"
+   ],
+   "notes": "Dominant Robinson Crusoe Island evergreen, formerly Myrceugenia fernandeziana, small leathery blades and dense crown.",
+   "visualScale": "Crown-scale render proxy: enlarged blades represent omitted foliage on sparse branch sockets, not literal leaf dimensions."
+  }
+ },
+ {
+  "id": "erythrina-velutina",
+  "species": [
+   {
+    "scientificName": "Erythrina velutina",
+    "commonNames": [
+     "Mulungu",
+     "Coral tree"
+    ]
+   }
+  ],
+  "skeleton": {
+   "family": "umbrella",
+   "ranges": {
+    "heightMeters": [
+     5,
+     11
+    ],
+    "diameterMeters": [
+     0.3,
+     0.65
+    ],
+    "spreadFactor": [
+     0.83,
+     1.23
+    ],
+    "crownStart": [
+     0.27,
+     0.49
+    ],
+    "branchCount": [
+     6,
+     10
+    ],
+    "branchInclinationDegrees": [
+     4,
+     20
+    ],
+    "trunkCurvature": [
+     0.08,
+     0.18
+    ],
+    "branchCurvature": [
+     0.17,
+     0.35
+    ],
+    "trunkInclinationDegrees": [
+     0,
+     5
+    ],
+    "trunkTaper": [
+     0.66,
+     0.85
+    ],
+    "branchTaper": [
+     0.7,
+     0.87
+    ],
+    "branchAsymmetry": [
+     0.15,
+     0.33
+    ],
+    "baseFlare": [
+     0.04,
+     0.24
+    ],
+    "sizeVariation": [
+     0,
+     0
+    ]
+   }
+  },
+  "foliage": {
+   "family": "palmate-compound",
+   "ranges": {
+    "lengthMeters": [
+     0.95,
+     1.6
+    ],
+    "widthMeters": [
+     0.78,
+     1.4
+    ],
+    "clusterMeters": [
+     0.7,
+     1.3
+    ],
+    "density": [
+     6,
+     10
+    ],
+    "leafletCount": [
+     3,
+     3
+    ],
+    "curvature": [
+     0.1,
+     0.24
+    ],
+    "droop": [
+     8,
+     18
+    ],
+    "orientation": [
+     5,
+     18
+    ],
+    "distribution": [
+     0.68,
+     0.9
+    ],
+    "sizeVariation": [
+     0.15,
+     0.28
+    ],
+    "angularVariation": [
+     0.2,
+     0.4
+    ],
+    "coverage": [
+     1,
+     1
+    ],
+    "growth": [
+     1,
+     1
+    ]
+   }
+  },
+  "bark": {
+   "family": "smooth-lenticellate",
+   "ranges": {
+    "variation": [
+     0.08,
+     0.14
+    ],
+    "maturity": [
+     0.85,
+     1
+    ]
+   }
+  },
+  "material": {
+   "family": "dry-deciduous",
+   "ranges": {
+    "variation": [
+     0.1,
+     0.17
+    ]
+   }
+  },
+  "research": {
+   "status": "provisional-regional-calibration",
+   "botanical": [
+    "https://www.noronha.pe.gov.br/meio-ambiente/flora/"
+   ],
+   "photographs": [
+    "https://science.fieldmuseum.org/en/fieldguides/guides/guide/702"
+   ],
+   "notes": "Characteristic native Fernando de Noronha and mainland dry forest tree; broad trifoliate leaves; mature proportions provisional.",
+   "visualScale": "Crown-scale render proxy: enlarged blades represent omitted foliage on sparse branch sockets, not literal leaf dimensions."
+  }
+ },
+ {
+  "id": "cyathea-copelandii",
+  "species": [
+   {
+    "scientificName": "Cyathea copelandii",
+    "commonNames": [
+     "Trindade giant tree fern"
+    ]
+   }
+  ],
+  "skeleton": {
+   "family": "palm",
+   "ranges": {
+    "heightMeters": [
+     2.5,
+     6
+    ],
+    "diameterMeters": [
+     0.15,
+     0.3
+    ],
+    "spreadFactor": [
+     0.2,
+     0.2
+    ],
+    "crownStart": [
+     1,
+     1
+    ],
+    "branchCount": [
+     0,
+     0
+    ],
+    "branchInclinationDegrees": [
+     0,
+     0
+    ],
+    "trunkCurvature": [
+     0.015,
+     0.055
+    ],
+    "branchCurvature": [
+     0,
+     0
+    ],
+    "trunkInclinationDegrees": [
+     0,
+     3
+    ],
+    "trunkTaper": [
+     0.02,
+     0.12
+    ],
+    "branchTaper": [
+     0.7,
+     0.87
+    ],
+    "branchAsymmetry": [
+     0,
+     0
+    ],
+    "baseFlare": [
+     0,
+     0.1
+    ],
+    "sizeVariation": [
+     0,
+     0
+    ]
+   }
+  },
+  "foliage": {
+   "family": "fern-fronds",
+   "ranges": {
+    "lengthMeters": [
+     1.8,
+     2.9
+    ],
+    "widthMeters": [
+     0.65,
+     1.05
+    ],
+    "clusterMeters": [
+     1,
+     1
+    ],
+    "density": [
+     10,
+     16
+    ],
+    "leafletCount": [
+     12,
+     18
+    ],
+    "curvature": [
+     0.38,
+     0.52
+    ],
+    "droop": [
+     20,
+     34
+    ],
+    "orientation": [
+     18,
+     32
+    ],
+    "distribution": [
+     0.68,
+     0.9
+    ],
+    "sizeVariation": [
+     0.1,
+     0.22
+    ],
+    "angularVariation": [
+     0.22,
+     0.38
+    ],
+    "coverage": [
+     1,
+     1
+    ],
+    "growth": [
+     1,
+     1
+    ]
+   }
+  },
+  "bark": {
+   "family": "rough-fibrous-palm",
+   "ranges": {
+    "variation": [
+     0.08,
+     0.14
+    ],
+    "maturity": [
+     0.85,
+     1
+    ]
+   }
+  },
+  "material": {
+   "family": "fern",
+   "ranges": {
+    "variation": [
+     0.1,
+     0.17
+    ]
+   }
+  },
+  "research": {
+   "status": "provisional-regional-calibration",
+   "botanical": [
+    "https://www.scielo.br/j/abb/a/5BHzsqj8F3L7ZpnwycQTwZc/?lang=en",
+    "https://stage.oneearth.org/ecoregions/trindade-martin-vaz-islands-tropical-forests/"
+   ],
+   "photographs": [],
+   "notes": "Endemic Trindade tree fern; dark fibrous stem and divided fronds. Frond dimensions provisional.",
+   "visualScale": "Whole-frond visual proxy; no botanical measurement claim."
+  }
+ },
+ {
+  "id": "bonnetia-ayangannensis",
+  "species": [
+   {
+    "scientificName": "Bonnetia ayangannensis",
+    "commonNames": [
+     "Ayanganna bonnetia"
+    ]
+   }
+  ],
+  "skeleton": {
+   "family": "decurrent",
+   "ranges": {
+    "heightMeters": [
+     0.65,
+     1.5
+    ],
+    "diameterMeters": [
+     0.035,
+     0.09
+    ],
+    "spreadFactor": [
+     0.65,
+     0.95
+    ],
+    "crownStart": [
+     0.1,
+     0.25
+    ],
+    "branchCount": [
+     5,
+     8
+    ],
+    "branchInclinationDegrees": [
+     12,
+     30
+    ],
+    "trunkCurvature": [
+     0.08,
+     0.18
+    ],
+    "branchCurvature": [
+     0.13,
+     0.28
+    ],
+    "trunkInclinationDegrees": [
+     0,
+     5
+    ],
+    "trunkTaper": [
+     0.66,
+     0.85
+    ],
+    "branchTaper": [
+     0.7,
+     0.87
+    ],
+    "branchAsymmetry": [
+     0.15,
+     0.33
+    ],
+    "baseFlare": [
+     0.04,
+     0.24
+    ],
+    "sizeVariation": [
+     0,
+     0
+    ]
+   }
+  },
+  "foliage": {
+   "family": "leathery-broadleaf",
+   "ranges": {
+    "lengthMeters": [
+     0.11,
+     0.23
+    ],
+    "widthMeters": [
+     0.07,
+     0.14
+    ],
+    "clusterMeters": [
+     0.12,
+     0.26
+    ],
+    "density": [
+     7,
+     12
+    ],
+    "leafletCount": [
+     7,
+     9
+    ],
+    "curvature": [
+     0.1,
+     0.24
+    ],
+    "droop": [
+     8,
+     18
+    ],
+    "orientation": [
+     5,
+     18
+    ],
+    "distribution": [
+     0.68,
+     0.9
+    ],
+    "sizeVariation": [
+     0.15,
+     0.28
+    ],
+    "angularVariation": [
+     0.2,
+     0.4
+    ],
+    "coverage": [
+     1,
+     1
+    ],
+    "growth": [
+     1,
+     1
+    ]
+   }
+  },
+  "bark": {
+   "family": "smooth-grey",
+   "ranges": {
+    "variation": [
+     0.08,
+     0.14
+    ],
+    "maturity": [
+     0.85,
+     1
+    ]
+   }
+  },
+  "material": {
+   "family": "sclerophyll",
+   "ranges": {
+    "variation": [
+     0.1,
+     0.17
+    ]
+   }
+  },
+  "research": {
+   "status": "provisional-regional-calibration",
+   "botanical": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC11480639/"
+   ],
+   "photographs": [],
+   "notes": "Small tepui arborescent shrub documented to 1.5 m; not a proxy for taller Bonnetia forests; visual calibration pending.",
+   "visualScale": "Crown-scale render proxy: enlarged blades represent omitted foliage on sparse branch sockets, not literal leaf dimensions."
   }
  }
 ];
