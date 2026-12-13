@@ -245,3 +245,21 @@ assert.ok(c.profileFor(280).species.every(s=>s.treeId!=="shorea-albida"));
 assert.equal(c.profileFor(217).woodland.outsideDensityFraction,0);
 assert.equal(trees.length,1133);
 console.log("Oceania/Malay Archipelago profile regressions passed:",oceanianIds.length);
+
+// Global ECO1 coverage and final gap profiles.
+assert.equal(c.profiles.length,ecosystemNames.size);
+for(const id of ecosystemNames.keys())assert.ok(c.profileFor(id),"Missing tree profile "+id);
+for(const id of [37,83,117,118,119,120,121,122,123,124,125,126,127,128,130,132,133,134,628,736,748,749,752,753,761,763,765,770,784]){
+ const p=c.profileFor(id);assert.equal(p.treesPerHectare,0);assert.equal(p.species.length,0);assert.deepEqual(generateTreePatch(p,42),[]);
+}
+for(const id of [17,18,33,46,67,68,96,142,164,196,254,271,275,312,455,509,533,555,598,641,728,742,755,766]){
+ const p=c.profileFor(id);assert.equal(p.name,ecosystemNames.get(id));assert.ok(p.treesPerHectare>0);const patch=generateTreePatch(p,42);assert.deepEqual(patch,generateTreePatch(p,42));
+ for(const tree of patch){assert.ok(p.species.some(s=>s.treeId===tree.treeId));assert.equal(tree.woodland,woodlandAt(p,42,tree.x,tree.z));}
+ for(const s of p.species)for(const phase of [0,.25,.5,.75,1])assert.ok(Object.values(seasonAtSample(p,s.treeId,phase)).every(v=>Number.isFinite(v)&&v>=-1e-9&&v<=1+1e-9));
+}
+assert.equal(c.profileFor(555).species[0].treeId,"pinus-occidentalis");
+assert.equal(c.profileFor(598).woodland.outsideDensityFraction,0);
+assert.equal(c.profileFor(628).species.length,0);
+assert.equal(c.profileFor(196).species[0].treeId,"metrosideros-umbellata");
+assert.equal(trees.length,1133);
+console.log("Global tree profile coverage:",c.profiles.length);

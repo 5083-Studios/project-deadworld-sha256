@@ -57397,6 +57397,2006 @@
     {"ecoId":637,"name":"Marianas tropical dry forests","woodland":{"patchesPerKm2":30,"radiusMinMeters":75,"radiusMaxMeters":155,"outsideDensityFraction":0.14},"treesPerHectare":285,"clumping":0.38,"clumpScaleMeters":30,"minSeparationMeters":3,"species":[{"treeId":"pandanus-tectorius","proportion":0.42857142857142855,"clumping":0.72,"clumpScaleMeters":18,"minSeparationMeters":3,"phenologyVariationDays":0,"phenology":[{"phase":0,"coverage":1,"growth":1,"senescence":0}],"sizeWeights":[0.3,0.55,0.15]},{"treeId":"calophyllum-inophyllum","proportion":0.2857142857142857,"clumping":0.32,"clumpScaleMeters":30,"minSeparationMeters":3,"phenologyVariationDays":0,"phenology":[{"phase":0,"coverage":1,"growth":1,"senescence":0}],"sizeWeights":[0.3,0.55,0.15]},{"treeId":"pisonia-grandis","proportion":0.2857142857142857,"clumping":0.72,"clumpScaleMeters":18,"minSeparationMeters":3,"phenologyVariationDays":0,"phenology":[{"phase":0,"coverage":1,"growth":1,"senescence":0}],"sizeWeights":[0.3,0.55,0.15]}],"notes":"Oceania/Malay Archipelago v1 — Marianas dry limestone forest partial littoral subset; native status/location review required. Provisional habitat-based visual recipe; weights conditional on the available catalog, not measured abundance. Density is pre-thinning candidates per eligible hectare; patch geometry, spacing, size weights and annual phases are estimates. No elevation, island, soil, salinity or hydrology mask. References (regional habitat evidence): https://www.oneearth.org/ecoregions/palau-tropical-moist-forests/; https://www.oneearth.org/ecoregions/carolines-tropical-moist-forests/"},
     {"ecoId":638,"name":"Yap tropical dry forests","woodland":{"patchesPerKm2":30,"radiusMinMeters":75,"radiusMaxMeters":155,"outsideDensityFraction":0.14},"treesPerHectare":285,"clumping":0.38,"clumpScaleMeters":30,"minSeparationMeters":3,"species":[{"treeId":"pandanus-tectorius","proportion":0.375,"clumping":0.72,"clumpScaleMeters":18,"minSeparationMeters":3,"phenologyVariationDays":0,"phenology":[{"phase":0,"coverage":1,"growth":1,"senescence":0}],"sizeWeights":[0.3,0.55,0.15]},{"treeId":"calophyllum-inophyllum","proportion":0.375,"clumping":0.32,"clumpScaleMeters":30,"minSeparationMeters":3,"phenologyVariationDays":0,"phenology":[{"phase":0,"coverage":1,"growth":1,"senescence":0}],"sizeWeights":[0.3,0.55,0.15]},{"treeId":"pterocarpus-indicus","proportion":0.25,"clumping":0.32,"clumpScaleMeters":30,"minSeparationMeters":3,"phenologyVariationDays":0,"phenology":[{"phase":0,"coverage":1,"growth":1,"senescence":0}],"sizeWeights":[0.3,0.55,0.15]}],"notes":"Oceania/Malay Archipelago v1 — Yap dry forest limited subset; local endemic canopy absent. Provisional habitat-based visual recipe; weights conditional on the available catalog, not measured abundance. Density is pre-thinning candidates per eligible hectare; patch geometry, spacing, size weights and annual phases are estimates. No elevation, island, soil, salinity or hydrology mask. References (regional habitat evidence): https://www.oneearth.org/ecoregions/palau-tropical-moist-forests/; https://www.oneearth.org/ecoregions/carolines-tropical-moist-forests/"},
     {"ecoId":639,"name":"Hawai'i tropical high shrublands","woodland":{"patchesPerKm2":5,"radiusMinMeters":35,"radiusMaxMeters":95,"outsideDensityFraction":0},"treesPerHectare":80,"clumping":0.6,"clumpScaleMeters":32,"minSeparationMeters":4,"species":[{"treeId":"metrosideros-polymorpha","proportion":0.7142857142857143,"clumping":0.32,"clumpScaleMeters":32,"minSeparationMeters":4,"phenologyVariationDays":0,"phenology":[{"phase":0,"coverage":1,"growth":1,"senescence":0}],"sizeWeights":[0.52,0.4,0.08]},{"treeId":"acacia-koa","proportion":0.2857142857142857,"clumping":0.32,"clumpScaleMeters":32,"minSeparationMeters":4,"phenologyVariationDays":0,"phenology":[{"phase":0,"coverage":1,"growth":1,"senescence":0}],"sizeWeights":[0.52,0.4,0.08]}],"notes":"Oceania/Malay Archipelago v1 — High shrubland matrix; sparse tree-form ecotone only. Provisional habitat-based visual recipe; weights conditional on the available catalog, not measured abundance. Density is pre-thinning candidates per eligible hectare; patch geometry, spacing, size weights and annual phases are estimates. No elevation, island, soil, salinity or hydrology mask. References (regional habitat evidence): https://research.fs.usda.gov/feis/fire-regimes/hawaii; https://data.usgs.gov/usnvc-explorer/unitDetails/860727; https://data.usgs.gov/usnvc-explorer/unitDetails/867659"},
-    {"ecoId":640,"name":"Hawai'i tropical low shrublands","woodland":{"patchesPerKm2":5,"radiusMinMeters":35,"radiusMaxMeters":95,"outsideDensityFraction":0},"treesPerHectare":80,"clumping":0.6,"clumpScaleMeters":32,"minSeparationMeters":4,"species":[{"treeId":"metrosideros-polymorpha","proportion":1,"clumping":0.32,"clumpScaleMeters":32,"minSeparationMeters":4,"phenologyVariationDays":0,"phenology":[{"phase":0,"coverage":1,"growth":1,"senescence":0}],"sizeWeights":[0.52,0.4,0.08]}],"notes":"Oceania/Malay Archipelago v1 — Low shrubland matrix; local ohia tree refugia only. Provisional habitat-based visual recipe; weights conditional on the available catalog, not measured abundance. Density is pre-thinning candidates per eligible hectare; patch geometry, spacing, size weights and annual phases are estimates. No elevation, island, soil, salinity or hydrology mask. References (regional habitat evidence): https://research.fs.usda.gov/feis/fire-regimes/hawaii; https://data.usgs.gov/usnvc-explorer/unitDetails/860727; https://data.usgs.gov/usnvc-explorer/unitDetails/867659"}
+    {"ecoId":640,"name":"Hawai'i tropical low shrublands","woodland":{"patchesPerKm2":5,"radiusMinMeters":35,"radiusMaxMeters":95,"outsideDensityFraction":0},"treesPerHectare":80,"clumping":0.6,"clumpScaleMeters":32,"minSeparationMeters":4,"species":[{"treeId":"metrosideros-polymorpha","proportion":1,"clumping":0.32,"clumpScaleMeters":32,"minSeparationMeters":4,"phenologyVariationDays":0,"phenology":[{"phase":0,"coverage":1,"growth":1,"senescence":0}],"sizeWeights":[0.52,0.4,0.08]}],"notes":"Oceania/Malay Archipelago v1 — Low shrubland matrix; local ohia tree refugia only. Provisional habitat-based visual recipe; weights conditional on the available catalog, not measured abundance. Density is pre-thinning candidates per eligible hectare; patch geometry, spacing, size weights and annual phases are estimates. No elevation, island, soil, salinity or hydrology mask. References (regional habitat evidence): https://research.fs.usda.gov/feis/fire-regimes/hawaii; https://data.usgs.gov/usnvc-explorer/unitDetails/860727; https://data.usgs.gov/usnvc-explorer/unitDetails/867659"},
+    {
+      "ecoId": 17,
+      "name": "Madagascar humid forests",
+      "woodland": {
+        "patchesPerKm2": 35,
+        "radiusMinMeters": 90,
+        "radiusMaxMeters": 170,
+        "outsideDensityFraction": 0.25
+      },
+      "treesPerHectare": 720,
+      "clumping": 0.23,
+      "clumpScaleMeters": 24,
+      "minSeparationMeters": 2,
+      "species": [
+        {
+          "treeId": "symphonia-fasciculata",
+          "proportion": 0.5,
+          "clumping": 0.45,
+          "clumpScaleMeters": 24,
+          "minSeparationMeters": 2,
+          "phenologyVariationDays": 0,
+          "phenology": [
+            {
+              "phase": 0,
+              "coverage": 1,
+              "growth": 1,
+              "senescence": 0
+            }
+          ],
+          "sizeWeights": [
+            0.25,
+            0.55,
+            0.2
+          ]
+        },
+        {
+          "treeId": "tambourissa-purpurea",
+          "proportion": 0.35,
+          "clumping": 0.45,
+          "clumpScaleMeters": 24,
+          "minSeparationMeters": 2,
+          "phenologyVariationDays": 0,
+          "phenology": [
+            {
+              "phase": 0,
+              "coverage": 1,
+              "growth": 1,
+              "senescence": 0
+            }
+          ],
+          "sizeWeights": [
+            0.25,
+            0.55,
+            0.2
+          ]
+        },
+        {
+          "treeId": "ravenea-sambiranensis",
+          "proportion": 0.15,
+          "clumping": 0.65,
+          "clumpScaleMeters": 24,
+          "minSeparationMeters": 2,
+          "phenologyVariationDays": 0,
+          "phenology": [
+            {
+              "phase": 0,
+              "coverage": 1,
+              "growth": 1,
+              "senescence": 0
+            }
+          ],
+          "sizeWeights": [
+            0.25,
+            0.55,
+            0.2
+          ]
+        }
+      ],
+      "notes": "Global gap closure v1 — Representative native humid evergreen forest taxa, not a full inventory. Provisional habitat-based visual recipe; proportions conditional on represented taxa, not inventory shares; density is pre-thinning candidates per eligible hectare. Clumping, spacing, size weights and annual curves estimated. No elevation, island, hydrology, salinity or local range mask; sparse patches are visual proxies, not mapped occurrences. Sources: https://world-heritage-datasheets.unep-wcmc.org/datasheet/output/site/rainforests-of-the-atsinanana/"
+    },
+    {
+      "ecoId": 18,
+      "name": "Madagascar subhumid forests",
+      "woodland": {
+        "patchesPerKm2": 12,
+        "radiusMinMeters": 55,
+        "radiusMaxMeters": 115,
+        "outsideDensityFraction": 0.02
+      },
+      "treesPerHectare": 550,
+      "clumping": 0.5,
+      "clumpScaleMeters": 28,
+      "minSeparationMeters": 2,
+      "species": [
+        {
+          "treeId": "tambourissa-purpurea",
+          "proportion": 0.36,
+          "clumping": 0.45,
+          "clumpScaleMeters": 28,
+          "minSeparationMeters": 2,
+          "phenologyVariationDays": 0,
+          "phenology": [
+            {
+              "phase": 0,
+              "coverage": 1,
+              "growth": 1,
+              "senescence": 0
+            }
+          ],
+          "sizeWeights": [
+            0.25,
+            0.55,
+            0.2
+          ]
+        },
+        {
+          "treeId": "symphonia-fasciculata",
+          "proportion": 0.29,
+          "clumping": 0.45,
+          "clumpScaleMeters": 28,
+          "minSeparationMeters": 2,
+          "phenologyVariationDays": 0,
+          "phenology": [
+            {
+              "phase": 0,
+              "coverage": 1,
+              "growth": 1,
+              "senescence": 0
+            }
+          ],
+          "sizeWeights": [
+            0.25,
+            0.55,
+            0.2
+          ]
+        },
+        {
+          "treeId": "uapaca-bojeri",
+          "proportion": 0.35,
+          "clumping": 0.75,
+          "clumpScaleMeters": 28,
+          "minSeparationMeters": 2,
+          "phenologyVariationDays": 0,
+          "phenology": [
+            {
+              "phase": 0,
+              "coverage": 1,
+              "growth": 1,
+              "senescence": 0
+            }
+          ],
+          "sizeWeights": [
+            0.25,
+            0.55,
+            0.2
+          ]
+        }
+      ],
+      "notes": "Global gap closure v1 — Evergreen forest and tapia woodland mixture, no habitat partition yet. Provisional habitat-based visual recipe; proportions conditional on represented taxa, not inventory shares; density is pre-thinning candidates per eligible hectare. Clumping, spacing, size weights and annual curves estimated. No elevation, island, hydrology, salinity or local range mask; sparse patches are visual proxies, not mapped occurrences. Sources: https://www.sciencedirect.com/science/article/abs/pii/S0006320721003347; https://world-heritage-datasheets.unep-wcmc.org/datasheet/output/site/rainforests-of-the-atsinanana/"
+    },
+    {
+      "ecoId": 33,
+      "name": "Zambezian evergreen dry forests",
+      "woodland": {
+        "patchesPerKm2": 35,
+        "radiusMinMeters": 90,
+        "radiusMaxMeters": 170,
+        "outsideDensityFraction": 0.25
+      },
+      "treesPerHectare": 520,
+      "clumping": 0.23,
+      "clumpScaleMeters": 24,
+      "minSeparationMeters": 2,
+      "species": [
+        {
+          "treeId": "cryptosepalum-exfoliatum",
+          "proportion": 0.7,
+          "clumping": 0.7,
+          "clumpScaleMeters": 24,
+          "minSeparationMeters": 2,
+          "phenologyVariationDays": 0,
+          "phenology": [
+            {
+              "phase": 0,
+              "coverage": 1,
+              "growth": 1,
+              "senescence": 0
+            }
+          ],
+          "sizeWeights": [
+            0.25,
+            0.55,
+            0.2
+          ]
+        },
+        {
+          "treeId": "marquesia-macroura",
+          "proportion": 0.3,
+          "clumping": 0.45,
+          "clumpScaleMeters": 24,
+          "minSeparationMeters": 2,
+          "phenologyVariationDays": 0,
+          "phenology": [
+            {
+              "phase": 0,
+              "coverage": 1,
+              "growth": 1,
+              "senescence": 0
+            }
+          ],
+          "sizeWeights": [
+            0.25,
+            0.55,
+            0.2
+          ]
+        }
+      ],
+      "notes": "Global gap closure v1 — Cryptosepalum and Marquesia forest; other associates not represented. Provisional habitat-based visual recipe; proportions conditional on represented taxa, not inventory shares; density is pre-thinning candidates per eligible hectare. Clumping, spacing, size weights and annual curves estimated. No elevation, island, hydrology, salinity or local range mask; sparse patches are visual proxies, not mapped occurrences. Sources: https://maps.vegetationmap4africa.org/docs/Fm.html"
+    },
+    {
+      "ecoId": 37,
+      "name": "Ascension scrub and grasslands",
+      "woodland": {
+        "patchesPerKm2": 0,
+        "radiusMinMeters": 5,
+        "radiusMaxMeters": 5,
+        "outsideDensityFraction": 0
+      },
+      "treesPerHectare": 0,
+      "clumping": 0,
+      "clumpScaleMeters": 20,
+      "minSeparationMeters": 2,
+      "species": [],
+      "notes": "Global gap closure v1 — Native treeless baseline; introduced Green Mountain woodland excluded. Explicit zero-tree core/native baseline; not proof of no introduced trees or local woody shrubs. Sources: https://brahmsonline.kew.org/Ascension"
+    },
+    {
+      "ecoId": 46,
+      "name": "Itigi-Sumbu thicket",
+      "woodland": {
+        "patchesPerKm2": 9,
+        "radiusMinMeters": 25,
+        "radiusMaxMeters": 75,
+        "outsideDensityFraction": 0
+      },
+      "treesPerHectare": 950,
+      "clumping": 0.7,
+      "clumpScaleMeters": 12,
+      "minSeparationMeters": 1,
+      "species": [
+        {
+          "treeId": "baphia-burttii",
+          "proportion": 0.92,
+          "clumping": 0.7,
+          "clumpScaleMeters": 12,
+          "minSeparationMeters": 1,
+          "phenologyVariationDays": 0,
+          "phenology": [
+            {
+              "phase": 0,
+              "coverage": 1,
+              "growth": 1,
+              "senescence": 0
+            }
+          ],
+          "sizeWeights": [
+            0.25,
+            0.55,
+            0.2
+          ]
+        },
+        {
+          "treeId": "euphorbia-ingens",
+          "proportion": 0.08,
+          "clumping": 0.3,
+          "clumpScaleMeters": 12,
+          "minSeparationMeters": 1,
+          "phenologyVariationDays": 0,
+          "phenology": [
+            {
+              "phase": 0,
+              "coverage": 1,
+              "growth": 1,
+              "senescence": 0
+            }
+          ],
+          "sizeWeights": [
+            0.25,
+            0.55,
+            0.2
+          ]
+        }
+      ],
+      "notes": "Global gap closure v1 — Low Itigi thicket, not tall forest. Provisional habitat-based visual recipe; proportions conditional on represented taxa, not inventory shares; density is pre-thinning candidates per eligible hectare. Clumping, spacing, size weights and annual curves estimated. No elevation, island, hydrology, salinity or local range mask; sparse patches are visual proxies, not mapped occurrences. Sources: https://www.oneearth.org/ecoregions/itigi-sumbu-thicket/; https://www.fao.org/4/ad909e/ad909e03.htm"
+    },
+    {
+      "ecoId": 67,
+      "name": "Amsterdam-Saint Paul Islands temperate grasslands",
+      "woodland": {
+        "patchesPerKm2": 1,
+        "radiusMinMeters": 30,
+        "radiusMaxMeters": 85,
+        "outsideDensityFraction": 0
+      },
+      "treesPerHectare": 380,
+      "clumping": 0.7,
+      "clumpScaleMeters": 24,
+      "minSeparationMeters": 2,
+      "species": [
+        {
+          "treeId": "phylica-arborea",
+          "proportion": 1,
+          "clumping": 0.72,
+          "clumpScaleMeters": 24,
+          "minSeparationMeters": 2,
+          "phenologyVariationDays": 0,
+          "phenology": [
+            {
+              "phase": 0,
+              "coverage": 1,
+              "growth": 1,
+              "senescence": 0
+            }
+          ],
+          "sizeWeights": [
+            0.25,
+            0.55,
+            0.2
+          ]
+        }
+      ],
+      "notes": "Global gap closure v1 — Amsterdam remnant native woodland; Saint Paul has no equivalent forest. Provisional habitat-based visual recipe; proportions conditional on represented taxa, not inventory shares; density is pre-thinning candidates per eligible hectare. Clumping, spacing, size weights and annual curves estimated. No elevation, island, hydrology, salinity or local range mask; sparse patches are visual proxies, not mapped occurrences. Sources: https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A717736-1; https://institut-polaire.fr/en/subantarctic-islands/subantarctic-islands/"
+    },
+    {
+      "ecoId": 68,
+      "name": "Tristan Da Cunha-Gough Islands shrub and grasslands",
+      "woodland": {
+        "patchesPerKm2": 12,
+        "radiusMinMeters": 55,
+        "radiusMaxMeters": 115,
+        "outsideDensityFraction": 0.02
+      },
+      "treesPerHectare": 360,
+      "clumping": 0.5,
+      "clumpScaleMeters": 28,
+      "minSeparationMeters": 2,
+      "species": [
+        {
+          "treeId": "phylica-arborea",
+          "proportion": 1,
+          "clumping": 0.65,
+          "clumpScaleMeters": 28,
+          "minSeparationMeters": 2,
+          "phenologyVariationDays": 0,
+          "phenology": [
+            {
+              "phase": 0,
+              "coverage": 1,
+              "growth": 1,
+              "senescence": 0
+            }
+          ],
+          "sizeWeights": [
+            0.25,
+            0.55,
+            0.2
+          ]
+        }
+      ],
+      "notes": "Global gap closure v1 — Sheltered Tristan-Gough woody communities; tussock uplands open. Provisional habitat-based visual recipe; proportions conditional on represented taxa, not inventory shares; density is pre-thinning candidates per eligible hectare. Clumping, spacing, size weights and annual curves estimated. No elevation, island, hydrology, salinity or local range mask; sparse patches are visual proxies, not mapped occurrences. Sources: https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A717736-1; https://www.persee.fr/doc/revec_0040-3865_1932_num_2_11_2718?pageId=T1_648"
+    },
+    {
+      "ecoId": 83,
+      "name": "Madagascar ericoid thickets",
+      "woodland": {
+        "patchesPerKm2": 0,
+        "radiusMinMeters": 5,
+        "radiusMaxMeters": 5,
+        "outsideDensityFraction": 0
+      },
+      "treesPerHectare": 0,
+      "clumping": 0,
+      "clumpScaleMeters": 20,
+      "minSeparationMeters": 2,
+      "species": [],
+      "notes": "Global gap closure v1 — High-elevation ericoid shrub core; occasional taller ecotones excluded. Explicit zero-tree core/native baseline; not proof of no introduced trees or local woody shrubs. Sources: https://pmc.ncbi.nlm.nih.gov/articles/PMC12117345/; https://www.oneearth.org/ecoregions/madagascar-ericoid-thickets/"
+    },
+    {
+      "ecoId": 96,
+      "name": "Ile Europa and Bassas da India xeric scrub",
+      "woodland": {
+        "patchesPerKm2": 1,
+        "radiusMinMeters": 30,
+        "radiusMaxMeters": 85,
+        "outsideDensityFraction": 0
+      },
+      "treesPerHectare": 400,
+      "clumping": 0.7,
+      "clumpScaleMeters": 24,
+      "minSeparationMeters": 2,
+      "species": [
+        {
+          "treeId": "euphorbia-stenoclada",
+          "proportion": 0.8,
+          "clumping": 0.7,
+          "clumpScaleMeters": 24,
+          "minSeparationMeters": 2,
+          "phenologyVariationDays": 0,
+          "phenology": [
+            {
+              "phase": 0,
+              "coverage": 1,
+              "growth": 1,
+              "senescence": 0
+            }
+          ],
+          "sizeWeights": [
+            0.25,
+            0.55,
+            0.2
+          ]
+        },
+        {
+          "treeId": "rhizophora-mucronata",
+          "proportion": 0.2,
+          "clumping": 0.7,
+          "clumpScaleMeters": 24,
+          "minSeparationMeters": 2,
+          "phenologyVariationDays": 0,
+          "phenology": [
+            {
+              "phase": 0,
+              "coverage": 1,
+              "growth": 1,
+              "senescence": 0
+            }
+          ],
+          "sizeWeights": [
+            0.25,
+            0.55,
+            0.2
+          ]
+        }
+      ],
+      "notes": "Global gap closure v1 — Europa silver thicket and mangrove; separate habitats not mapped; Bassas da India lacks equivalent land. Provisional habitat-based visual recipe; proportions conditional on represented taxa, not inventory shares; density is pre-thinning candidates per eligible hectare. Clumping, spacing, size weights and annual curves estimated. No elevation, island, hydrology, salinity or local range mask; sparse patches are visual proxies, not mapped occurrences. Sources: https://www.oneearth.org/ecoregions/ile-europa-and-bassas-da-india-xeric-scrub/"
+    },
+    {
+      "ecoId": 117,
+      "name": "Adelie Land tundra",
+      "woodland": {
+        "patchesPerKm2": 0,
+        "radiusMinMeters": 5,
+        "radiusMaxMeters": 5,
+        "outsideDensityFraction": 0
+      },
+      "treesPerHectare": 0,
+      "clumping": 0,
+      "clumpScaleMeters": 20,
+      "minSeparationMeters": 2,
+      "species": [],
+      "notes": "Global gap closure v1 — Antarctic native terrestrial vegetation has no trees or shrubs. Explicit zero-tree core/native baseline; not proof of no introduced trees or local woody shrubs. Sources: https://www.bas.ac.uk/project/changing-biodiversity/"
+    },
+    {
+      "ecoId": 118,
+      "name": "Central South Antarctic Peninsula tundra",
+      "woodland": {
+        "patchesPerKm2": 0,
+        "radiusMinMeters": 5,
+        "radiusMaxMeters": 5,
+        "outsideDensityFraction": 0
+      },
+      "treesPerHectare": 0,
+      "clumping": 0,
+      "clumpScaleMeters": 20,
+      "minSeparationMeters": 2,
+      "species": [],
+      "notes": "Global gap closure v1 — Antarctic native terrestrial vegetation has no trees or shrubs. Explicit zero-tree core/native baseline; not proof of no introduced trees or local woody shrubs. Sources: https://www.bas.ac.uk/project/changing-biodiversity/"
+    },
+    {
+      "ecoId": 119,
+      "name": "Dronning Maud Land tundra",
+      "woodland": {
+        "patchesPerKm2": 0,
+        "radiusMinMeters": 5,
+        "radiusMaxMeters": 5,
+        "outsideDensityFraction": 0
+      },
+      "treesPerHectare": 0,
+      "clumping": 0,
+      "clumpScaleMeters": 20,
+      "minSeparationMeters": 2,
+      "species": [],
+      "notes": "Global gap closure v1 — Antarctic native terrestrial vegetation has no trees or shrubs. Explicit zero-tree core/native baseline; not proof of no introduced trees or local woody shrubs. Sources: https://www.bas.ac.uk/project/changing-biodiversity/"
+    },
+    {
+      "ecoId": 120,
+      "name": "East Antarctic tundra",
+      "woodland": {
+        "patchesPerKm2": 0,
+        "radiusMinMeters": 5,
+        "radiusMaxMeters": 5,
+        "outsideDensityFraction": 0
+      },
+      "treesPerHectare": 0,
+      "clumping": 0,
+      "clumpScaleMeters": 20,
+      "minSeparationMeters": 2,
+      "species": [],
+      "notes": "Global gap closure v1 — Antarctic native terrestrial vegetation has no trees or shrubs. Explicit zero-tree core/native baseline; not proof of no introduced trees or local woody shrubs. Sources: https://www.bas.ac.uk/project/changing-biodiversity/"
+    },
+    {
+      "ecoId": 121,
+      "name": "Ellsworth Land tundra",
+      "woodland": {
+        "patchesPerKm2": 0,
+        "radiusMinMeters": 5,
+        "radiusMaxMeters": 5,
+        "outsideDensityFraction": 0
+      },
+      "treesPerHectare": 0,
+      "clumping": 0,
+      "clumpScaleMeters": 20,
+      "minSeparationMeters": 2,
+      "species": [],
+      "notes": "Global gap closure v1 — Antarctic native terrestrial vegetation has no trees or shrubs. Explicit zero-tree core/native baseline; not proof of no introduced trees or local woody shrubs. Sources: https://www.bas.ac.uk/project/changing-biodiversity/"
+    },
+    {
+      "ecoId": 122,
+      "name": "Ellsworth Mountains tundra",
+      "woodland": {
+        "patchesPerKm2": 0,
+        "radiusMinMeters": 5,
+        "radiusMaxMeters": 5,
+        "outsideDensityFraction": 0
+      },
+      "treesPerHectare": 0,
+      "clumping": 0,
+      "clumpScaleMeters": 20,
+      "minSeparationMeters": 2,
+      "species": [],
+      "notes": "Global gap closure v1 — Antarctic native terrestrial vegetation has no trees or shrubs. Explicit zero-tree core/native baseline; not proof of no introduced trees or local woody shrubs. Sources: https://www.bas.ac.uk/project/changing-biodiversity/"
+    },
+    {
+      "ecoId": 123,
+      "name": "Enderby Land tundra",
+      "woodland": {
+        "patchesPerKm2": 0,
+        "radiusMinMeters": 5,
+        "radiusMaxMeters": 5,
+        "outsideDensityFraction": 0
+      },
+      "treesPerHectare": 0,
+      "clumping": 0,
+      "clumpScaleMeters": 20,
+      "minSeparationMeters": 2,
+      "species": [],
+      "notes": "Global gap closure v1 — Antarctic native terrestrial vegetation has no trees or shrubs. Explicit zero-tree core/native baseline; not proof of no introduced trees or local woody shrubs. Sources: https://www.bas.ac.uk/project/changing-biodiversity/"
+    },
+    {
+      "ecoId": 124,
+      "name": "Marie Byrd Land tundra",
+      "woodland": {
+        "patchesPerKm2": 0,
+        "radiusMinMeters": 5,
+        "radiusMaxMeters": 5,
+        "outsideDensityFraction": 0
+      },
+      "treesPerHectare": 0,
+      "clumping": 0,
+      "clumpScaleMeters": 20,
+      "minSeparationMeters": 2,
+      "species": [],
+      "notes": "Global gap closure v1 — Antarctic native terrestrial vegetation has no trees or shrubs. Explicit zero-tree core/native baseline; not proof of no introduced trees or local woody shrubs. Sources: https://www.bas.ac.uk/project/changing-biodiversity/"
+    },
+    {
+      "ecoId": 125,
+      "name": "North Victoria Land tundra",
+      "woodland": {
+        "patchesPerKm2": 0,
+        "radiusMinMeters": 5,
+        "radiusMaxMeters": 5,
+        "outsideDensityFraction": 0
+      },
+      "treesPerHectare": 0,
+      "clumping": 0,
+      "clumpScaleMeters": 20,
+      "minSeparationMeters": 2,
+      "species": [],
+      "notes": "Global gap closure v1 — Antarctic native terrestrial vegetation has no trees or shrubs. Explicit zero-tree core/native baseline; not proof of no introduced trees or local woody shrubs. Sources: https://www.bas.ac.uk/project/changing-biodiversity/"
+    },
+    {
+      "ecoId": 126,
+      "name": "Northeast Antarctic Peninsula tundra",
+      "woodland": {
+        "patchesPerKm2": 0,
+        "radiusMinMeters": 5,
+        "radiusMaxMeters": 5,
+        "outsideDensityFraction": 0
+      },
+      "treesPerHectare": 0,
+      "clumping": 0,
+      "clumpScaleMeters": 20,
+      "minSeparationMeters": 2,
+      "species": [],
+      "notes": "Global gap closure v1 — Antarctic native terrestrial vegetation has no trees or shrubs. Explicit zero-tree core/native baseline; not proof of no introduced trees or local woody shrubs. Sources: https://www.bas.ac.uk/project/changing-biodiversity/"
+    },
+    {
+      "ecoId": 127,
+      "name": "Northwest Antarctic Peninsula tundra",
+      "woodland": {
+        "patchesPerKm2": 0,
+        "radiusMinMeters": 5,
+        "radiusMaxMeters": 5,
+        "outsideDensityFraction": 0
+      },
+      "treesPerHectare": 0,
+      "clumping": 0,
+      "clumpScaleMeters": 20,
+      "minSeparationMeters": 2,
+      "species": [],
+      "notes": "Global gap closure v1 — Antarctic native terrestrial vegetation has no trees or shrubs. Explicit zero-tree core/native baseline; not proof of no introduced trees or local woody shrubs. Sources: https://www.bas.ac.uk/project/changing-biodiversity/"
+    },
+    {
+      "ecoId": 128,
+      "name": "Prince Charles Mountains tundra",
+      "woodland": {
+        "patchesPerKm2": 0,
+        "radiusMinMeters": 5,
+        "radiusMaxMeters": 5,
+        "outsideDensityFraction": 0
+      },
+      "treesPerHectare": 0,
+      "clumping": 0,
+      "clumpScaleMeters": 20,
+      "minSeparationMeters": 2,
+      "species": [],
+      "notes": "Global gap closure v1 — Antarctic native terrestrial vegetation has no trees or shrubs. Explicit zero-tree core/native baseline; not proof of no introduced trees or local woody shrubs. Sources: https://www.bas.ac.uk/project/changing-biodiversity/"
+    },
+    {
+      "ecoId": 130,
+      "name": "South Antarctic Peninsula tundra",
+      "woodland": {
+        "patchesPerKm2": 0,
+        "radiusMinMeters": 5,
+        "radiusMaxMeters": 5,
+        "outsideDensityFraction": 0
+      },
+      "treesPerHectare": 0,
+      "clumping": 0,
+      "clumpScaleMeters": 20,
+      "minSeparationMeters": 2,
+      "species": [],
+      "notes": "Global gap closure v1 — Antarctic native terrestrial vegetation has no trees or shrubs. Explicit zero-tree core/native baseline; not proof of no introduced trees or local woody shrubs. Sources: https://www.bas.ac.uk/project/changing-biodiversity/"
+    },
+    {
+      "ecoId": 132,
+      "name": "South Victoria Land tundra",
+      "woodland": {
+        "patchesPerKm2": 0,
+        "radiusMinMeters": 5,
+        "radiusMaxMeters": 5,
+        "outsideDensityFraction": 0
+      },
+      "treesPerHectare": 0,
+      "clumping": 0,
+      "clumpScaleMeters": 20,
+      "minSeparationMeters": 2,
+      "species": [],
+      "notes": "Global gap closure v1 — Antarctic native terrestrial vegetation has no trees or shrubs. Explicit zero-tree core/native baseline; not proof of no introduced trees or local woody shrubs. Sources: https://www.bas.ac.uk/project/changing-biodiversity/"
+    },
+    {
+      "ecoId": 133,
+      "name": "Southern Indian Ocean Islands tundra",
+      "woodland": {
+        "patchesPerKm2": 0,
+        "radiusMinMeters": 5,
+        "radiusMaxMeters": 5,
+        "outsideDensityFraction": 0
+      },
+      "treesPerHectare": 0,
+      "clumping": 0,
+      "clumpScaleMeters": 20,
+      "minSeparationMeters": 2,
+      "species": [],
+      "notes": "Global gap closure v1 — Southern Indian Ocean cold oceanic tundra; Amsterdam treated separately. Explicit zero-tree core/native baseline; not proof of no introduced trees or local woody shrubs. Sources: https://institut-polaire.fr/en/subantarctic-islands/subantarctic-islands/; https://www.sciencedirect.com/science/article/abs/pii/S1040618211004307"
+    },
+    {
+      "ecoId": 134,
+      "name": "Transantarctic Mountains tundra",
+      "woodland": {
+        "patchesPerKm2": 0,
+        "radiusMinMeters": 5,
+        "radiusMaxMeters": 5,
+        "outsideDensityFraction": 0
+      },
+      "treesPerHectare": 0,
+      "clumping": 0,
+      "clumpScaleMeters": 20,
+      "minSeparationMeters": 2,
+      "species": [],
+      "notes": "Global gap closure v1 — Antarctic native terrestrial vegetation has no trees or shrubs. Explicit zero-tree core/native baseline; not proof of no introduced trees or local woody shrubs. Sources: https://www.bas.ac.uk/project/changing-biodiversity/"
+    },
+    {
+      "ecoId": 142,
+      "name": "Lord Howe Island subtropical forests",
+      "woodland": {
+        "patchesPerKm2": 35,
+        "radiusMinMeters": 90,
+        "radiusMaxMeters": 170,
+        "outsideDensityFraction": 0.25
+      },
+      "treesPerHectare": 620,
+      "clumping": 0.23,
+      "clumpScaleMeters": 24,
+      "minSeparationMeters": 2,
+      "species": [
+        {
+          "treeId": "cryptocarya-triplinervis",
+          "proportion": 0.34,
+          "clumping": 0.45,
+          "clumpScaleMeters": 24,
+          "minSeparationMeters": 2,
+          "phenologyVariationDays": 0,
+          "phenology": [
+            {
+              "phase": 0,
+              "coverage": 1,
+              "growth": 1,
+              "senescence": 0
+            }
+          ],
+          "sizeWeights": [
+            0.25,
+            0.55,
+            0.2
+          ]
+        },
+        {
+          "treeId": "drypetes-deplanchei",
+          "proportion": 0.3,
+          "clumping": 0.45,
+          "clumpScaleMeters": 24,
+          "minSeparationMeters": 2,
+          "phenologyVariationDays": 0,
+          "phenology": [
+            {
+              "phase": 0,
+              "coverage": 1,
+              "growth": 1,
+              "senescence": 0
+            }
+          ],
+          "sizeWeights": [
+            0.25,
+            0.55,
+            0.2
+          ]
+        },
+        {
+          "treeId": "howea-forsteriana",
+          "proportion": 0.24,
+          "clumping": 0.75,
+          "clumpScaleMeters": 24,
+          "minSeparationMeters": 2,
+          "phenologyVariationDays": 0,
+          "phenology": [
+            {
+              "phase": 0,
+              "coverage": 1,
+              "growth": 1,
+              "senescence": 0
+            }
+          ],
+          "sizeWeights": [
+            0.25,
+            0.55,
+            0.2
+          ]
+        },
+        {
+          "treeId": "howea-belmoreana",
+          "proportion": 0.12,
+          "clumping": 0.75,
+          "clumpScaleMeters": 24,
+          "minSeparationMeters": 2,
+          "phenologyVariationDays": 0,
+          "phenology": [
+            {
+              "phase": 0,
+              "coverage": 1,
+              "growth": 1,
+              "senescence": 0
+            }
+          ],
+          "sizeWeights": [
+            0.25,
+            0.55,
+            0.2
+          ]
+        }
+      ],
+      "notes": "Global gap closure v1 — Mixed lowland forest and endemic palm groves; cloud forest incomplete. Provisional habitat-based visual recipe; proportions conditional on represented taxa, not inventory shares; density is pre-thinning candidates per eligible hectare. Clumping, spacing, size weights and annual curves estimated. No elevation, island, hydrology, salinity or local range mask; sparse patches are visual proxies, not mapped occurrences. Sources: https://world-heritage-datasheets.unep-wcmc.org/datasheet/output/site/lord-howe-island-group/; https://pmc.ncbi.nlm.nih.gov/articles/PMC12301070/"
+    },
+    {
+      "ecoId": 164,
+      "name": "New Caledonia dry forests",
+      "woodland": {
+        "patchesPerKm2": 12,
+        "radiusMinMeters": 55,
+        "radiusMaxMeters": 115,
+        "outsideDensityFraction": 0.02
+      },
+      "treesPerHectare": 430,
+      "clumping": 0.5,
+      "clumpScaleMeters": 28,
+      "minSeparationMeters": 2,
+      "species": [
+        {
+          "treeId": "diospyros-fasciculosa",
+          "proportion": 0.5,
+          "clumping": 0.45,
+          "clumpScaleMeters": 28,
+          "minSeparationMeters": 2,
+          "phenologyVariationDays": 0,
+          "phenology": [
+            {
+              "phase": 0,
+              "coverage": 1,
+              "growth": 1,
+              "senescence": 0
+            }
+          ],
+          "sizeWeights": [
+            0.25,
+            0.55,
+            0.2
+          ]
+        },
+        {
+          "treeId": "drypetes-deplanchei",
+          "proportion": 0.35,
+          "clumping": 0.45,
+          "clumpScaleMeters": 28,
+          "minSeparationMeters": 2,
+          "phenologyVariationDays": 0,
+          "phenology": [
+            {
+              "phase": 0,
+              "coverage": 1,
+              "growth": 1,
+              "senescence": 0
+            }
+          ],
+          "sizeWeights": [
+            0.25,
+            0.55,
+            0.2
+          ]
+        },
+        {
+          "treeId": "acacia-spirorbis",
+          "proportion": 0.15,
+          "clumping": 0.6,
+          "clumpScaleMeters": 28,
+          "minSeparationMeters": 2,
+          "phenologyVariationDays": 0,
+          "phenology": [
+            {
+              "phase": 0,
+              "coverage": 1,
+              "growth": 1,
+              "senescence": 0
+            }
+          ],
+          "sizeWeights": [
+            0.25,
+            0.55,
+            0.2
+          ]
+        }
+      ],
+      "notes": "Global gap closure v1 — Remnant dry forest and open woodland pioneer. Provisional habitat-based visual recipe; proportions conditional on represented taxa, not inventory shares; density is pre-thinning candidates per eligible hectare. Clumping, spacing, size weights and annual curves estimated. No elevation, island, hydrology, salinity or local range mask; sparse patches are visual proxies, not mapped occurrences. Sources: https://endemia.nc/en/flore/fiche1939; https://link.springer.com/chapter/10.1007/978-3-031-49140-5_3"
+    },
+    {
+      "ecoId": 196,
+      "name": "Antipodes Subantarctic Islands tundra",
+      "woodland": {
+        "patchesPerKm2": 1,
+        "radiusMinMeters": 30,
+        "radiusMaxMeters": 85,
+        "outsideDensityFraction": 0
+      },
+      "treesPerHectare": 360,
+      "clumping": 0.7,
+      "clumpScaleMeters": 24,
+      "minSeparationMeters": 2,
+      "species": [
+        {
+          "treeId": "metrosideros-umbellata",
+          "proportion": 1,
+          "clumping": 0.7,
+          "clumpScaleMeters": 24,
+          "minSeparationMeters": 2,
+          "phenologyVariationDays": 0,
+          "phenology": [
+            {
+              "phase": 0,
+              "coverage": 1,
+              "growth": 1,
+              "senescence": 0
+            }
+          ],
+          "sizeWeights": [
+            0.25,
+            0.55,
+            0.2
+          ]
+        }
+      ],
+      "notes": "Global gap closure v1 — Sheltered Auckland Island rata only; no equivalent native forest on Antipodes or Macquarie. Provisional habitat-based visual recipe; proportions conditional on represented taxa, not inventory shares; density is pre-thinning candidates per eligible hectare. Clumping, spacing, size weights and annual curves estimated. No elevation, island, hydrology, salinity or local range mask; sparse patches are visual proxies, not mapped occurrences. Sources: https://www.oneearth.org/ecoregions/antipodes-subantarctic-islands-tundra/; https://www.doc.govt.nz/nature/habitats/offshore-islands/new-zealands-subantarctic-islands/plants/"
+    },
+    {
+      "ecoId": 254,
+      "name": "North Western Ghats montane rain forests",
+      "woodland": {
+        "patchesPerKm2": 12,
+        "radiusMinMeters": 55,
+        "radiusMaxMeters": 115,
+        "outsideDensityFraction": 0.02
+      },
+      "treesPerHectare": 620,
+      "clumping": 0.5,
+      "clumpScaleMeters": 28,
+      "minSeparationMeters": 2,
+      "species": [
+        {
+          "treeId": "dipterocarpus-indicus",
+          "proportion": 0.4,
+          "clumping": 0.45,
+          "clumpScaleMeters": 28,
+          "minSeparationMeters": 2,
+          "phenologyVariationDays": 0,
+          "phenology": [
+            {
+              "phase": 0,
+              "coverage": 1,
+              "growth": 1,
+              "senescence": 0
+            }
+          ],
+          "sizeWeights": [
+            0.25,
+            0.55,
+            0.2
+          ]
+        },
+        {
+          "treeId": "mesua-ferrea",
+          "proportion": 0.3,
+          "clumping": 0.45,
+          "clumpScaleMeters": 28,
+          "minSeparationMeters": 2,
+          "phenologyVariationDays": 0,
+          "phenology": [
+            {
+              "phase": 0,
+              "coverage": 1,
+              "growth": 1,
+              "senescence": 0
+            }
+          ],
+          "sizeWeights": [
+            0.25,
+            0.55,
+            0.2
+          ]
+        },
+        {
+          "treeId": "magnolia-nilagirica",
+          "proportion": 0.3,
+          "clumping": 0.6,
+          "clumpScaleMeters": 28,
+          "minSeparationMeters": 2,
+          "phenologyVariationDays": 0,
+          "phenology": [
+            {
+              "phase": 0,
+              "coverage": 1,
+              "growth": 1,
+              "senescence": 0
+            }
+          ],
+          "sizeWeights": [
+            0.25,
+            0.55,
+            0.2
+          ]
+        }
+      ],
+      "notes": "Global gap closure v1 — Montane evergreen and shola representative mix, altitude and range limits unresolved. Provisional habitat-based visual recipe; proportions conditional on represented taxa, not inventory shares; density is pre-thinning candidates per eligible hectare. Clumping, spacing, size weights and annual curves estimated. No elevation, island, hydrology, salinity or local range mask; sparse patches are visual proxies, not mapped occurrences. Sources: https://www.oneearth.org/ecoregions/north-western-ghats-montane-rainforests/; https://world-heritage-datasheets.unep-wcmc.org/datasheet/output/site/western-ghats/"
+    },
+    {
+      "ecoId": 271,
+      "name": "South Western Ghats montane rain forests",
+      "woodland": {
+        "patchesPerKm2": 35,
+        "radiusMinMeters": 90,
+        "radiusMaxMeters": 170,
+        "outsideDensityFraction": 0.25
+      },
+      "treesPerHectare": 600,
+      "clumping": 0.23,
+      "clumpScaleMeters": 24,
+      "minSeparationMeters": 2,
+      "species": [
+        {
+          "treeId": "cullenia-exarillata",
+          "proportion": 0.45,
+          "clumping": 0.45,
+          "clumpScaleMeters": 24,
+          "minSeparationMeters": 2,
+          "phenologyVariationDays": 0,
+          "phenology": [
+            {
+              "phase": 0,
+              "coverage": 1,
+              "growth": 1,
+              "senescence": 0
+            }
+          ],
+          "sizeWeights": [
+            0.25,
+            0.55,
+            0.2
+          ]
+        },
+        {
+          "treeId": "mesua-ferrea",
+          "proportion": 0.3,
+          "clumping": 0.45,
+          "clumpScaleMeters": 24,
+          "minSeparationMeters": 2,
+          "phenologyVariationDays": 0,
+          "phenology": [
+            {
+              "phase": 0,
+              "coverage": 1,
+              "growth": 1,
+              "senescence": 0
+            }
+          ],
+          "sizeWeights": [
+            0.25,
+            0.55,
+            0.2
+          ]
+        },
+        {
+          "treeId": "magnolia-nilagirica",
+          "proportion": 0.25,
+          "clumping": 0.6,
+          "clumpScaleMeters": 24,
+          "minSeparationMeters": 2,
+          "phenologyVariationDays": 0,
+          "phenology": [
+            {
+              "phase": 0,
+              "coverage": 1,
+              "growth": 1,
+              "senescence": 0
+            }
+          ],
+          "sizeWeights": [
+            0.25,
+            0.55,
+            0.2
+          ]
+        }
+      ],
+      "notes": "Global gap closure v1 — Southern wet evergreen forest and shola; grassland patch approximation. Provisional habitat-based visual recipe; proportions conditional on represented taxa, not inventory shares; density is pre-thinning candidates per eligible hectare. Clumping, spacing, size weights and annual curves estimated. No elevation, island, hydrology, salinity or local range mask; sparse patches are visual proxies, not mapped occurrences. Sources: https://www.oneearth.org/ecoregions/south-western-ghats-montane-rainforests/; https://world-heritage-datasheets.unep-wcmc.org/datasheet/output/site/western-ghats/"
+    },
+    {
+      "ecoId": 275,
+      "name": "Sri Lanka montane rain forests",
+      "woodland": {
+        "patchesPerKm2": 35,
+        "radiusMinMeters": 90,
+        "radiusMaxMeters": 170,
+        "outsideDensityFraction": 0.25
+      },
+      "treesPerHectare": 650,
+      "clumping": 0.23,
+      "clumpScaleMeters": 24,
+      "minSeparationMeters": 2,
+      "species": [
+        {
+          "treeId": "calophyllum-walkeri",
+          "proportion": 0.45,
+          "clumping": 0.45,
+          "clumpScaleMeters": 24,
+          "minSeparationMeters": 2,
+          "phenologyVariationDays": 0,
+          "phenology": [
+            {
+              "phase": 0,
+              "coverage": 1,
+              "growth": 1,
+              "senescence": 0
+            }
+          ],
+          "sizeWeights": [
+            0.25,
+            0.55,
+            0.2
+          ]
+        },
+        {
+          "treeId": "syzygium-rotundifolium",
+          "proportion": 0.35,
+          "clumping": 0.45,
+          "clumpScaleMeters": 24,
+          "minSeparationMeters": 2,
+          "phenologyVariationDays": 0,
+          "phenology": [
+            {
+              "phase": 0,
+              "coverage": 1,
+              "growth": 1,
+              "senescence": 0
+            }
+          ],
+          "sizeWeights": [
+            0.25,
+            0.55,
+            0.2
+          ]
+        },
+        {
+          "treeId": "magnolia-nilagirica",
+          "proportion": 0.2,
+          "clumping": 0.45,
+          "clumpScaleMeters": 24,
+          "minSeparationMeters": 2,
+          "phenologyVariationDays": 0,
+          "phenology": [
+            {
+              "phase": 0,
+              "coverage": 1,
+              "growth": 1,
+              "senescence": 0
+            }
+          ],
+          "sizeWeights": [
+            0.25,
+            0.55,
+            0.2
+          ]
+        }
+      ],
+      "notes": "Global gap closure v1 — Upper montane evergreen cloud forest. Provisional habitat-based visual recipe; proportions conditional on represented taxa, not inventory shares; density is pre-thinning candidates per eligible hectare. Clumping, spacing, size weights and annual curves estimated. No elevation, island, hydrology, salinity or local range mask; sparse patches are visual proxies, not mapped occurrences. Sources: https://pmc.ncbi.nlm.nih.gov/articles/PMC10808289/; https://lk.chm-cbd.net/en/ecosystems/tropical-montane-forest"
+    },
+    {
+      "ecoId": 312,
+      "name": "Rann of Kutch seasonal salt marsh",
+      "woodland": {
+        "patchesPerKm2": 0.12,
+        "radiusMinMeters": 15,
+        "radiusMaxMeters": 45,
+        "outsideDensityFraction": 0
+      },
+      "treesPerHectare": 95,
+      "clumping": 0.7,
+      "clumpScaleMeters": 20,
+      "minSeparationMeters": 2,
+      "species": [
+        {
+          "treeId": "salvadora-persica",
+          "proportion": 0.65,
+          "clumping": 0.55,
+          "clumpScaleMeters": 20,
+          "minSeparationMeters": 2,
+          "phenologyVariationDays": 0,
+          "phenology": [
+            {
+              "phase": 0,
+              "coverage": 1,
+              "growth": 1,
+              "senescence": 0
+            }
+          ],
+          "sizeWeights": [
+            0.25,
+            0.55,
+            0.2
+          ]
+        },
+        {
+          "treeId": "tamarix-aphylla",
+          "proportion": 0.35,
+          "clumping": 0.65,
+          "clumpScaleMeters": 20,
+          "minSeparationMeters": 2,
+          "phenologyVariationDays": 0,
+          "phenology": [
+            {
+              "phase": 0,
+              "coverage": 1,
+              "growth": 1,
+              "senescence": 0
+            }
+          ],
+          "sizeWeights": [
+            0.25,
+            0.55,
+            0.2
+          ]
+        }
+      ],
+      "notes": "Global gap closure v1 — Native salt-tolerant dry margin patches; salt-pan core open; invasive mesquite excluded. Provisional habitat-based visual recipe; proportions conditional on represented taxa, not inventory shares; density is pre-thinning candidates per eligible hectare. Clumping, spacing, size weights and annual curves estimated. No elevation, island, hydrology, salinity or local range mask; sparse patches are visual proxies, not mapped occurrences. Sources: https://www.oneearth.org/ecoregions/rann-of-kutch-seasonal-salt-marsh/"
+    },
+    {
+      "ecoId": 455,
+      "name": "Cocos Island moist forests",
+      "woodland": {
+        "patchesPerKm2": 35,
+        "radiusMinMeters": 90,
+        "radiusMaxMeters": 170,
+        "outsideDensityFraction": 0.25
+      },
+      "treesPerHectare": 700,
+      "clumping": 0.23,
+      "clumpScaleMeters": 24,
+      "minSeparationMeters": 2,
+      "species": [
+        {
+          "treeId": "sacoglottis-holdridgei",
+          "proportion": 1,
+          "clumping": 0.45,
+          "clumpScaleMeters": 24,
+          "minSeparationMeters": 2,
+          "phenologyVariationDays": 0,
+          "phenology": [
+            {
+              "phase": 0,
+              "coverage": 1,
+              "growth": 1,
+              "senescence": 0
+            }
+          ],
+          "sizeWeights": [
+            0.25,
+            0.55,
+            0.2
+          ]
+        }
+      ],
+      "notes": "Global gap closure v1 — Dominant endemic canopy; other native hardwoods and tree ferns not yet represented. Provisional habitat-based visual recipe; proportions conditional on represented taxa, not inventory shares; density is pre-thinning candidates per eligible hectare. Clumping, spacing, size weights and annual curves estimated. No elevation, island, hydrology, salinity or local range mask; sparse patches are visual proxies, not mapped occurrences. Sources: https://www.scielo.sa.cr/scielo.php?lng=en&nrm=iso&pid=S0034-77442020000500089&script=sci_arttext"
+    },
+    {
+      "ecoId": 509,
+      "name": "Trindade-Martin Vaz Islands tropical forests",
+      "woodland": {
+        "patchesPerKm2": 1,
+        "radiusMinMeters": 30,
+        "radiusMaxMeters": 85,
+        "outsideDensityFraction": 0
+      },
+      "treesPerHectare": 450,
+      "clumping": 0.7,
+      "clumpScaleMeters": 24,
+      "minSeparationMeters": 2,
+      "species": [
+        {
+          "treeId": "cyathea-copelandii",
+          "proportion": 0.85,
+          "clumping": 0.7,
+          "clumpScaleMeters": 24,
+          "minSeparationMeters": 2,
+          "phenologyVariationDays": 0,
+          "phenology": [
+            {
+              "phase": 0,
+              "coverage": 1,
+              "growth": 1,
+              "senescence": 0
+            }
+          ],
+          "sizeWeights": [
+            0.25,
+            0.55,
+            0.2
+          ]
+        },
+        {
+          "treeId": "colubrina-glandulosa",
+          "proportion": 0.15,
+          "clumping": 0.55,
+          "clumpScaleMeters": 24,
+          "minSeparationMeters": 2,
+          "phenologyVariationDays": 0,
+          "phenology": [
+            {
+              "phase": 0,
+              "coverage": 1,
+              "growth": 1,
+              "senescence": 0
+            }
+          ],
+          "sizeWeights": [
+            0.25,
+            0.55,
+            0.2
+          ]
+        }
+      ],
+      "notes": "Global gap closure v1 — Contemporary remnant tree-fern forest; Martin Vaz and exposed slopes not mapped. Provisional habitat-based visual recipe; proportions conditional on represented taxa, not inventory shares; density is pre-thinning candidates per eligible hectare. Clumping, spacing, size weights and annual curves estimated. No elevation, island, hydrology, salinity or local range mask; sparse patches are visual proxies, not mapped occurrences. Sources: https://www.scielo.br/j/abb/a/5BHzsqj8F3L7ZpnwycQTwZc/?lang=en"
+    },
+    {
+      "ecoId": 533,
+      "name": "Islas Revillagigedo dry forests",
+      "woodland": {
+        "patchesPerKm2": 12,
+        "radiusMinMeters": 55,
+        "radiusMaxMeters": 115,
+        "outsideDensityFraction": 0.02
+      },
+      "treesPerHectare": 550,
+      "clumping": 0.5,
+      "clumpScaleMeters": 28,
+      "minSeparationMeters": 2,
+      "species": [
+        {
+          "treeId": "ficus-cotinifolia",
+          "proportion": 0.55,
+          "clumping": 0.3,
+          "clumpScaleMeters": 28,
+          "minSeparationMeters": 2,
+          "phenologyVariationDays": 0,
+          "phenology": [
+            {
+              "phase": 0,
+              "coverage": 1,
+              "growth": 1,
+              "senescence": 0
+            }
+          ],
+          "sizeWeights": [
+            0.25,
+            0.55,
+            0.2
+          ]
+        },
+        {
+          "treeId": "guettarda-insularis",
+          "proportion": 0.45,
+          "clumping": 0.6,
+          "clumpScaleMeters": 28,
+          "minSeparationMeters": 2,
+          "phenologyVariationDays": 0,
+          "phenology": [
+            {
+              "phase": 0,
+              "coverage": 1,
+              "growth": 1,
+              "senescence": 0
+            }
+          ],
+          "sizeWeights": [
+            0.25,
+            0.55,
+            0.2
+          ]
+        }
+      ],
+      "notes": "Global gap closure v1 — Socorro native forest patches, other endemic species omitted. Provisional habitat-based visual recipe; proportions conditional on represented taxa, not inventory shares; density is pre-thinning candidates per eligible hectare. Clumping, spacing, size weights and annual curves estimated. No elevation, island, hydrology, salinity or local range mask; sparse patches are visual proxies, not mapped occurrences. Sources: https://www.sciencedirect.com/science/article/pii/S1617138125001712"
+    },
+    {
+      "ecoId": 555,
+      "name": "Hispaniolan pine forests",
+      "woodland": {
+        "patchesPerKm2": 35,
+        "radiusMinMeters": 90,
+        "radiusMaxMeters": 170,
+        "outsideDensityFraction": 0.25
+      },
+      "treesPerHectare": 530,
+      "clumping": 0.23,
+      "clumpScaleMeters": 24,
+      "minSeparationMeters": 2,
+      "species": [
+        {
+          "treeId": "pinus-occidentalis",
+          "proportion": 1,
+          "clumping": 0.55,
+          "clumpScaleMeters": 24,
+          "minSeparationMeters": 2,
+          "phenologyVariationDays": 0,
+          "phenology": [
+            {
+              "phase": 0,
+              "coverage": 1,
+              "growth": 1,
+              "senescence": 0
+            }
+          ],
+          "sizeWeights": [
+            0.25,
+            0.55,
+            0.2
+          ]
+        }
+      ],
+      "notes": "Global gap closure v1 — Endemic pine-dominated forest. Provisional habitat-based visual recipe; proportions conditional on represented taxa, not inventory shares; density is pre-thinning candidates per eligible hectare. Clumping, spacing, size weights and annual curves estimated. No elevation, island, hydrology, salinity or local range mask; sparse patches are visual proxies, not mapped occurrences. Sources: https://conifers.org/pi/Pinus_occidentalis.php"
+    },
+    {
+      "ecoId": 598,
+      "name": "Atacama desert",
+      "woodland": {
+        "patchesPerKm2": 0.12,
+        "radiusMinMeters": 15,
+        "radiusMaxMeters": 45,
+        "outsideDensityFraction": 0
+      },
+      "treesPerHectare": 100,
+      "clumping": 0.7,
+      "clumpScaleMeters": 20,
+      "minSeparationMeters": 2,
+      "species": [
+        {
+          "treeId": "strombocarpa-tamarugo",
+          "proportion": 1,
+          "clumping": 0.65,
+          "clumpScaleMeters": 20,
+          "minSeparationMeters": 4,
+          "phenologyVariationDays": 0,
+          "phenology": [
+            {
+              "phase": 0,
+              "coverage": 1,
+              "growth": 1,
+              "senescence": 0
+            }
+          ],
+          "sizeWeights": [
+            0.25,
+            0.55,
+            0.2
+          ]
+        }
+      ],
+      "notes": "Global gap closure v1 — Hyperarid core empty; groundwater refugia proxy only. Provisional habitat-based visual recipe; proportions conditional on represented taxa, not inventory shares; density is pre-thinning candidates per eligible hectare. Clumping, spacing, size weights and annual curves estimated. No elevation, island, hydrology, salinity or local range mask; sparse patches are visual proxies, not mapped occurrences. Sources: https://link.springer.com/article/10.1186/s40693-015-0048-0"
+    },
+    {
+      "ecoId": 628,
+      "name": "Rapa Nui and Sala y Gómez subtropical forests",
+      "woodland": {
+        "patchesPerKm2": 0,
+        "radiusMinMeters": 5,
+        "radiusMaxMeters": 5,
+        "outsideDensityFraction": 0
+      },
+      "treesPerHectare": 0,
+      "clumping": 0,
+      "clumpScaleMeters": 20,
+      "minSeparationMeters": 2,
+      "species": [],
+      "notes": "Global gap closure v1 — Contemporary wild native woodland baseline; toromiro extinct in wild and ancient palm extinct; cultivated and introduced trees excluded. Explicit zero-tree core/native baseline; not proof of no introduced trees or local woody shrubs. Sources: https://www.tandfonline.com/doi/full/10.1080/0028825X.2021.2007957; https://library.snls.org.sz/Encyclopedia%20of%20the%20Earth/editors.eol.org/eoearth/wiki/Rapa_Nui_and_Sala-y-Gomez_subtropical_broadleaf_forests.html"
+    },
+    {
+      "ecoId": 641,
+      "name": "Northwest Hawai'i scrub",
+      "woodland": {
+        "patchesPerKm2": 0.12,
+        "radiusMinMeters": 15,
+        "radiusMaxMeters": 45,
+        "outsideDensityFraction": 0
+      },
+      "treesPerHectare": 180,
+      "clumping": 0.7,
+      "clumpScaleMeters": 20,
+      "minSeparationMeters": 2,
+      "species": [
+        {
+          "treeId": "pritchardia-remota",
+          "proportion": 1,
+          "clumping": 0.75,
+          "clumpScaleMeters": 20,
+          "minSeparationMeters": 2,
+          "phenologyVariationDays": 0,
+          "phenology": [
+            {
+              "phase": 0,
+              "coverage": 1,
+              "growth": 1,
+              "senescence": 0
+            }
+          ],
+          "sizeWeights": [
+            0.25,
+            0.55,
+            0.2
+          ]
+        }
+      ],
+      "notes": "Global gap closure v1 — Nihoa palm groves only, not an occurrence claim on other islands. Provisional habitat-based visual recipe; proportions conditional on represented taxa, not inventory shares; density is pre-thinning candidates per eligible hectare. Clumping, spacing, size weights and annual curves estimated. No elevation, island, hydrology, salinity or local range mask; sparse patches are visual proxies, not mapped occurrences. Sources: https://nativeplants.hawaii.edu/plants/pritchardia-remota/"
+    },
+    {
+      "ecoId": 728,
+      "name": "Emin Valley steppe",
+      "woodland": {
+        "patchesPerKm2": 2,
+        "radiusMinMeters": 25,
+        "radiusMaxMeters": 75,
+        "outsideDensityFraction": 0
+      },
+      "treesPerHectare": 110,
+      "clumping": 0.65,
+      "clumpScaleMeters": 25,
+      "minSeparationMeters": 2.5,
+      "species": [
+        {
+          "treeId": "elaeagnus-angustifolia",
+          "proportion": 0.55,
+          "clumping": 0.45,
+          "clumpScaleMeters": 25,
+          "minSeparationMeters": 2.5,
+          "phenologyVariationDays": 12,
+          "phenology": [
+            {
+              "phase": 0,
+              "coverage": 0,
+              "growth": 0,
+              "senescence": 0
+            },
+            {
+              "phase": 0.29,
+              "coverage": 0,
+              "growth": 0,
+              "senescence": 0
+            },
+            {
+              "phase": 0.41,
+              "coverage": 1,
+              "growth": 1,
+              "senescence": 0
+            },
+            {
+              "phase": 0.7,
+              "coverage": 1,
+              "growth": 1,
+              "senescence": 0
+            },
+            {
+              "phase": 0.78,
+              "coverage": 1,
+              "growth": 1,
+              "senescence": 1
+            },
+            {
+              "phase": 0.88,
+              "coverage": 0,
+              "growth": 0,
+              "senescence": 0
+            }
+          ],
+          "sizeWeights": [
+            0.25,
+            0.55,
+            0.2
+          ]
+        },
+        {
+          "treeId": "salix-alba",
+          "proportion": 0.45,
+          "clumping": 0.6,
+          "clumpScaleMeters": 25,
+          "minSeparationMeters": 2.5,
+          "phenologyVariationDays": 12,
+          "phenology": [
+            {
+              "phase": 0,
+              "coverage": 0,
+              "growth": 0,
+              "senescence": 0
+            },
+            {
+              "phase": 0.29,
+              "coverage": 0,
+              "growth": 0,
+              "senescence": 0
+            },
+            {
+              "phase": 0.41,
+              "coverage": 1,
+              "growth": 1,
+              "senescence": 0
+            },
+            {
+              "phase": 0.7,
+              "coverage": 1,
+              "growth": 1,
+              "senescence": 0
+            },
+            {
+              "phase": 0.78,
+              "coverage": 1,
+              "growth": 1,
+              "senescence": 1
+            },
+            {
+              "phase": 0.88,
+              "coverage": 0,
+              "growth": 0,
+              "senescence": 0
+            }
+          ],
+          "sizeWeights": [
+            0.25,
+            0.55,
+            0.2
+          ]
+        }
+      ],
+      "notes": "Global gap closure v1 — Rare Alakol tugai forest; oleaster and willow analogs pending local species confirmation. Provisional habitat-based visual recipe; proportions conditional on represented taxa, not inventory shares; density is pre-thinning candidates per eligible hectare. Clumping, spacing, size weights and annual curves estimated. No elevation, island, hydrology, salinity or local range mask; sparse patches are visual proxies, not mapped occurrences. Sources: https://www.kazmab.kz/index.php/en/biosphere-reserves/2016-01-25-13-17-07/alakol/description; https://www.oneearth.org/ecoregions/emin-valley-steppe/"
+    },
+    {
+      "ecoId": 736,
+      "name": "Sayan Intermontane steppe",
+      "woodland": {
+        "patchesPerKm2": 0,
+        "radiusMinMeters": 5,
+        "radiusMaxMeters": 5,
+        "outsideDensityFraction": 0
+      },
+      "treesPerHectare": 0,
+      "clumping": 0,
+      "clumpScaleMeters": 20,
+      "minSeparationMeters": 2,
+      "species": [],
+      "notes": "Global gap closure v1 — Dominant dry meadow-steppe core; river and forest-steppe woody refugia not represented pending local occurrence. Explicit zero-tree core/native baseline; not proof of no introduced trees or local woody shrubs. Sources: https://www.oneearth.org/ecoregions/sayan-intermontane-steppe/"
+    },
+    {
+      "ecoId": 742,
+      "name": "Bohai Sea saline meadow",
+      "woodland": {
+        "patchesPerKm2": 2,
+        "radiusMinMeters": 25,
+        "radiusMaxMeters": 75,
+        "outsideDensityFraction": 0
+      },
+      "treesPerHectare": 200,
+      "clumping": 0.65,
+      "clumpScaleMeters": 25,
+      "minSeparationMeters": 2.5,
+      "species": [
+        {
+          "treeId": "tamarix-chinensis",
+          "proportion": 1,
+          "clumping": 0.75,
+          "clumpScaleMeters": 25,
+          "minSeparationMeters": 1,
+          "phenologyVariationDays": 12,
+          "phenology": [
+            {
+              "phase": 0,
+              "coverage": 0,
+              "growth": 0,
+              "senescence": 0
+            },
+            {
+              "phase": 0.29,
+              "coverage": 0,
+              "growth": 0,
+              "senescence": 0
+            },
+            {
+              "phase": 0.41,
+              "coverage": 1,
+              "growth": 1,
+              "senescence": 0
+            },
+            {
+              "phase": 0.7,
+              "coverage": 1,
+              "growth": 1,
+              "senescence": 0
+            },
+            {
+              "phase": 0.78,
+              "coverage": 1,
+              "growth": 1,
+              "senescence": 1
+            },
+            {
+              "phase": 0.88,
+              "coverage": 0,
+              "growth": 0,
+              "senescence": 0
+            }
+          ],
+          "sizeWeights": [
+            0.25,
+            0.55,
+            0.2
+          ]
+        }
+      ],
+      "notes": "Global gap closure v1 — Upper marsh borders only, not flooded marsh. Provisional habitat-based visual recipe; proportions conditional on represented taxa, not inventory shares; density is pre-thinning candidates per eligible hectare. Clumping, spacing, size weights and annual curves estimated. No elevation, island, hydrology, salinity or local range mask; sparse patches are visual proxies, not mapped occurrences. Sources: https://academic.oup.com/jpe/article/18/5/rtaf067/8138522; https://www.nature.com/articles/srep08612"
+    },
+    {
+      "ecoId": 748,
+      "name": "Yellow Sea saline meadow",
+      "woodland": {
+        "patchesPerKm2": 0,
+        "radiusMinMeters": 5,
+        "radiusMaxMeters": 5,
+        "outsideDensityFraction": 0
+      },
+      "treesPerHectare": 0,
+      "clumping": 0,
+      "clumpScaleMeters": 20,
+      "minSeparationMeters": 2,
+      "species": [],
+      "notes": "Global gap closure v1 — Reed-sedge and succulent saline meadow core; woody upper margins unverified. Explicit zero-tree core/native baseline; not proof of no introduced trees or local woody shrubs. Sources: https://www.oneearth.org/ecoregions/yellow-sea-saline-meadow/"
+    },
+    {
+      "ecoId": 749,
+      "name": "Altai alpine meadow and tundra",
+      "woodland": {
+        "patchesPerKm2": 0,
+        "radiusMinMeters": 5,
+        "radiusMaxMeters": 5,
+        "outsideDensityFraction": 0
+      },
+      "treesPerHectare": 0,
+      "clumping": 0,
+      "clumpScaleMeters": 20,
+      "minSeparationMeters": 2,
+      "species": [],
+      "notes": "Global gap closure v1 — Above conifer treeline alpine core. Explicit zero-tree core/native baseline; not proof of no introduced trees or local woody shrubs. Sources: https://www.oneearth.org/ecoregions/altai-alpine-meadow-and-tundra/"
+    },
+    {
+      "ecoId": 752,
+      "name": "Ghorat-Hazarajat alpine meadow",
+      "woodland": {
+        "patchesPerKm2": 0,
+        "radiusMinMeters": 5,
+        "radiusMaxMeters": 5,
+        "outsideDensityFraction": 0
+      },
+      "treesPerHectare": 0,
+      "clumping": 0,
+      "clumpScaleMeters": 20,
+      "minSeparationMeters": 2,
+      "species": [],
+      "notes": "Global gap closure v1 — Dominant alpine grassland and shrubland core. Explicit zero-tree core/native baseline; not proof of no introduced trees or local woody shrubs. Sources: https://www.oneearth.org/ecoregions/ghorat-hazarajat-alpine-meadow/"
+    },
+    {
+      "ecoId": 753,
+      "name": "Hindu Kush alpine meadow",
+      "woodland": {
+        "patchesPerKm2": 0,
+        "radiusMinMeters": 5,
+        "radiusMaxMeters": 5,
+        "outsideDensityFraction": 0
+      },
+      "treesPerHectare": 0,
+      "clumping": 0,
+      "clumpScaleMeters": 20,
+      "minSeparationMeters": 2,
+      "species": [],
+      "notes": "Global gap closure v1 — Alpine and subalpine shrub core, juniper thickets not upright trees. Explicit zero-tree core/native baseline; not proof of no introduced trees or local woody shrubs. Sources: https://www.oneearth.org/ecoregions/hindu-kush-alpine-meadow/"
+    },
+    {
+      "ecoId": 755,
+      "name": "Khangai Mountains alpine meadow",
+      "woodland": {
+        "patchesPerKm2": 0.12,
+        "radiusMinMeters": 15,
+        "radiusMaxMeters": 45,
+        "outsideDensityFraction": 0
+      },
+      "treesPerHectare": 70,
+      "clumping": 0.7,
+      "clumpScaleMeters": 20,
+      "minSeparationMeters": 2,
+      "species": [
+        {
+          "treeId": "larix-gmelinii",
+          "proportion": 0.7,
+          "clumping": 0.65,
+          "clumpScaleMeters": 20,
+          "minSeparationMeters": 2,
+          "phenologyVariationDays": 12,
+          "phenology": [
+            {
+              "phase": 0,
+              "coverage": 0,
+              "growth": 0,
+              "senescence": 0
+            },
+            {
+              "phase": 0.29,
+              "coverage": 0,
+              "growth": 0,
+              "senescence": 0
+            },
+            {
+              "phase": 0.41,
+              "coverage": 1,
+              "growth": 1,
+              "senescence": 0
+            },
+            {
+              "phase": 0.7,
+              "coverage": 1,
+              "growth": 1,
+              "senescence": 0
+            },
+            {
+              "phase": 0.78,
+              "coverage": 1,
+              "growth": 1,
+              "senescence": 1
+            },
+            {
+              "phase": 0.88,
+              "coverage": 0,
+              "growth": 0,
+              "senescence": 0
+            }
+          ],
+          "sizeWeights": [
+            0.25,
+            0.55,
+            0.2
+          ]
+        },
+        {
+          "treeId": "pinus-sylvestris",
+          "proportion": 0.3,
+          "clumping": 0.5,
+          "clumpScaleMeters": 20,
+          "minSeparationMeters": 2,
+          "phenologyVariationDays": 0,
+          "phenology": [
+            {
+              "phase": 0,
+              "coverage": 1,
+              "growth": 1,
+              "senescence": 0
+            }
+          ],
+          "sizeWeights": [
+            0.25,
+            0.55,
+            0.2
+          ]
+        }
+      ],
+      "notes": "Global gap closure v1 — Occasional treeline conifers; larch visual proxy pending Siberian larch identity. Provisional habitat-based visual recipe; proportions conditional on represented taxa, not inventory shares; density is pre-thinning candidates per eligible hectare. Clumping, spacing, size weights and annual curves estimated. No elevation, island, hydrology, salinity or local range mask; sparse patches are visual proxies, not mapped occurrences. Sources: https://www.oneearth.org/ecoregions/khangai-mountains-alpine-meadow/"
+    },
+    {
+      "ecoId": 761,
+      "name": "Ordos Plateau steppe",
+      "woodland": {
+        "patchesPerKm2": 0,
+        "radiusMinMeters": 5,
+        "radiusMaxMeters": 5,
+        "outsideDensityFraction": 0
+      },
+      "treesPerHectare": 0,
+      "clumping": 0,
+      "clumpScaleMeters": 20,
+      "minSeparationMeters": 2,
+      "species": [],
+      "notes": "Global gap closure v1 — Dry steppe core; village and irrigation trees excluded; wooded river margins unmapped. Explicit zero-tree core/native baseline; not proof of no introduced trees or local woody shrubs. Sources: https://www.oneearth.org/ecoregions/ordos-plateau-steppe/"
+    },
+    {
+      "ecoId": 763,
+      "name": "Qilian Mountains subalpine meadows",
+      "woodland": {
+        "patchesPerKm2": 0,
+        "radiusMinMeters": 5,
+        "radiusMaxMeters": 5,
+        "outsideDensityFraction": 0
+      },
+      "treesPerHectare": 0,
+      "clumping": 0,
+      "clumpScaleMeters": 20,
+      "minSeparationMeters": 2,
+      "species": [],
+      "notes": "Global gap closure v1 — Subalpine meadow core; north-facing conifer forest is a separate ecoregion. Explicit zero-tree core/native baseline; not proof of no introduced trees or local woody shrubs. Sources: https://www.oneearth.org/ecoregions/qilian-mountains-subalpine-meadows/"
+    },
+    {
+      "ecoId": 765,
+      "name": "Southeast Tibet shrublands and meadows",
+      "woodland": {
+        "patchesPerKm2": 0,
+        "radiusMinMeters": 5,
+        "radiusMaxMeters": 5,
+        "outsideDensityFraction": 0
+      },
+      "treesPerHectare": 0,
+      "clumping": 0,
+      "clumpScaleMeters": 20,
+      "minSeparationMeters": 2,
+      "species": [],
+      "notes": "Global gap closure v1 — Dwarf rhododendron, juniper and meadow core; forest ecotones unmapped. Explicit zero-tree core/native baseline; not proof of no introduced trees or local woody shrubs. Sources: https://www.oneearth.org/ecoregions/southeast-tibet-shrublands-and-meadows/"
+    },
+    {
+      "ecoId": 766,
+      "name": "Sulaiman Range alpine meadows",
+      "woodland": {
+        "patchesPerKm2": 2,
+        "radiusMinMeters": 25,
+        "radiusMaxMeters": 75,
+        "outsideDensityFraction": 0
+      },
+      "treesPerHectare": 130,
+      "clumping": 0.65,
+      "clumpScaleMeters": 25,
+      "minSeparationMeters": 2.5,
+      "species": [
+        {
+          "treeId": "pinus-gerardiana",
+          "proportion": 0.6,
+          "clumping": 0.65,
+          "clumpScaleMeters": 25,
+          "minSeparationMeters": 2.5,
+          "phenologyVariationDays": 0,
+          "phenology": [
+            {
+              "phase": 0,
+              "coverage": 1,
+              "growth": 1,
+              "senescence": 0
+            }
+          ],
+          "sizeWeights": [
+            0.25,
+            0.55,
+            0.2
+          ]
+        },
+        {
+          "treeId": "juniperus-seravschanica",
+          "proportion": 0.4,
+          "clumping": 0.6,
+          "clumpScaleMeters": 25,
+          "minSeparationMeters": 2.5,
+          "phenologyVariationDays": 0,
+          "phenology": [
+            {
+              "phase": 0,
+              "coverage": 1,
+              "growth": 1,
+              "senescence": 0
+            }
+          ],
+          "sizeWeights": [
+            0.25,
+            0.55,
+            0.2
+          ]
+        }
+      ],
+      "notes": "Global gap closure v1 — Native chilgoza and Pashtun juniper woodland analogs in sheltered gullies and peaks. Provisional habitat-based visual recipe; proportions conditional on represented taxa, not inventory shares; density is pre-thinning candidates per eligible hectare. Clumping, spacing, size weights and annual curves estimated. No elevation, island, hydrology, salinity or local range mask; sparse patches are visual proxies, not mapped occurrences. Sources: https://www.oneearth.org/ecoregions/sulaiman-range-alpine-meadows/"
+    },
+    {
+      "ecoId": 770,
+      "name": "Yarlung Zanbo arid steppe",
+      "woodland": {
+        "patchesPerKm2": 0,
+        "radiusMinMeters": 5,
+        "radiusMaxMeters": 5,
+        "outsideDensityFraction": 0
+      },
+      "treesPerHectare": 0,
+      "clumping": 0,
+      "clumpScaleMeters": 20,
+      "minSeparationMeters": 2,
+      "species": [],
+      "notes": "Global gap closure v1 — Contemporary arid steppe core, historical conifer forest not restored; riparian shrub zones and plantations excluded. Explicit zero-tree core/native baseline; not proof of no introduced trees or local woody shrubs. Sources: https://www.oneearth.org/ecoregions/yarlung-zanbo-arid-steppe/"
+    },
+    {
+      "ecoId": 784,
+      "name": "Yamal-Gydan tundra",
+      "woodland": {
+        "patchesPerKm2": 0,
+        "radiusMinMeters": 5,
+        "radiusMaxMeters": 5,
+        "outsideDensityFraction": 0
+      },
+      "treesPerHectare": 0,
+      "clumping": 0,
+      "clumpScaleMeters": 20,
+      "minSeparationMeters": 2,
+      "species": [],
+      "notes": "Global gap closure v1 — Tundra core with dwarf willow and birch shrubs. Explicit zero-tree core/native baseline; not proof of no introduced trees or local woody shrubs. Sources: https://www.oneearth.org/ecoregions/yamal-gydan-tundra/"
+    }
   ]
 }
