@@ -196,3 +196,28 @@ assert.equal(c.profileFor(320).species[0].proportion,1);
 assert.equal(c.profileFor(818).woodland.outsideDensityFraction,.015);
 assert.equal(trees.length,1133);
 console.log("Asian profile regressions passed:",asianIds.length);
+
+// North/Central America habitat checkpoint (partial native catalog, explicit gaps).
+const northAmericanIds=[324,325,326,327,328,329,330,331,332,333,335,336,337,338,339,340,341,342,343,344,345,346,347,348,349,350,351,352,353,354,355,356,357,358,359,360,361,362,363,364,365,366,367,368,369,370,371,372,373,374,375,376,377,378,379,380,381,382,383,384,385,386,387,388,389,390,391,392,393,394,395,396,397,398,399,400,401,402,403,404,405,406,407,408,409,410,411,412,413,414,415,416,417,418,419,420,421,422,423,424,425,426,427,428,429,430,431,432,433,434,435,436,437,438,449,450,451,452,453,458,459,461,468,470,471,472,475,487,489,494,495,501,502,506,514,515,517,519,521,522,527,528,530,532,534,535,537,541,543,544,545,547,550,551,552,553,554,556,557,558,559,564,568,573,579,580,581,599,600,605,607,610,612,613,614,617];
+for(const id of northAmericanIds){
+ const profile=c.profileFor(id);
+ assert.ok(profile,"Missing North American ecosystem "+id);
+ assert.equal(profile.name,ecosystemNames.get(id));
+ const rect={width:100,depth:100}, patch=generateTreePatch(profile,42,rect);
+ assert.deepEqual(patch,generateTreePatch(profile,42,rect));
+ for(const tree of patch){
+  assert.ok(profile.species.some(s=>s.treeId===tree.treeId));
+  assert.equal(tree.woodland,woodlandAt(profile,42,tree.x,tree.z));
+ }
+ for(const s of profile.species)for(const phase of [0,.25,.5,.75,1])
+  assert.ok(Object.values(seasonAtSample(profile,s.treeId,phase)).every(v=>Number.isFinite(v)&&v>=-1e-9&&v<=1+1e-9));
+ if(!profile.treesPerHectare)assert.deepEqual(patch,[]);
+}
+assert.equal(seasonAt(370,"populus-tremuloides",0).coverage,0);
+assert.equal(seasonAt(370,"picea-mariana",0).coverage,1);
+assert.ok(seasonAt(527,"bursera-simaruba",.65).coverage>seasonAt(527,"bursera-simaruba",.2).coverage);
+assert.ok(seasonAt(328,"acer-saccharum",.35).coverage>seasonAt(370,"populus-tremuloides",.35).coverage);
+assert.equal(c.profileFor(412).treesPerHectare,0);
+assert.equal(c.profileFor(568).species.length,0);
+assert.equal(trees.length,1133);
+console.log("North American profile regressions passed:",northAmericanIds.length);
