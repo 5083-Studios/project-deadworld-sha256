@@ -4359,12 +4359,12 @@ export const southAmericanTreePresets = [
    "family": "palm",
    "ranges": {
     "heightMeters": [
-     10,
-     24
+     8,
+     18
     ],
     "diameterMeters": [
-     0.8,
-     1.5
+     1.1,
+     1.8
     ],
     "spreadFactor": [
      0.2,
@@ -4395,8 +4395,8 @@ export const southAmericanTreePresets = [
      3
     ],
     "trunkTaper": [
-     0.04,
-     0.16
+     0.15,
+     0.3
     ],
     "branchTaper": [
      0.7,
@@ -4420,36 +4420,36 @@ export const southAmericanTreePresets = [
    "family": "pinnate-fronds",
    "ranges": {
     "lengthMeters": [
-     3.7,
-     5.1
+     4.5,
+     6
     ],
     "widthMeters": [
-     1.15,
-     1.7
+     1.8,
+     2.6
     ],
     "clusterMeters": [
      1,
      1
     ],
     "density": [
-     22,
-     30
+     28,
+     32
     ],
     "leafletCount": [
      24,
      32
     ],
     "curvature": [
-     0.24,
-     0.42
+     0.35,
+     0.55
     ],
     "droop": [
-     20,
-     35
+     25,
+     31
     ],
     "orientation": [
-     22,
-     40
+     27,
+     33
     ],
     "distribution": [
      0.68,
@@ -4469,6 +4469,10 @@ export const southAmericanTreePresets = [
     ],
     "growth": [
      1,
+     1
+    ],
+    "crownLayering": [
+     0.9,
      1
     ]
    }
@@ -4498,12 +4502,14 @@ export const southAmericanTreePresets = [
   "research": {
    "status": "provisional-regional-calibration",
    "botanical": [
-    "https://www.mnhn.fr/en/chilean-wine-palm"
+    "https://www.mnhn.fr/en/chilean-wine-palm",
+    "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A131713-2/general-information",
+    "https://hortflora.rbg.vic.gov.au/taxon/adad4bbe-5340-11e7-b82b-005056b0018f"
    ],
    "photographs": [
     "https://www.treesandshrubsonline.org/articles/jubaea/jubaea-chilensis/"
    ],
-   "notes": "Massive pale scarred trunk and full rounded pinnate crown; no mid-trunk swelling.",
+   "notes": "Owner-requested correction: stout grey trunk, stronger taper, dense rounded layered crown. Kew reports 40–50 fronds and MNHN 4–5 m lengths, up to 2 m trunk diameter. Use 28–32 larger frond proxies to preserve the generator's bounded instance count. Height range targets shorter mature specimens rather than all mature palms. Mid-stem swelling and natural leaf scars remain approximate.",
    "visualScale": "Whole-frond visual proxy; no botanical measurement claim."
   }
  },

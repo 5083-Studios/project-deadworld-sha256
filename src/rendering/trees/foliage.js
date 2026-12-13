@@ -34,9 +34,9 @@ export function foliageDefaults(family){
   const f=foliageFamilies[family];
   if(!Object.hasOwn(specs,family))throw RangeError("Unknown foliage family");
   const {shape,...p}=f;
-  return freeze({...p,coverage:1,growth:1,droop:terminal.has(family)?20:10,orientation:terminal.has(family)?25:12,distribution:.8,sizeVariation:.25,angularVariation:.35});
+  return freeze({...p,coverage:1,growth:1,droop:terminal.has(family)?20:10,orientation:terminal.has(family)?25:12,distribution:.8,sizeVariation:.25,angularVariation:.35,crownLayering:0});
 }
-const limits={lengthMeters:[.01,8],widthMeters:[.002,5.4],clusterMeters:[.02,5],density:[0,32],leafletCount:[1,32],curvature:[0,1],coverage:[0,1],growth:[0,1],droop:[0,90],orientation:[-90,90],distribution:[0,1],sizeVariation:[0,.75],angularVariation:[0,1]};
+const limits={lengthMeters:[.01,8],widthMeters:[.002,5.4],clusterMeters:[.02,5],density:[0,32],leafletCount:[1,32],curvature:[0,1],coverage:[0,1],growth:[0,1],droop:[0,90],orientation:[-90,90],distribution:[0,1],sizeVariation:[0,.75],angularVariation:[0,1],crownLayering:[0,1]};
 function parameters(family,options){
   const p={...foliageDefaults(family)};
   for(const [k,v] of Object.entries(options)){
@@ -179,9 +179,10 @@ export function generateTreeFoliage(skeleton,family,options={}){
     const [x,y,z]=basis(socket.direction);
     for(let slot=0;slot<p.density;slot++){
       const id=socket.id*32+slot,az=slot*2.399963+(mix(skeleton.seed,id,1)-.5)*p.angularVariation*Math.PI;
-      // Fan palms carry upper, middle and lower fronds, not a flat radial ring.
-      // Cycle three strata rather than contiguous groups, preserving strata at lower LOD.
-      const fanLayer=family==="fan-fronds"?[-42,0,42][slot%3]:0;
+      // Cycle three elevation strata, preserving each at lower LOD. Fan behavior
+      // is unchanged; pinnate crowns opt in with a normalized layer amplitude.
+      const fanLayer=family==="fan-fronds"?[-42,0,42][slot%3]:
+        family==="pinnate-fronds"?[-50,0,50][slot%3]*p.crownLayering:0;
       const incline=Math.max(-80,Math.min(80,p.orientation-p.droop+fanLayer+(mix(skeleton.seed,id,2)-.5)*p.angularVariation*60))*rad;
       const outward=[Math.cos(az)*Math.cos(incline),Math.sin(incline),Math.sin(az)*Math.cos(incline)];
       // Palm axes fan out horizontally even when the terminal socket is vertical.
@@ -197,9 +198,11 @@ export function generateTreeFoliage(skeleton,family,options={}){
   return freeze({family,seed:skeleton.seed,parameters:freeze(p),instances:freeze(instances),bounds:freeze({min:freeze(min),max:freeze(max)})});
 }
 export const MAX_FOLIAGE_TRIANGLES_PER_SPECIMEN=1000000;
-// Fan palms have only one socket. Retain more of their small frond population.
-export function foliageLodStep(family,lod){
- return lod==="detailed"?1:family==="fan-fronds"?(lod==="medium"?1:2):(lod==="medium"?2:4);
+// A layered palm crown has only one socket; retain more of its frond population.
+// Legacy pinnate presets with zero layering keep their prior LOD subsets.
+export function foliageLodStep(family,lod,crownLayering=0){
+ const fullCrown=family==="fan-fronds"||(family==="pinnate-fronds"&&crownLayering>0);
+ return lod==="detailed"?1:fullCrown?(lod==="medium"?1:2):(lod==="medium"?2:4);
 }
 export function buildTreeFoliageLod(foliage,lod){
   if(!["detailed","medium","low","impostor"].includes(lod))throw RangeError("Unknown foliage LOD");
@@ -208,7 +211,7 @@ export function buildTreeFoliageLod(foliage,lod){
   const geometryData=geometry(foliage.family,foliage.parameters,lod);
   const p=foliage.parameters;
   const geometryKey=JSON.stringify([foliage.family==="fan-fronds"?2:1,foliage.family,lod,p.lengthMeters,p.widthMeters,p.clusterMeters,p.leafletCount,p.curvature]);
-  const step=foliageLodStep(foliage.family,lod);
+  const step=foliageLodStep(foliage.family,lod,p.crownLayering);
   const items=foliage.instances.filter(x=>x.slot%step===0);
   if(geometryData.indices.length/3*items.length>MAX_FOLIAGE_TRIANGLES_PER_SPECIMEN)throw RangeError("Foliage triangle safety limit exceeded; reduce density or leaflet count");
   const matrices=new Float32Array(items.length*16);

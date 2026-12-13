@@ -66,3 +66,25 @@ assert.deepEqual(sampleTreePreset("opuntia-echios",42).foliageOptions,{});
 assert.equal(sampleTreePreset("cereus-jamacaru",42).foliageFamily,"none");
 assert.equal(generatePresetTree("bertholletia-excelsa",42,{coverage:0,growth:1,senescence:0}).foliage.instances.length,0);
 assert.ok(generatePresetTree("bertholletia-excelsa",42).foliage.instances.length>0);
+
+// Owner-approved Jubaea visual correction: stable three-layer crown and LOD subsets.
+for(const seed of [0,1,42,57,123456,4294967295]){
+ const t=generatePresetTree("jubaea-chilensis",seed),c=t.config;
+ assert.ok(c.skeletonOptions.heightMeters>=8&&c.skeletonOptions.heightMeters<=18);
+ assert.ok(c.skeletonOptions.diameterMeters>=1.1&&c.skeletonOptions.diameterMeters<=1.8);
+ assert.ok(c.skeletonOptions.trunkTaper>=.15&&c.skeletonOptions.trunkTaper<=.3);
+ assert.ok(c.foliageOptions.lengthMeters>=4.5&&c.foliageOptions.lengthMeters<=6);
+ assert.ok(c.foliageOptions.widthMeters>=1.8&&c.foliageOptions.widthMeters<=2.6);
+ const n=t.foliage.instances.length;
+ assert.ok(n>=28&&n<=32);
+ const byId=new Map(t.foliage.instances.map(i=>[i.id,i]));
+ const elevation=i=>i.matrix[9]/Math.hypot(...i.matrix.slice(8,11));
+ for(const lod of ["detailed","medium","low"]){
+  const f=buildOptimizedTreeFoliageLod(t.foliage,lod);
+  const ids=f.batches.flatMap(b=>b.instanceIds);
+  assert.equal(ids.length,lod==="low"?Math.ceil(n/2):n);
+  const e=ids.map(id=>elevation(byId.get(id)));
+  assert.ok(Math.min(...e)<-.35&&Math.max(...e)>.35,"pinnate crown layers "+lod);
+  assert.ok(ids.some(id=>byId.get(id).slot%3===1),"middle layer retained");
+ }
+}

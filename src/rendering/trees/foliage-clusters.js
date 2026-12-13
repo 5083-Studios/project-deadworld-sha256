@@ -83,7 +83,7 @@ export function buildOptimizedTreeFoliageLod(foliage,lod,{legacy=false}={}){
  if(lod==="impostor")return {lod,kind:"impostor",bounds:foliage.bounds,viewCount:8,batches:[],triangles:0,legacyTriangles:0};
  if(foliage.family==="none")return {lod,bounds:foliage.bounds,batches:[],triangles:0,legacyTriangles:0,clusterSource:null,clusterKey:null};
  const original=base(foliage,lod),detail=lod==="detailed"?original:base(foliage,"detailed");
- const step=foliageLodStep(foliage.family,lod);
+ const step=foliageLodStep(foliage.family,lod,foliage.parameters.crownLayering);
  const items=foliage.instances.filter(x=>x.slot%step===0);
  const legacyTriangles=original.geometry.indices.length/3*items.length;
  const batches=[];

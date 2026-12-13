@@ -264,7 +264,7 @@ const foliageFields=[
  ["leafletCount","Leaflets / needles",1,32,1],["curvature","Blade curvature",0,1,.01],
  ["coverage","Socket coverage",0,1,.01],["growth","Growth factor",0,1,.01],
  ["droop","Droop (°)",0,90,1],["orientation","Inclination (°)",-90,90,1],
- ["distribution","Radial distribution",0,1,.01],["sizeVariation","Size variation",0,.75,.01],["angularVariation","Angular variation",0,1,.01]
+ ["distribution","Radial distribution",0,1,.01],["sizeVariation","Size variation",0,.75,.01],["angularVariation","Angular variation",0,1,.01],["crownLayering","Pinnate crown layering",0,1,.01]
 ];
 for(const [key,name,min,max,step] of foliageFields){
  const label=document.createElement("label");label.htmlFor="f-"+key;label.textContent=name+" ";
@@ -333,7 +333,7 @@ function foliageDefaultsUI(){
  for(const [key] of foliageFields){
   const input=$("f-"+key);if(!none)input.value=defaults[key];
   const terminal=["frond","fan","fern","rosette"].includes(shape);
-  input.disabled=none||(terminal&&["clusterMeters","distribution"].includes(key))||
+  input.disabled=none||(key==="crownLayering"&&family!=="pinnate-fronds")||(terminal&&["clusterMeters","distribution"].includes(key))||
    (key==="leafletCount"&&["blade","lobed","rosette"].includes(shape));
   $("v-"+key).value=none?"—":input.value;
  }
