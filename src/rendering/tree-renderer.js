@@ -9,6 +9,7 @@ import {grassCell} from './grass-renderer.js';
 import {inverseAxes} from './terrain-mesh-renderer.js';
 import {materialAt} from '../world-data/soil-lookup.js';
 import {DEFAULT_TREE_GRAPHICS,getTreeGraphicsSettings,treeGraphicsKeeps,treeLodAtDistance} from './tree-graphics.js';
+import {createLiveBarkCache,liveBarkUV} from './trees/live-bark-cache.js';
 export const TREE_PILOT_ID=334,TREE_RANGE_METERS=DEFAULT_TREE_GRAPHICS.distanceMeters;
 export const MAX_VISIBLE_TREES=600;
 const R=6371000,RAD=Math.PI/180,LAT=45.5017,LON=-73.5673,C=Math.cos(LAT*RAD),S=Math.sin(LAT*RAD);
@@ -65,7 +66,7 @@ export function buildLiveTreeModel(id,sizeClass,lod='low'){
  const tree=generatePresetTree(id,variantSeed(id,sizeClass)),sk=buildTreeSkeletonLod(tree.skeleton,lod),fol=buildOptimizedTreeFoliageLod(tree.foliage,lod);
  const vertices=[],indices=[];
  const push=(p,n,uv,pivot,rank)=>vertices.push(...p,...n,...uv,...pivot,rank);
- for(let i=0;i<sk.positions.length/3;i++)push(sk.positions.subarray(i*3,i*3+3),sk.normals.subarray(i*3,i*3+3),sk.uvs.subarray(i*2,i*2+2),[0,0,0],-1);
+ for(let i=0;i<sk.positions.length/3;i++)push(sk.positions.subarray(i*3,i*3+3),sk.normals.subarray(i*3,i*3+3),liveBarkUV(...sk.barkUVs.subarray(i*3,i*3+3),tree.bark),[0,0,0],-1);
  for(const i of sk.indices)indices.push(i);
  for(const b of fol.batches){
   const g=b.geometry;
@@ -83,7 +84,7 @@ export function buildLiveTreeModel(id,sizeClass,lod='low'){
  }
  const chunks=treeMeshChunks(vertices,indices);
  const palette=[{growth:0,senescence:0},{growth:1,senescence:0},{growth:1,senescence:1}].map(s=>sampleFoliageMaterial(tree.config.foliageMaterial,s,tree.config.materialOptions).color);
- return {chunks,atlas:fol.clusterSource?bakeFoliageCluster(fol.clusterSource):null,palette,bark:tree.bark.fallback.map((v,i)=>v*tree.bark.tint[i])};
+ return {chunks,atlas:fol.clusterSource?bakeFoliageCluster(fol.clusterSource):null,palette,bark:tree.bark.fallback.map((v,i)=>v*tree.bark.tint[i]),barkId:tree.config.barkMaterial,barkTint:tree.bark.tint,barkNormalStrength:tree.bark.normalIntensity};
 }
 // WebGL1 supports uint16 indices without an optional extension. Split only
 // oversized models; remap triangles without dropping any geometry.
@@ -117,6 +118,7 @@ uniform mat4 uProjection;
 varying mediump vec2 vUV;
 varying mediump vec3 vColor;
 varying mediump float vLeaf,vKeep,vDistance,vShade;
+varying mediump vec3 vBarkNormal,vBarkPosition;
 float heightAt(){
  vec2 p=(aBase.xy-uPatchOrigin)/uPatchSize;
  if(any(lessThan(p,vec2(0.)))||any(greaterThan(p,vec2(1.))))return aBase.z;
@@ -138,37 +140,73 @@ void main(){
  vec3 pos=vec3(en.x+aRot.x*q.x+aRot.y*q.z,up+q.y,-en.y-aRot.y*q.x+aRot.x*q.z);
  vUV=aUV;vColor=leaf?mix(mix(uYoung,uMature,aSeason.y),uFall,aSeason.z):uBark;
  vec3 n=normalize(vec3(aRot.x*aNormal.x+aRot.y*aNormal.z,aNormal.y,-aRot.y*aNormal.x+aRot.x*aNormal.z));
+ vBarkNormal=n;vBarkPosition=pos;
  vShade=.55+.45*abs(dot(n,normalize(vec3(.4,.8,.3))));
  gl_Position=uProjection*vec4(uView*(pos-uEye),1.);
  if(vKeep<.5||vDistance>uRange)gl_Position=vec4(2.,2.,2.,1.);
 }`;
 const fs=`
 precision mediump float;
-uniform sampler2D uAtlas;uniform vec3 uSun;
+uniform sampler2D uAtlas,uBarkAlbedo;uniform vec3 uSun,uBarkTint;
+uniform float uBarkReady;
 uniform float uMoonlight,uIllumination;
 uniform mediump float uRange;
 varying mediump vec2 vUV;varying mediump vec3 vColor;
 varying mediump float vLeaf,vKeep,vDistance,vShade;
+// NORMAL_DECLARATIONS
 void main(){
  if(vKeep<.5||vDistance>uRange)discard;
- float shade=vShade;
+ float shade=vShade;vec3 color=vColor;
  if(vLeaf>.5&&vLeaf<1.5){vec4 a=texture2D(uAtlas,vUV);if(a.a<.35)discard;shade=.65+.35*a.r;}
+ if(vLeaf<.5&&uBarkReady>.5){
+  color=texture2D(uBarkAlbedo,vUV).rgb*uBarkTint;
+  // NORMAL_SHADING
+ }
  float day=smoothstep(-.13,.26,uSun.y);
  float light=clamp(.055+.85*day+.26*uMoonlight+.12*uIllumination*day,.045,1.);
- gl_FragColor=vec4(vColor*shade*light,1.);
+ gl_FragColor=vec4(color*shade*light,1.);
 }`;
-export function createTreeRenderer(gl,program,{enabled=true,diagnostics=false,readSettings=getTreeGraphicsSettings}={}){
+// Normal mapping is optional on WebGL1; albedo works without derivatives.
+// Detailed models only use a normal map. Degenerate cap UVs retain base shading.
+function fragmentSource(normals){
+ if(!normals)return fs;
+ return '#extension GL_OES_standard_derivatives : enable\n'+fs
+  .replace('// NORMAL_DECLARATIONS',`uniform sampler2D uBarkNormal;
+uniform float uBarkNormalStrength;
+varying mediump vec3 vBarkNormal,vBarkPosition;`)
+  .replace('// NORMAL_SHADING',`if(uBarkNormalStrength>0.){
+   vec3 p1=dFdx(vBarkPosition),p2=dFdy(vBarkPosition);
+   vec2 d1=dFdx(vUV),d2=dFdy(vUV);
+   float det=d1.x*d2.y-d1.y*d2.x;
+   if(abs(det)>.00001){
+    vec3 n=normalize(vBarkNormal);
+    vec3 t=(p1*d2.y-p2*d1.y)/det,b=(p2*d1.x-p1*d2.x)/det;
+    t-=n*dot(n,t);b-=n*dot(n,b);
+    if(length(t)>.0001&&length(b)>.0001){
+     t=normalize(t);b-=t*dot(t,b);
+     if(length(b)>.0001){
+      vec3 mapN=texture2D(uBarkNormal,vUV).rgb*2.-1.;
+      mapN.xy*=uBarkNormalStrength;
+      n=normalize(t*mapN.x+normalize(b)*mapN.y+n*max(.01,mapN.z));
+      shade=.55+.45*abs(dot(n,normalize(vec3(.4,.8,.3))));
+     }
+    }
+   }
+  }`);
+}
+export function createTreeRenderer(gl,program,{enabled=true,diagnostics=false,readSettings=getTreeGraphicsSettings,barkImageFactory}={}){
  let data=null,profile=null,shader=null,instanced=null,field=null,map=null,key=null,day=null,failed=false,candidates=[],groups=new Map();
- const models=new Map();let loggedKey=null,settings=null;
+ const models=new Map();let loggedKey=null,settings=null,barkCache=null,normalMaps=false;
  function release(){
   for(const m of models.values()){for(const c of m.chunks){gl.deleteBuffer(c.vertices);gl.deleteBuffer(c.indices);}gl.deleteBuffer(m.instances);gl.deleteTexture(m.texture);}models.clear();
+  barkCache?.dispose();barkCache=null;normalMaps=false;
   if(shader)gl.deleteProgram(shader.p);shader=instanced=null;field=map=key=day=null;candidates=[];groups=new Map();loggedKey=null;
  }
  function setData(value){release();data=value;profile=data?.treeCatalog?.profileFor(TREE_PILOT_ID)??null;failed=false;}
- function init(){if(shader)return;instanced=gl.getExtension('ANGLE_instanced_arrays');if(!instanced)throw Error('Tree pilot requires ANGLE_instanced_arrays');shader=program(gl,vs,fs);}
+ function init(){if(shader)return;instanced=gl.getExtension('ANGLE_instanced_arrays');if(!instanced)throw Error('Tree pilot requires ANGLE_instanced_arrays');normalMaps=Boolean(gl.getExtension('OES_standard_derivatives'));shader=program(gl,vs,fragmentSource(normalMaps));barkCache=createLiveBarkCache(gl,{imageFactory:barkImageFactory});}
  function uploadModel(k,g){
   if(models.size>=MAX_MODELS)throw Error('Tree model limit exceeded');
-  const src=buildLiveTreeModel(g.treeId,g.sizeClass,g.lod),m={chunks:[],instances:gl.createBuffer(),texture:gl.createTexture(),count:0,triangles:0,palette:src.palette,bark:src.bark};
+  const src=buildLiveTreeModel(g.treeId,g.sizeClass,g.lod),m={chunks:[],instances:gl.createBuffer(),texture:gl.createTexture(),count:0,triangles:0,palette:src.palette,bark:src.bark,barkId:src.barkId,barkTint:src.barkTint,barkNormalStrength:g.lod==='detailed'?src.barkNormalStrength:0};
   models.set(k,m);
   if(!m.instances||!m.texture)throw Error('Tree GPU allocation unavailable');
   for(const c of src.chunks){
@@ -184,6 +222,7 @@ export function createTreeRenderer(gl,program,{enabled=true,diagnostics=false,re
   gl.texImage2D(gl.TEXTURE_2D,0,gl.LUMINANCE_ALPHA,w,h,0,gl.LUMINANCE_ALPHA,gl.UNSIGNED_BYTE,rg);
   gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MIN_FILTER,gl.LINEAR_MIPMAP_LINEAR);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MAG_FILTER,gl.LINEAR);
   gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_S,gl.CLAMP_TO_EDGE);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_T,gl.CLAMP_TO_EDGE);gl.generateMipmap(gl.TEXTURE_2D);
+  barkCache.ensure(m.barkId,normalMaps&&m.barkNormalStrength>0);
   return m;
  }
  function uploadInstances(m,g){
@@ -207,6 +246,7 @@ export function createTreeRenderer(gl,program,{enabled=true,diagnostics=false,re
    }
    if(!groups.size)return;
    init();
+   barkCache.prepare();
    // Stage at most one previously unseen variant per shared frame.
    let uploaded=false;
    for(const [k,g] of groups)if(!models.has(k)){uploadInstances(uploadModel(k,g),g);uploaded=true;break;}
@@ -229,14 +269,22 @@ export function createTreeRenderer(gl,program,{enabled=true,diagnostics=false,re
   gl.uniform3f(shader.uEye,m[12],m[13],m[14]);gl.uniformMatrix3fv(shader.uView,false,[m[0],m[4],m[8],m[1],m[5],m[9],m[2],m[6],m[10]]);
   gl.uniformMatrix4fv(shader.uProjection,false,eye.projection);gl.uniform3fv(shader.uSun,sky.sun);
   gl.uniform1f(shader.uMoonlight,sky.moon.moonlight*lighting.moon);gl.uniform1f(shader.uIllumination,lighting.illumination);
-  gl.activeTexture(gl.TEXTURE0);gl.uniform1i(shader.uAtlas,0);
+  gl.activeTexture(gl.TEXTURE0);gl.uniform1i(shader.uAtlas,0);gl.uniform1i(shader.uBarkAlbedo,1);
+  if(normalMaps)gl.uniform1i(shader.uBarkNormal,2);
   gl.disable(gl.BLEND);gl.disable(gl.CULL_FACE);gl.enable(gl.DEPTH_TEST);gl.depthFunc(gl.LESS);gl.depthMask(true);
   const attrs=[[shader.aPos,3,0],[shader.aNormal,3,12],[shader.aUV,2,24],[shader.aLeaf,4,32]],inst=[[shader.aBase,3,0],[shader.aRot,2,12],[shader.aSeason,3,20]];
   try{
    for(const m of models.values()){
     if(!m.count)continue;
     gl.uniform3fv(shader.uBark,m.bark);gl.uniform3fv(shader.uYoung,m.palette[0]);gl.uniform3fv(shader.uMature,m.palette[1]);gl.uniform3fv(shader.uFall,m.palette[2]);
-    gl.bindTexture(gl.TEXTURE_2D,m.texture);
+    const bark=barkCache.textures(m.barkId);
+    gl.uniform1f(shader.uBarkReady,bark.albedo?1:0);gl.uniform3fv(shader.uBarkTint,m.barkTint);
+    gl.activeTexture(gl.TEXTURE1);gl.bindTexture(gl.TEXTURE_2D,bark.albedo??m.texture);
+    if(normalMaps){
+     gl.uniform1f(shader.uBarkNormalStrength,bark.albedo&&bark.normal?m.barkNormalStrength:0);
+     gl.activeTexture(gl.TEXTURE2);gl.bindTexture(gl.TEXTURE_2D,bark.normal??m.texture);
+    }
+    gl.activeTexture(gl.TEXTURE0);gl.bindTexture(gl.TEXTURE_2D,m.texture);
     gl.bindBuffer(gl.ARRAY_BUFFER,m.instances);
     for(const [a,n,o] of inst){gl.enableVertexAttribArray(a);gl.vertexAttribPointer(a,n,gl.FLOAT,false,32,o);instanced.vertexAttribDivisorANGLE(a,1);}
     for(const c of m.chunks){
@@ -246,6 +294,9 @@ export function createTreeRenderer(gl,program,{enabled=true,diagnostics=false,re
     }
    }
   }finally{
+   gl.activeTexture(gl.TEXTURE1);gl.bindTexture(gl.TEXTURE_2D,null);
+   if(normalMaps){gl.activeTexture(gl.TEXTURE2);gl.bindTexture(gl.TEXTURE_2D,null);}
+   gl.activeTexture(gl.TEXTURE0);
    for(const [a] of inst){instanced.vertexAttribDivisorANGLE(a,0);gl.disableVertexAttribArray(a);}
    for(const [a] of attrs)gl.disableVertexAttribArray(a);
    gl.bindBuffer(gl.ARRAY_BUFFER,null);gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER,null);gl.disable(gl.DEPTH_TEST);gl.depthMask(true);
