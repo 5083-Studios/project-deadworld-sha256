@@ -139,3 +139,7 @@ for(const id of ["pinus-sylvestris","picea-abies","abies-alba","abies-sibirica",
 assert.equal(sampleTreePreset('pinus-mugo',42).skeletonOptions.crownStart,0);
 assert.equal(sampleTreePreset('phoenix-theophrasti',42).skeletonFamily,'palm');
 assert.ok(sampleTreePreset('phoenix-theophrasti',42).foliageOptions.crownLayering>=.8);
+
+assert.ok(treePresets.some(p=>p.id==="zelkova-carpinifolia"));
+assert.ok(sampleTreePreset("zelkova-carpinifolia",42).skeletonOptions.heightMeters>sampleTreePreset("zelkova-abelicea",42).skeletonOptions.heightMeters);
+assert.equal(sampleTreePreset("cupressus-sempervirens",42).skeletonFamily,"tiered");
