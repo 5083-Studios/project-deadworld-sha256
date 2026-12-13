@@ -112,3 +112,47 @@ assert.equal(seasonAt(790,"quercus-alnifolia",0).coverage,1);
 assert.ok(seasonAt(663,"fagus-sylvatica",.28).coverage>seasonAt(692,"fagus-sylvatica",.28).coverage);
 assert.ok(seasonAt(717,"betula-pubescens",.72).coverage<seasonAt(651,"betula-pubescens",.72).coverage);
 console.log("European profile regressions passed:",europeanIds.length);
+
+// African placement: native-habitat visual recipes, reverse phenology, and sparse refugia.
+const africanIds=[1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,19,20,21,22,23,24,25,26,27,28,29,30,31,32,34,35,36,38,39,40,41,42,43,44,45,47,48,49,50,51,52,53,54,55,57,58,60,61,62,63,64,65,66,69,70,71,72,73,74,75,76,77,78,79,80,81,82,84,85,86,87,88,89,90,91,92,93,94,95,97,98,99,100,101,102,103,104,105,106,110,111,112,113,114,115,116,701,744,745,758,796,797,798,822,823,833,836,837,839,842,844,845,846];
+const africanCounts=new Map();
+for(const id of africanIds){
+ const profile=c.profileFor(id);
+ assert.ok(profile,"Missing African ecosystem "+id);
+ assert.equal(profile.name,ecosystemNames.get(id));
+ const patch=generateTreePatch(profile,42,{width:100,depth:100});
+ assert.deepEqual(patch,generateTreePatch(profile,42,{width:100,depth:100}));
+ africanCounts.set(id,patch.length);
+ const species=new Set(profile.species.map(s=>s.treeId));
+ for(const tree of patch){
+  assert.ok(species.has(tree.treeId));
+  assert.equal(tree.woodland,woodlandAt(profile,42,tree.x,tree.z));
+  for(const phase of [0,.25,.5,.75,1]){
+   assert.ok(Object.values(treeSeason(profile,tree,phase)).every(v=>Number.isFinite(v)&&v>=-1e-9&&v<=1+1e-9));
+  }
+ }
+ for(const s of profile.species)for(const phase of [0,.25,.5,.75,1]){
+  assert.ok(Object.values(seasonAtSample(profile,s.treeId,phase)).every(v=>Number.isFinite(v)&&v>=-1e-9&&v<=1+1e-9));
+ }
+}
+function seasonAtSample(profile,treeId,phase){
+ return treeSeason(profile,{treeId,phenologyOffsetDays:0},phase);
+}
+assert.equal(trees.length,1133);
+assert.ok(africanCounts.get(3)>africanCounts.get(53));
+assert.ok(africanCounts.get(39)>africanCounts.get(65));
+assert.ok(seasonAt(53,"faidherbia-albida",.1).coverage>seasonAt(53,"faidherbia-albida",.6).coverage);
+assert.ok(seasonAt(53,"adansonia-digitata",.1).coverage<seasonAt(53,"adansonia-digitata",.6).coverage);
+assert.ok(seasonAt(39,"brachystegia-spiciformis",.76).coverage>seasonAt(39,"brachystegia-spiciformis",.6).coverage);
+assert.ok(seasonAt(32,"adansonia-grandidieri",.15).coverage>seasonAt(32,"adansonia-grandidieri",.65).coverage);
+assert.equal(seasonAt(3,"gilbertiodendron-dewevrei",0).coverage,1);
+assert.ok(c.profileFor(111).species.every(s=>s.treeId!=="rhizophora-mucronata"));
+assert.ok(c.profileFor(112).species.every(s=>s.treeId!=="rhizophora-mangle"));
+for(const id of [54,69,70,73,78,80,86,89,90,103,822,845]){
+ const profile=c.profileFor(id);
+ assert.equal(profile.woodland.outsideDensityFraction,0);
+ let found=false;
+ for(let z=0;z<3000&&!found;z+=20)for(let x=0;x<3000&&!found;x+=20)found=woodlandAt(profile,42,x,z);
+ assert.ok(found,"Missing localized woody refugia "+id);
+}
+console.log("African profile regressions passed:",africanIds.length);
