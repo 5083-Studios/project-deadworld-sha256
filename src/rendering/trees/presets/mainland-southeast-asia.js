@@ -1006,16 +1006,16 @@ export const mainlandSoutheastAsianTreePresets = [
           1.8
         ],
         "spreadFactor": [
-          0.72,
-          0.96
+          0.55,
+          0.78
         ],
         "crownStart": [
           0.59,
           0.75
         ],
         "branchCount": [
-          11,
-          16
+          8,
+          12
         ],
         "branchInclinationDegrees": [
           10,
@@ -1026,8 +1026,8 @@ export const mainlandSoutheastAsianTreePresets = [
           0.04
         ],
         "branchCurvature": [
-          0.1,
-          0.23
+          0.18,
+          0.32
         ],
         "baseFlare": [
           0.8,
@@ -1138,10 +1138,12 @@ export const mainlandSoutheastAsianTreePresets = [
       "status": "provisional-description-calibration",
       "botanical": [
         "https://www.oneearth.org/ecoregions/southeastern-indochina-dry-evergreen-forests/",
-        "https://www.nparks.gov.sg/florafaunaweb/flora/5/4/5438"
+        "https://www.nparks.gov.sg/florafaunaweb/flora/5/4/5438",
+        "https://plantuse.plantnet.org/en/Anisoptera_(PROSEA)",
+        "https://nsojournals.onlinelibrary.wiley.com/doi/10.1111/njb.03494"
       ],
       "photographs": [],
-      "notes": "Regional evergreen dominant; botanical maximum 65 m; high crown and buttress proxy provisional.",
+      "notes": "Regional evergreen dominant; botanical maximum 65 m; high crown and buttress proxy provisional. PROSEA describes a comparatively small crown with a few large twisted branches; narrowed branch spread and count accordingly. Thai forest department PDF photo could not be rendered; not counted as visually inspected.",
       "visualScale": "Crown-scale foliage render proxy; artistic range, not measured distribution."
     }
   },
@@ -1274,7 +1276,7 @@ export const mainlandSoutheastAsianTreePresets = [
       }
     },
     "bark": {
-      "family": "fine-scaly",
+      "family": "deep-vertical-fissures",
       "ranges": {
         "variation": [
           0.08,
@@ -1296,13 +1298,15 @@ export const mainlandSoutheastAsianTreePresets = [
       }
     },
     "research": {
-      "status": "provisional-description-calibration",
+      "status": "provisional-partial-photographic-calibration",
       "botanical": [
         "https://www.nparks.gov.sg/florafaunaweb/flora/3/2/3254",
         "https://www.oneearth.org/ecoregions/central-indochina-dry-forests/"
       ],
-      "photographs": [],
-      "notes": "Search photo of isolated field tree shows stout bole and dense rounded crown (generic stock link not retained); NParks 15–30 m, spreading crown.",
+      "photographs": [
+        "https://saigonzoo.net/loai-giang-huong-qua-to/"
+      ],
+      "notes": "Search photo of isolated field tree shows stout bole and dense rounded crown (generic stock link not retained); NParks 15–30 m, spreading crown. Saigon Zoo and Botanical Gardens mature bole has rough, deeply fissured bark and massive ascending forks; cultivated specimen.",
       "visualScale": "Crown-scale foliage render proxy; artistic range, not measured distribution."
     }
   },
@@ -1340,8 +1344,8 @@ export const mainlandSoutheastAsianTreePresets = [
           13
         ],
         "branchInclinationDegrees": [
-          20,
-          36
+          12,
+          29
         ],
         "trunkCurvature": [
           0.04,
@@ -1457,12 +1461,14 @@ export const mainlandSoutheastAsianTreePresets = [
       }
     },
     "research": {
-      "status": "provisional-description-calibration",
+      "status": "provisional-partial-photographic-calibration",
       "botanical": [
         "https://www.nparks.gov.sg/florafaunaweb/flora/2/8/2835"
       ],
-      "photographs": [],
-      "notes": "NParks rounded crown, yellow-brown fissured peeling bark, maximum 30 m; no verified photo.",
+      "photographs": [
+        "https://building.pn.psu.ac.th/psupn_tree/?id=54&page=detail-plants"
+      ],
+      "notes": "NParks rounded crown, yellow-brown fissured peeling bark, maximum 30 m; no verified photo. Thai university tree photo from below shows scaly reddish bark and large wide-spreading primary branches; overall silhouette remains partially obscured.",
       "visualScale": "Crown-scale foliage render proxy; artistic range, not measured distribution."
     }
   },
@@ -1505,8 +1511,8 @@ export const mainlandSoutheastAsianTreePresets = [
           30
         ],
         "trunkCurvature": [
-          0.035,
-          0.09
+          0.018,
+          0.055
         ],
         "branchCurvature": [
           0.12,
@@ -1596,7 +1602,7 @@ export const mainlandSoutheastAsianTreePresets = [
       }
     },
     "bark": {
-      "family": "smooth-lenticellate",
+      "family": "fine-scaly",
       "ranges": {
         "variation": [
           0.08,
@@ -1618,12 +1624,14 @@ export const mainlandSoutheastAsianTreePresets = [
       }
     },
     "research": {
-      "status": "provisional-description-calibration",
+      "status": "provisional-partial-photographic-calibration",
       "botanical": [
         "https://botany.dnp.go.th/eflora/florainfra.html?tdcode=00799"
       ],
-      "photographs": [],
-      "notes": "Thai flora var. kerrii up to 25 m, grey-reddish lenticellate bark; coarse bipinnate proxy.",
+      "photographs": [
+        "https://www.worldplants.ca/display.php?id=8761"
+      ],
+      "notes": "Thai flora var. kerrii up to 25 m, grey-reddish lenticellate bark; coarse bipinnate proxy. Forest photo from below shows tall straight trunk with flaking patches; mature crown still partly obscured.",
       "visualScale": "Crown-scale foliage render proxy; artistic range, not measured distribution."
     }
   },
@@ -1650,8 +1658,8 @@ export const mainlandSoutheastAsianTreePresets = [
           1.05
         ],
         "spreadFactor": [
-          0.9,
-          1.25
+          1.03,
+          1.35
         ],
         "crownStart": [
           0.28,
@@ -1779,12 +1787,14 @@ export const mainlandSoutheastAsianTreePresets = [
       }
     },
     "research": {
-      "status": "provisional-description-calibration",
+      "status": "provisional-partial-photographic-calibration",
       "botanical": [
         "https://prosea.prota4u.org/view.aspx?id=3330"
       ],
-      "photographs": [],
-      "notes": "PROSEA broad rounded leaflets, clear bole 6–9 m, diameter over 1 m, height to 30 m; low large crown.",
+      "photographs": [
+        "https://salla.sa/mshtl-lafndr-albaht/AzajbpY"
+      ],
+      "notes": "PROSEA broad rounded leaflets, clear bole 6–9 m, diameter over 1 m, height to 30 m; low large crown. Commercial photo of a spreading large tree with stout low forks and rounded crown; species identification not independently confirmed; botanical source supports low clear bole.",
       "visualScale": "Crown-scale foliage render proxy; artistic range, not measured distribution."
     }
   },
@@ -1939,12 +1949,14 @@ export const mainlandSoutheastAsianTreePresets = [
       }
     },
     "research": {
-      "status": "provisional-description-calibration",
+      "status": "provisional-partial-photographic-calibration",
       "botanical": [
         "https://www.nparks.gov.sg/florafaunaweb/flora/2/9/2991"
       ],
-      "photographs": [],
-      "notes": "Maximum 30 m; flowering panicles omitted, exfoliating trunk proxy.",
+      "photographs": [
+        "https://bananalicious.pl/pl/p/Lagerstroemia-Speciosa-/610"
+      ],
+      "notes": "Maximum 30 m; flowering panicles omitted, exfoliating trunk proxy. Commercial photo of a cultivated flowering tree shows rounded, dense low crown, but bark details and identification not independently verified. No flowers are generated.",
       "visualScale": "Crown-scale foliage render proxy; artistic range, not measured distribution."
     }
   },
@@ -2937,7 +2949,7 @@ export const mainlandSoutheastAsianTreePresets = [
       }
     ],
     "skeleton": {
-      "family": "excurrent",
+      "family": "tiered",
       "ranges": {
         "heightMeters": [
           25,
@@ -2949,27 +2961,27 @@ export const mainlandSoutheastAsianTreePresets = [
         ],
         "spreadFactor": [
           0.9,
-          1.2
+          1.22
         ],
         "crownStart": [
-          0.45,
-          0.65
+          0.54,
+          0.7
         ],
         "branchCount": [
           15,
           21
         ],
         "branchInclinationDegrees": [
-          5,
-          19
+          0,
+          14
         ],
         "trunkCurvature": [
           0.01,
           0.05
         ],
         "branchCurvature": [
-          0.07,
-          0.18
+          0.14,
+          0.28
         ],
         "baseFlare": [
           0.05,
@@ -2988,8 +3000,8 @@ export const mainlandSoutheastAsianTreePresets = [
           0.86
         ],
         "branchAsymmetry": [
-          0.15,
-          0.33
+          0.23,
+          0.42
         ],
         "sizeVariation": [
           0,
@@ -3077,13 +3089,15 @@ export const mainlandSoutheastAsianTreePresets = [
       }
     },
     "research": {
-      "status": "provisional-description-calibration",
+      "status": "provisional-partial-photographic-calibration",
       "botanical": [
         "https://www.cambridge.org/core/journals/journal-of-tropical-ecology/article/abs/composition-and-structure-of-mountain-forests-containing-two-tropical-pines-pinus-krempfii-and-pinus-dalatensis-on-the-da-lat-plateau-southern-vietnam/758B7EED80A019C8F33AC18CF698D2DF",
         "https://www.conifers.org/pi/Pinus_dalatensis.php"
       ],
-      "photographs": [],
-      "notes": "Open conical crown, emergent on favorable sites; exact mature visual confirmation pending.",
+      "photographs": [
+        "https://botany.cz/cs/pinus-dalatensis/"
+      ],
+      "notes": "Open conical crown, emergent on favorable sites; exact mature visual confirmation pending. Mature wild photo shows asymmetrical broad flattened upper crown, layered near-horizontal limbs and exposed tall bole. Changed from conical to tiered for mature form; source also describes conical crowns, which may occur in younger individuals.",
       "visualScale": "Crown-scale foliage render proxy; artistic range, not measured distribution."
     }
   },
@@ -3402,13 +3416,15 @@ export const mainlandSoutheastAsianTreePresets = [
       }
     },
     "research": {
-      "status": "provisional-description-calibration",
+      "status": "provisional-partial-photographic-calibration",
       "botanical": [
         "https://conifersociety.org/conifers/dacrydium-elatum/",
         "https://www.cambridge.org/core/journals/journal-of-tropical-ecology/article/abs/composition-and-structure-of-mountain-forests-containing-two-tropical-pines-pinus-krempfii-and-pinus-dalatensis-on-the-da-lat-plateau-southern-vietnam/758B7EED80A019C8F33AC18CF698D2DF"
       ],
-      "photographs": [],
-      "notes": "Numerous upward slender branches forming billowy domed crown; short clustered scale-like mature foliage proxy.",
+      "photographs": [
+        "https://conifersociety.org/conifers/dacrydium-elatum/"
+      ],
+      "notes": "Numerous upward slender branches forming billowy domed crown; short clustered scale-like mature foliage proxy. Conifer Society image shows thin upright stem, fine upward-reaching tufts and open tiered branches; specimen age not confirmed, mature dome still needs direct verification.",
       "visualScale": "Crown-scale foliage render proxy; artistic range, not measured distribution."
     }
   },
@@ -3564,14 +3580,17 @@ export const mainlandSoutheastAsianTreePresets = [
       }
     },
     "research": {
-      "status": "provisional-description-calibration",
+      "status": "provisional-partial-photographic-calibration",
       "botanical": [
         "https://www.cambridge.org/core/journals/journal-of-tropical-ecology/article/abs/composition-and-structure-of-mountain-forests-containing-two-tropical-pines-pinus-krempfii-and-pinus-dalatensis-on-the-da-lat-plateau-southern-vietnam/758B7EED80A019C8F33AC18CF698D2DF",
         "https://www.nparks.gov.sg/florafaunaweb/flora/4/6/4681",
         "https://apps.worldagroforestry.org/treedb2/speciesprofile.php/Spid%3D618?Spid=1491"
       ],
-      "photographs": [],
-      "notes": "Dense crown, dark coarse fissured bark; montane canopy and pioneer form; taller extreme excluded.",
+      "photographs": [
+        "https://tropical.theferns.info/image.php?id=Schima+wallichii",
+        "https://commons.wikimedia.org/wiki/File:Schima_wallichii_chois_(Chilaune)_bank_and_closeup.JPG"
+      ],
+      "notes": "Dense crown, dark coarse fissured bark; montane canopy and pioneer form; taller extreme excluded. Trunk/crown photos show coarse fissured bark and large upward forks, dense glossy leaf crown; Thai flora leaf/flower image also inspected. No flower geometry.",
       "visualScale": "Crown-scale foliage render proxy; artistic range, not measured distribution."
     }
   },
@@ -3797,8 +3816,8 @@ export const mainlandSoutheastAsianTreePresets = [
           5.5
         ],
         "widthMeters": [
-          1.7,
-          2.6
+          2,
+          2.9
         ],
         "clusterMeters": [
           0.8,
@@ -3873,13 +3892,16 @@ export const mainlandSoutheastAsianTreePresets = [
       }
     },
     "research": {
-      "status": "provisional-description-calibration",
+      "status": "provisional-partial-photographic-calibration",
       "botanical": [
         "https://www.mnhn.fr/en/solitary-fishtail-palm",
         "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:665636-1"
       ],
-      "photographs": [],
-      "notes": "Solitary taller palm distinct from clustering C. mitis. Existing pinnate frond cannot reproduce bipinnate fishtail leaflets.",
+      "photographs": [
+        "https://projectpalm.net/species/caryota-urens",
+        "https://indiabiodiversity.org/species/show/8791"
+      ],
+      "notes": "Solitary taller palm distinct from clustering C. mitis. Existing pinnate frond cannot reproduce bipinnate fishtail leaflets. Cultivated and wild mature examples show single grey leaf-scarred stem, broad irregular crowns, hanging branched reproductive structures; these reproductive structures are not generated.",
       "visualScale": "Whole frond proxy; height is trunk axis, not total plant height."
     }
   }
