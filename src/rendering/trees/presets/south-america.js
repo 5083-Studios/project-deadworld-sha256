@@ -2733,12 +2733,12 @@ export const southAmericanTreePresets = [
    "family": "palm",
    "ranges": {
     "heightMeters": [
-     25,
-     48
+     18,
+     32
     ],
     "diameterMeters": [
-     0.25,
-     0.48
+     0.3,
+     0.55
     ],
     "spreadFactor": [
      0.2,
@@ -2769,8 +2769,8 @@ export const southAmericanTreePresets = [
      3
     ],
     "trunkTaper": [
-     0.04,
-     0.16
+     0.03,
+     0.1
     ],
     "branchTaper": [
      0.7,
@@ -2794,36 +2794,36 @@ export const southAmericanTreePresets = [
    "family": "pinnate-fronds",
    "ranges": {
     "lengthMeters": [
-     3.3,
-     4.8
+     4.4,
+     6.2
     ],
     "widthMeters": [
-     0.9,
-     1.4
+     1.5,
+     2.3
     ],
     "clusterMeters": [
      1,
      1
     ],
     "density": [
-     12,
-     19
+     22,
+     30
     ],
     "leafletCount": [
      24,
      32
     ],
     "curvature": [
-     0.24,
-     0.42
+     0.3,
+     0.48
     ],
     "droop": [
-     20,
-     35
+     22,
+     34
     ],
     "orientation": [
-     22,
-     40
+     28,
+     38
     ],
     "distribution": [
      0.68,
@@ -2843,6 +2843,10 @@ export const southAmericanTreePresets = [
     ],
     "growth": [
      1,
+     1
+    ],
+    "crownLayering": [
+     0.9,
      1
     ]
    }
@@ -2872,12 +2876,14 @@ export const southAmericanTreePresets = [
   "research": {
    "status": "provisional-regional-calibration",
    "botanical": [
-    "https://powo.science.kew.org/taxon/665697-1"
+    "https://powo.science.kew.org/taxon/665697-1",
+    "https://i2d.humboldt.org.co/ceiba/resource.do?r=rrbb_palma_tochecito_2017&request_locale=fr",
+    "https://www.scielo.org.pe/scielo.php?lng=es&nrm=iso&pid=S1727-99332008000000007&script=sci_arttext"
    ],
    "photographs": [
     "https://en.wikipedia.org/wiki/Ceroxylon_quindiuense"
    ],
-   "notes": "Inspected very tall straight waxy grey stems and small feathery terminal crowns.",
+   "notes": "Owner visual correction: maintain tall wax-covered slender stems but target shorter adults with a dense layered hemispherical crown. Instituto Humboldt reports 13–60 m height and 14–20 leaves to 4 m; 22–30 longer/wider frond proxies compensate for simplified pinna count, not literal measured dimensions.",
    "visualScale": "Whole-frond visual proxy; no botanical measurement claim."
   }
  },
@@ -4690,69 +4696,126 @@ export const southAmericanTreePresets = [
    "family": "segmented-succulent",
    "ranges": {
     "heightMeters": [
-     3,
-     8
+     3.5,
+     7.5
     ],
     "diameterMeters": [
-     0.25,
-     0.65
+     0.35,
+     0.85
     ],
     "spreadFactor": [
-     0.65,
-     1.1
+     1,
+     1.45
     ],
     "crownStart": [
-     0.55,
-     0.78
+     0.38,
+     0.55
     ],
     "branchCount": [
-     15,
-     25
+     7,
+     11
     ],
     "branchInclinationDegrees": [
-     22,
-     48
+     12,
+     28
     ],
     "trunkCurvature": [
-     0.025,
-     0.12
+     0.03,
+     0.1
     ],
     "branchCurvature": [
-     0.05,
-     0.17
+     0.1,
+     0.23
     ],
     "trunkInclinationDegrees": [
      0,
      5
     ],
     "trunkTaper": [
-     0.12,
-     0.28
+     0.7,
+     0.86
     ],
     "branchTaper": [
-     0.18,
-     0.36
+     0.68,
+     0.84
     ],
     "branchAsymmetry": [
      0.15,
      0.33
     ],
     "baseFlare": [
-     0,
-     0.1
+     0.02,
+     0.16
     ],
     "sizeVariation": [
      0,
      0
+    ],
+    "woodyPadFramework": [
+     1,
+     1
     ]
    }
   },
   "foliage": {
-   "family": "none",
-   "ranges": {}
+   "family": "succulent-pads",
+   "ranges": {
+    "lengthMeters": [
+     0.38,
+     0.55
+    ],
+    "widthMeters": [
+     0.24,
+     0.36
+    ],
+    "clusterMeters": [
+     0.5,
+     0.5
+    ],
+    "density": [
+     4,
+     6
+    ],
+    "leafletCount": [
+     3,
+     5
+    ],
+    "curvature": [
+     0.02,
+     0.06
+    ],
+    "droop": [
+     0,
+     8
+    ],
+    "orientation": [
+     32,
+     48
+    ],
+    "distribution": [
+     0.62,
+     0.85
+    ],
+    "sizeVariation": [
+     0.1,
+     0.22
+    ],
+    "angularVariation": [
+     0.3,
+     0.48
+    ],
+    "coverage": [
+     1,
+     1
+    ],
+    "growth": [
+     1,
+     1
+    ]
+   }
   },
   "bark": {
-   "family": "green-succulent-epidermis",
+   "family": "reddish-papery",
    "ranges": {
     "variation": [
      0.08,
@@ -4776,13 +4839,14 @@ export const southAmericanTreePresets = [
   "research": {
    "status": "provisional-regional-calibration",
    "botanical": [
-    "https://datazone.darwinfoundation.org/en/checklist/?species=1280"
+    "https://datazone.darwinfoundation.org/en/checklist/?species=1280",
+    "https://datazone.darwinfoundation.org/en/checklist/?species=241"
    ],
    "photographs": [
     "https://datazone.darwinfoundation.org/en/checklist/?species=241"
    ],
-   "notes": "Inspected Tortuga Bay arborescent form photo; pads above thick clear bole; single green bark cannot reproduce orange mature trunk.",
-   "visualScale": "Photosynthetic stems are skeleton geometry."
+   "notes": "Owner visual correction: mature orange-brown flaky woody trunk, spreading woody branches and rounded flattened green stem pads. Charles Darwin Foundation describes this mature morphology. Existing reddish papery bark is an approximation; spines, fruit and fine areoles are not modeled. Pad clusters use existing succulent optical material and instancing; not biological leaves.",
+   "visualScale": "Pad length and width are artistic visual dimensions of flattened photosynthetic stems; clustered pads are rendered independently of woody bark."
   }
  },
  {

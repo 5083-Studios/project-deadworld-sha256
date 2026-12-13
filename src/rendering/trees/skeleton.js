@@ -146,13 +146,14 @@ export function generateTreeSkeleton(family, seed, options={}) {
   const f=Object.hasOwn(families,family)?families[family]:null;
   if(!f||!Number.isInteger(seed)||seed<0||seed>0xffffffff)throw new RangeError("Unknown family or invalid uint32 seed");
   const defaults=treeSkeletonDefaults(family);
-  const limits={crownStart:[0,f.pattern==="crown"?1:.95,defaults.crownStart],trunkInclinationDegrees:[0,60,0],trunkCurvature:[0,1,defaults.trunkCurvature],branchCurvature:[0,1,defaults.branchCurvature],branchInclinationDegrees:[-90,90,defaults.branchInclinationDegrees],trunkTaper:[0,1,defaults.trunkTaper],branchTaper:[0,1,defaults.branchTaper],branchAsymmetry:[0,1,defaults.branchAsymmetry],heightMeters:[.25,120,10],diameterMeters:[.015,12,.45],spreadFactor:[.05,3,1],branchCount:[0,32,f.count],sizeVariation:[0,.45,.20],baseFlare:[0,2,f.pattern==="emergent"?1.5:0]};
+  const limits={crownStart:[0,f.pattern==="crown"?1:.95,defaults.crownStart],trunkInclinationDegrees:[0,60,0],trunkCurvature:[0,1,defaults.trunkCurvature],branchCurvature:[0,1,defaults.branchCurvature],branchInclinationDegrees:[-90,90,defaults.branchInclinationDegrees],trunkTaper:[0,1,defaults.trunkTaper],branchTaper:[0,1,defaults.branchTaper],branchAsymmetry:[0,1,defaults.branchAsymmetry],heightMeters:[.25,120,10],diameterMeters:[.015,12,.45],spreadFactor:[.05,3,1],branchCount:[0,32,f.count],sizeVariation:[0,.45,.20],baseFlare:[0,2,f.pattern==="emergent"?1.5:0],woodyPadFramework:[0,1,0]};
   for(const k of Object.keys(options))if(!Object.hasOwn(limits,k))throw new RangeError("Unknown skeleton option "+k);
   const p={}; for(const [k,[min,max,def]] of Object.entries(limits)){
     const v=options[k]??def;if(!Number.isFinite(v)||v<min||v>max)throw new RangeError(k);p[k]=v;
   }
   if(!Number.isInteger(p.branchCount)||(f.pattern==="crown"&&p.branchCount!==0))throw new RangeError("branchCount");
   if((f.pattern==="crown"&&p.crownStart!==1)||(f.pattern==="basal"&&p.crownStart!==0))throw new RangeError("Family crownStart is fixed");
+  if(!Number.isInteger(p.woodyPadFramework)||(p.woodyPadFramework&&f.pattern!=="pads"))throw RangeError("woodyPadFramework");
   if(p.diameterMeters>p.heightMeters)throw new RangeError("diameter exceeds height");
   const r=seedRandom(seed), phase=r()*Math.PI*2, size=1+(r()*2-1)*p.sizeVariation;
   const h=p.heightMeters*size, radius=p.diameterMeters*.5*Math.pow(size,.85);
@@ -196,7 +197,20 @@ export function generateTreeSkeleton(family, seed, options={}) {
     b[0]-=Math.sin(ang)*bend;b[2]+=Math.cos(ang)*bend;return b;
   }
   if(f.pattern==="crown")socket(root,top);
-  else if(f.pattern==="pads"){
+  else if(f.pattern==="pads"&&p.woodyPadFramework){
+    // Woody mature framework; green pad clusters use the foliage pipeline.
+    // Primary support axes and their attachment sites survive low LOD.
+    for(let i=0;i<p.branchCount;i++){
+      const k=nearest(attachment[i]),a=trunk[k],ang=phase+i*2.399963+(r()-.5)*p.branchAsymmetry*2;
+      const len=h*.32*p.spreadFactor*(1+(r()-.5)*p.branchAsymmetry);
+      const d=displacement(a,len,p.branchInclinationDegrees,ang);
+      const mid=curved(a,d,.55,ang),end=add(a,d);
+      const br=Math.min(tr[k]*.72,radius*.42);
+      const id=axis(root,1,"branch",[a,mid,end],[br,br*.67,br*Math.max(.12,tipRatio)]);
+      socket(id,1,"pad");socket(id,2,"pad");
+    }
+    socket(root,top,"pad");
+  }else if(f.pattern==="pads"){
     // Flattened photosynthetic stems, not leaves. Successive pads overlap at nodes.
     for(let i=0;i<p.branchCount;i++){
       const parent=i<3?root:Math.min(paths.length-1,1+Math.floor((i-3)/2)),pa=paths[parent];

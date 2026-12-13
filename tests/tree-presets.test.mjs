@@ -62,7 +62,7 @@ assert.deepEqual(jequitiba.species.map(s=>s.scientificName),["Cariniana legalis"
 const taxa=treePresets.flatMap(p=>p.species.map(s=>s.scientificName.toLowerCase()));
 assert.equal(new Set(taxa).size,taxa.length);
 for(const id of ["ceiba-pentandra","rhizophora-mangle","swietenia-macrophylla"])assert.equal(treePresets.filter(p=>p.id===id).length,1);
-assert.deepEqual(sampleTreePreset("opuntia-echios",42).foliageOptions,{});
+assert.equal(sampleTreePreset("opuntia-echios",42).foliageFamily,"succulent-pads");
 assert.equal(sampleTreePreset("cereus-jamacaru",42).foliageFamily,"none");
 assert.equal(generatePresetTree("bertholletia-excelsa",42,{coverage:0,growth:1,senescence:0}).foliage.instances.length,0);
 assert.ok(generatePresetTree("bertholletia-excelsa",42).foliage.instances.length>0);
@@ -86,5 +86,31 @@ for(const seed of [0,1,42,57,123456,4294967295]){
   const e=ids.map(id=>elevation(byId.get(id)));
   assert.ok(Math.min(...e)<-.35&&Math.max(...e)>.35,"pinnate crown layers "+lod);
   assert.ok(ids.some(id=>byId.get(id).slot%3===1),"middle layer retained");
+ }
+}
+
+// Owner-approved wax palm and mature tree cactus corrections.
+for(const seed of [0,1,42,57,123456,4294967295]){
+ const t=generatePresetTree("ceroxylon-quindiuense",seed),n=t.foliage.instances.length;
+ assert.ok(t.skeleton.heightMeters>=18&&t.skeleton.heightMeters<=32&&n>=22&&n<=30);
+ const byId=new Map(t.foliage.instances.map(i=>[i.id,i]));
+ for(const lod of ["detailed","medium","low"]){
+  const f=buildOptimizedTreeFoliageLod(t.foliage,lod),ids=f.batches.flatMap(b=>b.instanceIds);
+  assert.equal(ids.length,lod==="low"?Math.ceil(n/2):n);
+  const e=ids.map(id=>{const m=byId.get(id).matrix;return m[9]/Math.hypot(...m.slice(8,11));});
+  assert.ok(Math.min(...e)<-.3&&Math.max(...e)>.35,"wax palm layered crown");
+ }
+ const o=generatePresetTree("opuntia-echios",seed);
+ assert.equal(o.config.barkMaterial,"reddish-papery");assert.equal(o.config.foliageMaterial,"succulent");
+ assert.equal(o.skeleton.paths.length,1+o.config.skeletonOptions.branchCount);
+ assert.ok(o.skeleton.paths.slice(1).every(a=>a.kind==="branch"&&a.order===1));
+ assert.ok(o.skeleton.sockets.every(s=>s.kind==="pad"));
+ assert.ok(o.foliage.instances.length>=60);
+ const seen=new Set(o.foliage.instances.map(i=>i.id));let prior=Infinity;
+ for(const lod of ["detailed","medium","low"]){
+  const f=buildOptimizedTreeFoliageLod(o.foliage,lod);
+  assert.ok(f.triangles>0&&f.triangles<=prior);prior=f.triangles;
+  assert.ok(f.batches.every(b=>b.geometry.positions.every(Number.isFinite)&&b.geometry.normals.every(Number.isFinite)&&b.instanceIds.every(id=>seen.has(id))));
+  assert.ok(f.batches.every(b=>b.textured===(lod!=="detailed")));
  }
 }

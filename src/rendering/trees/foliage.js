@@ -14,7 +14,8 @@ const specs={
   "pinnate-fronds": ["frond",2.8,.75,1,12,20,.4],
   "fan-fronds": ["fan",1.8,1.5,1,10,12,.25],
   "fern-fronds": ["fern",1.9,.65,1,12,14,.45],
-  "succulent-rosettes": ["rosette",.95,.13,1,18,1,.15]
+  "succulent-rosettes": ["rosette",.95,.13,1,18,1,.15],
+  "succulent-pads": ["pad",.38,.24,.5,4,3,.04]
 };
 const freeze=o=>Object.freeze(o);
 export const foliageFamilies=freeze(Object.fromEntries(Object.entries(specs).map(([k,[shape,length,width,cluster,density,leaflets,curvature]])=>[k,freeze({shape,lengthMeters:length,widthMeters:width,clusterMeters:cluster,density,leafletCount:leaflets,curvature})])));
@@ -23,6 +24,7 @@ const conifer=new Set(["needle-clusters","needle-sprays","scale-sprays"]);
 export function compatibleFoliage(skeletonFamily, socketKind, family){
   if(family==="none")return true;
   if(!Object.hasOwn(specs,family))return false;
+  if(family==="succulent-pads")return skeletonFamily==="segmented-succulent"&&socketKind==="pad";
   if(socketKind==="frond")return terminal.has(family);
   if(socketKind!=="leaf"&&socketKind!=="needle-or-leaf")return false;
   if(family==="succulent-rosettes")return ["multi-stem","tortuous","decurrent"].includes(skeletonFamily);
@@ -112,7 +114,38 @@ function geometry(family,p,lod){
     }
     blade(add(o,mul(z,l*.88)),z,l*.14,w*.12,p.curvature);
   }
-  if(shape==="frond"||shape==="fern"){
+  if(shape==="pad"){
+    // Connected rounded flattened stem segments, not leaves.
+    const rings=detail?8:medium?6:4,sides=detail?10:medium?8:6;
+    function pad(o,d,l,w){
+      const [x,y,z]=basis(d),base=positions.length/3,thickness=w*.13;
+      for(let j=0;j<=rings;j++){
+        const t=j/rings,a=Math.PI*t,radial=Math.sin(a),along=l*(1-Math.cos(a))*.5;
+        for(let i=0;i<=sides;i++){
+          const q=2*Math.PI*i/sides,c=Math.cos(q),s=Math.sin(q);
+          const local=add(mul(x,w*.5*radial*c),mul(y,thickness*.5*radial*s));
+          positions.push(...add(o,add(mul(z,along),add(local,mul(y,-p.curvature*l*t*t)))));
+          normals.push(...unit(add(add(mul(x,radial*c/(w*.5)),mul(y,radial*s/(thickness*.5))),mul(z,-Math.cos(a)/(l*.5)))));
+          uvs.push(i/sides,t);
+        }
+      }
+      for(let j=0;j<rings;j++)for(let i=0;i<sides;i++){
+        const a=base+j*(sides+1)+i,b=a+sides+1;
+        if(j>0)indices.push(a,a+1,b);
+        if(j<rings-1)indices.push(a+1,b+1,b);
+      }
+      return add(o,add(mul(z,l*.91),mul(y,-p.curvature*l*.82)));
+    }
+    const tip=pad([0,0,0],[0,0,1],L,W),count=Math.min(5,p.leafletCount);
+    if(count>1){
+      const a=pad(tip,[-.65,.13,1],L*.88,W*.85);
+      if(count>2){
+        const b=pad(tip,[.65,-.1,1],L*.9,W*.87);
+        if(count>3)pad(a,[-.36,-.12,1],L*.72,W*.72);
+        if(count>4)pad(b,[.34,.2,1],L*.74,W*.74);
+      }
+    }
+  }else if(shape==="frond"||shape==="fern"){
     // Long curved rachis and tapered paired pinnae along the arc.
     const n=reduced(p.leafletCount);
     const root=t=>[0,-p.curvature*L*t*t,L*t];
@@ -201,7 +234,7 @@ export const MAX_FOLIAGE_TRIANGLES_PER_SPECIMEN=1000000;
 // A layered palm crown has only one socket; retain more of its frond population.
 // Legacy pinnate presets with zero layering keep their prior LOD subsets.
 export function foliageLodStep(family,lod,crownLayering=0){
- const fullCrown=family==="fan-fronds"||(family==="pinnate-fronds"&&crownLayering>0);
+ const fullCrown=family==="fan-fronds"||family==="succulent-pads"||(family==="pinnate-fronds"&&crownLayering>0);
  return lod==="detailed"?1:fullCrown?(lod==="medium"?1:2):(lod==="medium"?2:4);
 }
 export function buildTreeFoliageLod(foliage,lod){

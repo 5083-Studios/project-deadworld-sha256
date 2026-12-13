@@ -12,7 +12,7 @@ for(const p of treePresets){
  if(byId.has(p.id))throw Error("Duplicate tree identity: "+p.id);
  byId.set(p.id,p);
  for(const s of p.species){const k=s.scientificName.toLowerCase();if(taxa.has(k))throw Error("Duplicate taxon: "+k);taxa.add(k);}
- if(!Object.hasOwn(treeSkeletonFamilies,p.skeleton.family)||!compatibleFoliage(p.skeleton.family,treeSkeletonFamilies[p.skeleton.family].socket,p.foliage.family)||!Object.hasOwn(barkMaterials,p.bark.family)||!Object.hasOwn(foliageMaterials,p.material.family))throw Error("Invalid preset family: "+p.id);
+ if(!Object.hasOwn(treeSkeletonFamilies,p.skeleton.family)||!compatibleFoliage(p.skeleton.family,p.skeleton.ranges.woodyPadFramework?.[0]===1&&p.skeleton.family==="segmented-succulent"?"pad":treeSkeletonFamilies[p.skeleton.family].socket,p.foliage.family)||!Object.hasOwn(barkMaterials,p.bark.family)||!Object.hasOwn(foliageMaterials,p.material.family))throw Error("Invalid preset family: "+p.id);
  for(const group of [p.skeleton,p.foliage,p.bark,p.material])for(const [key,v] of Object.entries(group.ranges)){
   if(!Array.isArray(v)||v.length!==2||!v.every(Number.isFinite)||v[0]>v[1])throw Error("Invalid preset range: "+p.id+" "+key);
  }

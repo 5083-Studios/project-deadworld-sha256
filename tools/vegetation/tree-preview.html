@@ -32,6 +32,7 @@
 <label for="flare">Base flare <output id="flareValue"></output></label><input id="flare" type="range" min="0" max="2" step=".01" value="0">
 <label for="sizeJitter">Additional skeleton size variation <output id="sizeJitterValue"></output></label><input id="sizeJitter" type="range" min="0" max=".45" step=".01" value=".2">
 <label for="branches">Primary branches <output id="branchesValue"></output></label><input id="branches" type="range" min="0" max="32" step="1" value="18">
+<label><input id="woodyPads" type="checkbox"> Woody framework for segmented cactus</label>
 <hr><label for="foliage">Compatible foliage family</label><select id="foliage"></select>
 <p>Preset blade sizes for nonterminal foliage are render proxies for omitted fine twigs and leaves, not literal botanical measurements. Palm and fern lengths include the frond stalk.</p><div id="foliageControls"></div>
 <label><input id="showFoliage" type="checkbox" checked> Show foliage</label>
@@ -287,7 +288,7 @@ const rgbHex=rgb=>"#"+rgb.map(x=>Math.round(x*255).toString(16).padStart(2,"0"))
 const hexRgb=h=>[1,3,5].map(i=>parseInt(h.slice(i,i+2),16)/255);
 function materialId(){
  if($("material").value!=="auto")return $("material").value;
- return ({"lobed-broadleaf":"red-deciduous","leathery-broadleaf":"tropical-glossy","narrow-lanceolate":"sclerophyll","needle-clusters":"dark-needles","needle-sprays":"dark-needles","scale-sprays":"scale-foliage","pinnate-fronds":"palm","fan-fronds":"palm","fern-fronds":"fern","succulent-rosettes":"succulent","bipinnate-compound":"dry-deciduous"})[$("foliage").value]||"temperate-deciduous";
+ return ({"lobed-broadleaf":"red-deciduous","leathery-broadleaf":"tropical-glossy","narrow-lanceolate":"sclerophyll","needle-clusters":"dark-needles","needle-sprays":"dark-needles","scale-sprays":"scale-foliage","pinnate-fronds":"palm","fan-fronds":"palm","fern-fronds":"fern","succulent-rosettes":"succulent","succulent-pads":"succulent","bipinnate-compound":"dry-deciduous"})[$("foliage").value]||"temperate-deciduous";
 }
 function materialDefaultsUI(){
  const preset=foliageMaterials[materialId()];
@@ -339,11 +340,11 @@ function foliageDefaultsUI(){
  }
 }
 function foliageChoices(){
- const family=$("family").value,kind=treeSkeletonFamilies[family].socket,previous=$("foliage").value;
+ const family=$("family").value,kind=family==="segmented-succulent"&&$("woodyPads").checked?"pad":treeSkeletonFamilies[family].socket,previous=$("foliage").value;
  const names=Object.keys(foliageFamilies).filter(f=>compatibleFoliage(family,kind,f));
  $("foliage").replaceChildren();
  for(const name of ["none",...names]){const o=document.createElement("option");o.value=o.textContent=name;$("foliage").append(o);}
- const preferred=kind==="frond"?"pinnate-fronds":kind==="needle-or-leaf"?"needle-sprays":family==="columnar"?"scale-sprays":"simple-broadleaf";
+ const preferred=kind==="pad"?"succulent-pads":kind==="frond"?"pinnate-fronds":kind==="needle-or-leaf"?"needle-sprays":family==="columnar"?"scale-sprays":"simple-broadleaf";
  $("foliage").value=names.includes(previous)?previous:names.includes(preferred)?preferred:"none";
  foliageDefaultsUI();if($("material").value==="auto")materialDefaultsUI();
 }
@@ -351,6 +352,7 @@ function familyDefaults(){
  const f=treeSkeletonFamilies[$("family").value];
  $("branches").value=f.count;$("branches").disabled=f.pattern==="crown";
  $("diameter").value=f.pattern==="arms"?.9:f.pattern==="pads"?.7:f.pattern==="crown"?.4:.45;
+ $("woodyPads").checked=false;$("woodyPads").disabled=f.pattern!=="pads";
  const defaults=treeSkeletonDefaults($("family").value);
  $("flare").value=f.pattern==="emergent"?1.5:0;$("sizeJitter").value=.2;
  $("crown").max=f.pattern==="crown"?100:95;
@@ -364,7 +366,7 @@ function regenerate(){
   const height=Number($("height").value);
   $("diameter").max=Math.min(12,height);
   if(Number($("diameter").value)>height)$("diameter").value=height;
-  const opt={heightMeters:height,diameterMeters:Number($("diameter").value),spreadFactor:Number($("spread").value),branchCount:Number($("branches").value),baseFlare:Number($("flare").value),sizeVariation:Number($("sizeJitter").value)};
+  const opt={heightMeters:height,diameterMeters:Number($("diameter").value),spreadFactor:Number($("spread").value),branchCount:Number($("branches").value),baseFlare:Number($("flare").value),sizeVariation:Number($("sizeJitter").value),woodyPadFramework:$("woodyPads").checked?1:0};
   for(const [id,key,factor] of structuralFields)opt[key]=Number($(id).value)/factor;
   const seed=Number($("seed").value);
   if(!$("seed").value||!Number.isInteger(seed)||seed<0||seed>4294967295)throw Error("Enter an integer seed from 0 to 4294967295.");
@@ -534,6 +536,7 @@ function applySelectedPreset({fit=false}={}){
  $("diameter").max=Math.min(12,s.heightMeters);
  for(const [key,value] of Object.entries({height:s.heightMeters,diameter:s.diameterMeters,spread:s.spreadFactor,branches:s.branchCount,flare:s.baseFlare,sizeJitter:s.sizeVariation}))assignRange(key,value);
  for(const [key,field,factor] of structuralFields)assignRange(key,s[field]*factor);
+ $("woodyPads").checked=s.woodyPadFramework===1;foliageChoices();
  $("foliage").value=c.foliageFamily;foliageDefaultsUI();
  for(const [key,value] of Object.entries(c.foliageOptions))assignRange("f-"+key,value);
  $("bark").value=c.barkMaterial;barkDefaultsUI();
@@ -554,6 +557,7 @@ $("preset").addEventListener("change",()=>{applySelectedPreset({fit:true});regen
 $("applyPreset").addEventListener("click",()=>{applySelectedPreset({fit:true});regenerate();});
 $("seed").addEventListener("input",()=>{applySelectedPreset();regenerate();});
 $("family").addEventListener("change",()=>{$("preset").value="";$("presetInfo").textContent="Manual controls";familyDefaults();regenerate();});
+$("woodyPads").addEventListener("change",()=>{foliageChoices();regenerate();});
 $("foliage").addEventListener("change",()=>{foliageDefaultsUI();if($("material").value==="auto")materialDefaultsUI();regenerate();});
 $("material").addEventListener("change",()=>{materialDefaultsUI();regenerate();});
 $("bark").addEventListener("change",()=>{barkDefaultsUI();regenerate();});

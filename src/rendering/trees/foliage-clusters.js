@@ -89,7 +89,7 @@ export function buildOptimizedTreeFoliageLod(foliage,lod,{legacy=false}={}){
  const batches=[];
  // Fan crowns have few large individual fronds, so use a greater solid share
  // at detailed LOD while preserving instancing and the existing card path.
- const divisor=foliage.family==="fan-fronds"?4:8;
+ const divisor=foliage.family==="succulent-pads"?1:foliage.family==="fan-fronds"?4:8;
  const solid=legacy?items:lod==="detailed"?items.filter(x=>(x.socketId+x.slot)%divisor===0):[];
  const textured=legacy?[]:items.filter(x=>lod!=="detailed"||(x.socketId+x.slot)%divisor!==0);
  if(solid.length)batches.push(batch(original.geometry,solid,false,original.geometryKey,foliage.seed));
