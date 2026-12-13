@@ -66,3 +66,49 @@ assert.equal(seasonAt(446,"eschweilera-coriacea",.5).coverage,1);
 assert.ok(seasonAt(525,"spondias-tuberosa",.25).coverage>seasonAt(525,"spondias-tuberosa",.75).coverage);
 assert.ok(seasonAt(572,"tabebuia-aurea",.65).coverage>seasonAt(572,"tabebuia-aurea",.15).coverage);
 console.log("South American profile regressions passed:",regionalIds.length);
+
+// European placement checkpoint: membership, seasonal curves and sparse refugia.
+const europeanIds=[644,645,646,647,648,650,651,654,658,660,661,663,664,665,668,672,674,675,676,678,679,686,689,691,692,708,711,717,719,729,735,774,776,778,780,785,787,788,789,790,792,793,794,795,799,800,801,802,803,805,806,815];
+const europeanCounts=new Map();
+for(const id of europeanIds){
+ const profile=c.profileFor(id);
+ assert.ok(profile,"Missing European ecosystem "+id);
+ assert.equal(profile.name,ecosystemNames.get(id));
+ const patch=generateTreePatch(profile,42,{width:100,depth:100});
+ assert.deepEqual(patch,generateTreePatch(profile,42,{width:100,depth:100}));
+ europeanCounts.set(id,patch.length);
+ const species=new Set(profile.species.map(s=>s.treeId));
+ for(const tree of patch){
+  assert.ok(species.has(tree.treeId));
+  assert.equal(tree.woodland,woodlandAt(profile,42,tree.x,tree.z));
+  for(const phase of [0,.25,.5,.75,1]){
+   assert.ok(Object.values(treeSeason(profile,tree,phase)).every(v=>Number.isFinite(v)&&v>=-1e-9&&v<=1+1e-9));
+  }
+ }
+ for(const s of profile.species)assert.equal(seasonAt(id,s.treeId,.5).coverage,1);
+}
+for(const id of [729,778]){
+ assert.equal(c.profileFor(id).species.length,0);
+ assert.equal(c.profileFor(id).treesPerHectare,0);
+ assert.deepEqual(generateTreePatch(c.profileFor(id),42),[]);
+}
+for(const id of [735,774,776,815]){
+ const profile=c.profileFor(id);
+ assert.ok(profile.species.length>0);
+ assert.ok(profile.treesPerHectare>0);
+ assert.equal(profile.woodland.outsideDensityFraction,0);
+ // Sparse recipes can legitimately have no trees in a particular hectare.
+ let found=false;
+ for(let z=0;z<2000&&!found;z+=50)for(let x=0;x<2000&&!found;x+=50)found=woodlandAt(profile,42,x,z);
+ assert.ok(found,"Missing sparse woodland "+id);
+}
+assert.ok(europeanCounts.get(717)>europeanCounts.get(711));
+assert.ok(europeanCounts.get(686)>europeanCounts.get(805));
+assert.equal(seasonAt(686,"fagus-sylvatica",0).coverage,0);
+assert.equal(seasonAt(689,"larix-decidua",0).coverage,0);
+assert.equal(seasonAt(689,"picea-abies",0).coverage,1);
+assert.equal(seasonAt(645,"laurus-azorica",0).coverage,1);
+assert.equal(seasonAt(790,"quercus-alnifolia",0).coverage,1);
+assert.ok(seasonAt(663,"fagus-sylvatica",.28).coverage>seasonAt(692,"fagus-sylvatica",.28).coverage);
+assert.ok(seasonAt(717,"betula-pubescens",.72).coverage<seasonAt(651,"betula-pubescens",.72).coverage);
+console.log("European profile regressions passed:",europeanIds.length);
