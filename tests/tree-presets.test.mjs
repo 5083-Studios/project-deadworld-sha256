@@ -51,3 +51,18 @@ for(const [id,[length,width]] of Object.entries(sizeRanges)){
  assert.deepEqual(ranges.lengthMeters,length);assert.deepEqual(ranges.widthMeters,width);
 }
 assert.deepEqual(treePresets.find(p=>p.id==="carnegiea-gigantea").foliage.ranges,{});
+
+// South American extension: preserve shared identities and coverage-only preview defaults.
+const regionalIds=["bertholletia-excelsa","caryocar-brasiliense","cereus-jamacaru","araucaria-angustifolia","araucaria-araucana","ceroxylon-quindiuense","copernicia-alba","nothofagus-pumilio","scalesia-pedunculata","opuntia-echios","juania-australis","cyathea-copelandii","vochysia-divergens","phytolacca-dioica"];
+for(const id of regionalIds)assert.ok(treePresets.some(p=>p.id===id),id);
+const acai=treePresets.find(p=>p.id==="euterpe-oleracea");
+assert.deepEqual(acai.species.map(s=>s.scientificName),["Euterpe oleracea","Euterpe precatoria","Euterpe edulis"]);
+const jequitiba=treePresets.find(p=>p.id==="cariniana-legalis");
+assert.deepEqual(jequitiba.species.map(s=>s.scientificName),["Cariniana legalis","Cariniana estrellensis"]);
+const taxa=treePresets.flatMap(p=>p.species.map(s=>s.scientificName.toLowerCase()));
+assert.equal(new Set(taxa).size,taxa.length);
+for(const id of ["ceiba-pentandra","rhizophora-mangle","swietenia-macrophylla"])assert.equal(treePresets.filter(p=>p.id===id).length,1);
+assert.deepEqual(sampleTreePreset("opuntia-echios",42).foliageOptions,{});
+assert.equal(sampleTreePreset("cereus-jamacaru",42).foliageFamily,"none");
+assert.equal(generatePresetTree("bertholletia-excelsa",42,{coverage:0,growth:1,senescence:0}).foliage.instances.length,0);
+assert.ok(generatePresetTree("bertholletia-excelsa",42).foliage.instances.length>0);
