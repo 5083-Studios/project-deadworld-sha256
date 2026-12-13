@@ -1,0 +1,198 @@
+# North American tree identity research — initial checkpoint
+
+Scope inventory uses the first 190 profiles of the existing grass expansion only if the previous regional ordering is preserved. Nearctic entries are IDs 324–438; remaining listed entries are the prior grass task's Neotropical selection, not a fresh polygon intersection. This list is a research checklist, not tree occurrence or placement data. Every entry remains pending a tree-specific species inventory. No ecoregion is declared complete or treeless based solely on its name.
+
+Initial catalog: 16 separate species identities. Botanical and visual references are per-record links; initial visual calibration is artistic, not measurements of every parameter or full bark/leaf photo review. No photographs copied into the repository. Full regional coverage and review remain open.
+
+190 candidate IDs from the existing regional ordering (verify this order before relying on it):
+
+- 324: Sonoran-Sinaloan subtropical dry forest — pending tree inventory
+- 325: Bermuda subtropical conifer forests — pending tree inventory
+- 326: Sierra Madre Occidental pine-oak forests — pending tree inventory
+- 327: Sierra Madre Oriental pine-oak forests — pending tree inventory
+- 328: Allegheny Highlands forests — pending tree inventory
+- 329: Appalachian mixed mesophytic forests — pending tree inventory
+- 330: Appalachian Piedmont forests — pending tree inventory
+- 331: Appalachian-Blue Ridge forests — pending tree inventory
+- 332: East Central Texas forests — pending tree inventory
+- 333: Eastern Canadian Forest-Boreal transition — pending tree inventory
+- 334: Eastern Great Lakes lowland forests — pending tree inventory
+- 335: Gulf of St. Lawrence lowland forests — pending tree inventory
+- 336: Interior Plateau US Hardwood Forests — pending tree inventory
+- 337: Mississippi lowland forests — pending tree inventory
+- 338: New England-Acadian forests — pending tree inventory
+- 339: Northeast US Coastal forests — pending tree inventory
+- 340: Ozark Highlands mixed forests — pending tree inventory
+- 341: Ozark Mountain forests — pending tree inventory
+- 342: Southern Great Lakes forests — pending tree inventory
+- 343: Upper Midwest US forest-savanna transition — pending tree inventory
+- 344: Western Great Lakes forests — pending tree inventory
+- 345: Alberta-British Columbia foothills forests — pending tree inventory
+- 346: Arizona Mountains forests — pending tree inventory
+- 347: Atlantic coastal pine barrens — pending tree inventory
+- 348: Blue Mountains forests — pending tree inventory
+- 349: British Columbia coastal conifer forests — pending tree inventory
+- 350: Central British Columbia Mountain forests — pending tree inventory
+- 351: Central Pacific Northwest coastal forests — pending tree inventory
+- 352: Central-Southern Cascades Forests — pending tree inventory
+- 353: Colorado Rockies forests — pending tree inventory
+- 354: Eastern Cascades forests — pending tree inventory
+- 355: Fraser Plateau and Basin conifer forests — pending tree inventory
+- 356: Great Basin montane forests — pending tree inventory
+- 357: Klamath-Siskiyou forests — pending tree inventory
+- 358: North Cascades conifer forests — pending tree inventory
+- 359: Northern California coastal forests — pending tree inventory
+- 360: Northern Pacific Alaskan coastal forests — pending tree inventory
+- 361: Northern Rockies conifer forests — pending tree inventory
+- 362: Okanogan dry forests — pending tree inventory
+- 363: Piney Woods — pending tree inventory
+- 364: Puget lowland forests — pending tree inventory
+- 365: Queen Charlotte Islands conifer forests — pending tree inventory
+- 366: Sierra Nevada forests — pending tree inventory
+- 367: South Central Rockies forests — pending tree inventory
+- 368: Wasatch and Uinta montane forests — pending tree inventory
+- 369: Alaska Peninsula montane taiga — pending tree inventory
+- 370: Central Canadian Shield forests — pending tree inventory
+- 371: Cook Inlet taiga — pending tree inventory
+- 372: Copper Plateau taiga — pending tree inventory
+- 373: Eastern Canadian forests — pending tree inventory
+- 374: Eastern Canadian Shield taiga — pending tree inventory
+- 375: Interior Alaska-Yukon lowland taiga — pending tree inventory
+- 376: Mid-Canada Boreal Plains forests — pending tree inventory
+- 377: Midwest Canadian Shield forests — pending tree inventory
+- 378: Muskwa-Slave Lake taiga — pending tree inventory
+- 379: Northern Canadian Shield taiga — pending tree inventory
+- 380: Northern Cordillera forests — pending tree inventory
+- 381: Northwest Territories taiga — pending tree inventory
+- 382: Southern Hudson Bay taiga — pending tree inventory
+- 383: Watson Highlands taiga — pending tree inventory
+- 384: Western Gulf coastal grasslands — pending tree inventory
+- 385: California Central Valley grasslands — pending tree inventory
+- 386: Canadian Aspen forests and parklands — pending tree inventory
+- 387: Central US forest-grasslands transition — pending tree inventory
+- 388: Central Tallgrass prairie — pending tree inventory
+- 389: Central-Southern US mixed grasslands — pending tree inventory
+- 390: Cross-Timbers savanna-woodland — pending tree inventory
+- 391: Edwards Plateau savanna — pending tree inventory
+- 392: Flint Hills tallgrass prairie — pending tree inventory
+- 393: Mid-Atlantic US coastal savannas — pending tree inventory
+- 394: Montana Valley and Foothill grasslands — pending tree inventory
+- 395: Nebraska Sand Hills mixed grasslands — pending tree inventory
+- 396: Northern Shortgrass prairie — pending tree inventory
+- 397: Northern Tallgrass prairie — pending tree inventory
+- 398: Palouse prairie — pending tree inventory
+- 399: Southeast US conifer savannas — pending tree inventory
+- 400: Southeast US mixed woodlands and savannas — pending tree inventory
+- 401: Texas blackland prairies — pending tree inventory
+- 402: Western shortgrass prairie — pending tree inventory
+- 403: Willamette Valley oak savanna — pending tree inventory
+- 404: Ahklun and Kilbuck Upland Tundra — pending tree inventory
+- 405: Alaska-St. Elias Range tundra — pending tree inventory
+- 406: Aleutian Islands tundra — pending tree inventory
+- 407: Arctic coastal tundra — pending tree inventory
+- 408: Arctic foothills tundra — pending tree inventory
+- 409: Beringia lowland tundra — pending tree inventory
+- 410: Beringia upland tundra — pending tree inventory
+- 411: Brooks-British Range tundra — pending tree inventory
+- 412: Canadian High Arctic tundra — pending tree inventory
+- 413: Canadian Low Arctic tundra — pending tree inventory
+- 414: Canadian Middle Arctic Tundra — pending tree inventory
+- 415: Davis Highlands tundra — pending tree inventory
+- 416: Interior Yukon-Alaska alpine tundra — pending tree inventory
+- 417: Kalaallit Nunaat Arctic steppe — pending tree inventory
+- 418: Kalaallit Nunaat High Arctic tundra — pending tree inventory
+- 419: Ogilvie-MacKenzie alpine tundra — pending tree inventory
+- 420: Pacific Coastal Mountain icefields and tundra — pending tree inventory
+- 421: Torngat Mountain tundra — pending tree inventory
+- 422: California coastal sage and chaparral — pending tree inventory
+- 423: California interior chaparral and woodlands — pending tree inventory
+- 424: California montane chaparral and woodlands — pending tree inventory
+- 425: Santa Lucia Montane Chaparral & Woodlands — pending tree inventory
+- 426: Baja California desert — pending tree inventory
+- 427: Central Mexican matorral — pending tree inventory
+- 428: Chihuahuan desert — pending tree inventory
+- 429: Colorado Plateau shrublands — pending tree inventory
+- 430: Great Basin shrub steppe — pending tree inventory
+- 431: Gulf of California xeric scrub — pending tree inventory
+- 432: Meseta Central matorral — pending tree inventory
+- 433: Mojave desert — pending tree inventory
+- 434: Snake-Columbia shrub steppe — pending tree inventory
+- 435: Sonoran desert — pending tree inventory
+- 436: Tamaulipan matorral — pending tree inventory
+- 437: Tamaulipan mezquital — pending tree inventory
+- 438: Wyoming Basin shrub steppe — pending tree inventory
+- 449: Cayos Miskitos-San Andrés and Providencia moist forests — pending tree inventory
+- 450: Central American Atlantic moist forests — pending tree inventory
+- 451: Central American montane forests — pending tree inventory
+- 452: Chiapas montane forests — pending tree inventory
+- 453: Chimalapas montane forests — pending tree inventory
+- 454: Chocó-Darién moist forests — pending tree inventory
+- 455: Cocos Island moist forests — pending tree inventory
+- 456: Cordillera La Costa montane forests — pending tree inventory
+- 458: Costa Rican seasonal moist forests — pending tree inventory
+- 459: Cuban moist forests — pending tree inventory
+- 461: Eastern Panamanian montane forests — pending tree inventory
+- 468: Hispaniolan moist forests — pending tree inventory
+- 470: Isthmian-Atlantic moist forests — pending tree inventory
+- 471: Isthmian-Pacific moist forests — pending tree inventory
+- 472: Jamaican moist forests — pending tree inventory
+- 475: Leeward Islands moist forests — pending tree inventory
+- 487: Oaxacan montane forests — pending tree inventory
+- 489: Pantanos de Centla — pending tree inventory
+- 494: Petén-Veracruz moist forests — pending tree inventory
+- 495: Puerto Rican moist forests — pending tree inventory
+- 501: Sierra de los Tuxtlas — pending tree inventory
+- 502: Sierra Madre de Chiapas moist forests — pending tree inventory
+- 506: Talamancan montane forests — pending tree inventory
+- 510: Trinidad and Tobago moist forest — pending tree inventory
+- 514: Veracruz moist forests — pending tree inventory
+- 515: Veracruz montane forests — pending tree inventory
+- 517: Windward Islands moist forests — pending tree inventory
+- 519: Yucatán moist forests — pending tree inventory
+- 521: Bajío dry forests — pending tree inventory
+- 522: Balsas dry forests — pending tree inventory
+- 527: Central American dry forests — pending tree inventory
+- 528: Chiapas Depression dry forests — pending tree inventory
+- 530: Cuban dry forests — pending tree inventory
+- 532: Hispaniolan dry forests — pending tree inventory
+- 533: Islas Revillagigedo dry forests — pending tree inventory
+- 534: Jalisco dry forests — pending tree inventory
+- 535: Jamaican dry forests — pending tree inventory
+- 537: Lesser Antillean dry forests — pending tree inventory
+- 541: Panamanian dry forests — pending tree inventory
+- 543: Puerto Rican dry forests — pending tree inventory
+- 544: Sierra de la Laguna dry forests — pending tree inventory
+- 545: Sinaloan dry forests — pending tree inventory
+- 547: Southern Pacific dry forests — pending tree inventory
+- 548: Trinidad and Tobago dry forest — pending tree inventory
+- 550: Veracruz dry forests — pending tree inventory
+- 551: Yucatán dry forests — pending tree inventory
+- 552: Bahamian pineyards — pending tree inventory
+- 553: Central American pine-oak forests — pending tree inventory
+- 554: Cuban pine forests — pending tree inventory
+- 555: Hispaniolan pine forests — pending tree inventory
+- 556: Sierra de la Laguna pine-oak forests — pending tree inventory
+- 557: Sierra Madre de Oaxaca pine-oak forests — pending tree inventory
+- 558: Sierra Madre del Sur pine-oak forests — pending tree inventory
+- 559: Trans-Mexican Volcanic Belt pine-oak forests — pending tree inventory
+- 564: Belizian pine savannas — pending tree inventory
+- 568: Clipperton Island shrub and grasslands — pending tree inventory
+- 573: Miskito pine forests — pending tree inventory
+- 579: Cuban wetlands — pending tree inventory
+- 580: Enriquillo wetlands — pending tree inventory
+- 581: Everglades flooded grasslands — pending tree inventory
+- 597: Araya and Paria xeric scrub — pending tree inventory
+- 599: Caribbean shrublands — pending tree inventory
+- 600: Cuban cactus scrub — pending tree inventory
+- 602: Guajira-Barranquilla xeric scrub — pending tree inventory
+- 603: La Costa xeric shrublands — pending tree inventory
+- 605: Motagua Valley thornscrub — pending tree inventory
+- 606: Paraguaná xeric scrub — pending tree inventory
+- 607: San Lucan xeric scrub — pending tree inventory
+- 610: Tehuacán Valley matorral — pending tree inventory
+- 611: Amazon-Orinoco-Southern Caribbean mangroves — pending tree inventory
+- 612: Bahamian-Antillean mangroves — pending tree inventory
+- 613: Mesoamerican Gulf-Caribbean mangroves — pending tree inventory
+- 614: Northern Mesoamerican Pacific mangroves — pending tree inventory
+- 615: South American Pacific mangroves — pending tree inventory
+- 617: Southern Mesoamerican Pacific mangroves — pending tree inventory

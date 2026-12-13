@@ -11,13 +11,16 @@
 <body>
 <header><h1>Deadworld / Tree and foliage pilot</h1><p>Actual skeleton, bark materials, phenology-driven foliage and optimized instanced clusters. Drag to orbit; scroll to zoom.</p></header>
 <main><aside>
+<label for="presetSearch">Search real-world presets</label><input id="presetSearch" type="search" placeholder="Common or scientific name" style="width:100%">
+<label for="preset">Tree identity</label><select id="preset"><option value="">Manual family configuration</option></select>
+<button id="applyPreset">Apply preset / restore sampled values</button><p id="presetInfo" style="overflow-wrap:anywhere"></p>
 <label for="family">Skeleton family</label><select id="family"></select>
 <label for="lod">Mesh LOD</label><select id="lod"><option>detailed</option><option>medium</option><option>low</option><option>impostor</option></select>
 <label for="seed">Specimen seed (uint32)</label><input id="seed" type="number" min="0" max="4294967295" step="1" value="42">
 <button id="next">Next specimen</button>
-<label for="height">Nominal height (m) <output id="heightValue"></output></label><input id="height" type="range" min=".5" max="40" step=".25" value="10">
-<label for="diameter">Nominal diameter (m) <output id="diameterValue"></output></label><input id="diameter" type="range" min=".05" max="3" step=".05" value=".45">
-<label for="spread">Branch spread <output id="spreadValue"></output></label><input id="spread" type="range" min=".1" max="2" step=".05" value="1">
+<label for="height">Nominal height (m) <output id="heightValue"></output></label><input id="height" type="range" min=".25" max="120" step=".25" value="10">
+<label for="diameter">Nominal diameter (m) <output id="diameterValue"></output></label><input id="diameter" type="range" min=".015" max="12" step=".005" value=".45">
+<label for="spread">Branch spread <output id="spreadValue"></output></label><input id="spread" type="range" min=".05" max="3" step=".05" value="1">
 <label for="crown">Crown starting height (%) <output id="crownValue"></output></label><input id="crown" type="range" min="0" max="95" step="1" value="24">
 <label for="lean">Trunk inclination (°) <output id="leanValue"></output></label><input id="lean" type="range" min="0" max="60" step="1" value="0">
 <label for="trunkCurve">Trunk curvature (%) <output id="trunkCurveValue"></output></label><input id="trunkCurve" type="range" min="0" max="100" step="1" value="4">
@@ -26,6 +29,8 @@
 <label for="trunkTaper">Trunk taper (%) <output id="trunkTaperValue"></output></label><input id="trunkTaper" type="range" min="0" max="100" step="1" value="88">
 <label for="branchTaper">Branch taper (%) <output id="branchTaperValue"></output></label><input id="branchTaper" type="range" min="0" max="100" step="1" value="85">
 <label for="asymmetry">Branch asymmetry (%) <output id="asymmetryValue"></output></label><input id="asymmetry" type="range" min="0" max="100" step="1" value="20">
+<label for="flare">Base flare <output id="flareValue"></output></label><input id="flare" type="range" min="0" max="2" step=".01" value="0">
+<label for="sizeJitter">Additional skeleton size variation <output id="sizeJitterValue"></output></label><input id="sizeJitter" type="range" min="0" max=".45" step=".01" value=".2">
 <label for="branches">Primary branches <output id="branchesValue"></output></label><input id="branches" type="range" min="0" max="32" step="1" value="18">
 <hr><label for="foliage">Compatible foliage family</label><select id="foliage"></select>
 <div id="foliageControls"></div>
@@ -57,6 +62,7 @@ import {foliageMaterials,sampleFoliageMaterial} from "../../src/rendering/trees/
 import {buildOptimizedTreeFoliageLod,bakeFoliageCluster} from "../../src/rendering/trees/foliage-clusters.js";
 import {barkMaterials,suggestedBarkMaterial,sampleBarkMaterial} from "../../src/rendering/trees/bark-material.js";
 import {createBarkTextureSlot} from "../../src/rendering/trees/bark-textures.js";
+import {treePresets,getTreePreset,sampleTreePreset} from "../../src/rendering/trees/presets.js";
 const $=id=>document.getElementById(id);
 const canvas=$("view"), gl=canvas.getContext("webgl2",{antialias:true});
 const status=$("status");
@@ -251,7 +257,7 @@ for(const family of Object.keys(treeSkeletonFamilies)){
  const option=document.createElement("option");option.value=option.textContent=family;$("family").append(option);
 }
 const structuralFields=[["crown","crownStart",100],["lean","trunkInclinationDegrees",1],["trunkCurve","trunkCurvature",100],["branchCurve","branchCurvature",100],["branchAngle","branchInclinationDegrees",1],["trunkTaper","trunkTaper",100],["branchTaper","branchTaper",100],["asymmetry","branchAsymmetry",100]];
-const geometryInputs=["height","diameter","spread","branches",...structuralFields.map(f=>f[0])];
+const geometryInputs=["height","diameter","spread","branches",...structuralFields.map(f=>f[0]),"flare","sizeJitter"];
 const foliageFields=[
  ["lengthMeters","Leaf / frond length (m)",.01,8,.01],["widthMeters","Leaf / frond width (m)",.002,5,.001],
  ["clusterMeters","Shoot length (m)",.02,5,.01],["density","Shoots / fronds per socket",0,32,1],
@@ -346,6 +352,7 @@ function familyDefaults(){
  $("branches").value=f.count;$("branches").disabled=f.pattern==="crown";
  $("diameter").value=f.pattern==="arms"?.9:f.pattern==="pads"?.7:f.pattern==="crown"?.4:.45;
  const defaults=treeSkeletonDefaults($("family").value);
+ $("flare").value=f.pattern==="emergent"?1.5:0;$("sizeJitter").value=.2;
  $("crown").max=f.pattern==="crown"?100:95;
  for(const [id,key,factor] of structuralFields)$(id).value=defaults[key]*factor;
  $("crown").disabled=f.pattern==="crown"||f.pattern==="basal";
@@ -355,9 +362,9 @@ function familyDefaults(){
 function regenerate(){
  try{
   const height=Number($("height").value);
-  $("diameter").max=Math.min(3,height);
+  $("diameter").max=Math.min(12,height);
   if(Number($("diameter").value)>height)$("diameter").value=height;
-  const opt={heightMeters:height,diameterMeters:Number($("diameter").value),spreadFactor:Number($("spread").value),branchCount:Number($("branches").value)};
+  const opt={heightMeters:height,diameterMeters:Number($("diameter").value),spreadFactor:Number($("spread").value),branchCount:Number($("branches").value),baseFlare:Number($("flare").value),sizeVariation:Number($("sizeJitter").value)};
   for(const [id,key,factor] of structuralFields)opt[key]=Number($(id).value)/factor;
   const seed=Number($("seed").value);
   if(!$("seed").value||!Number.isInteger(seed)||seed<0||seed>4294967295)throw Error("Enter an integer seed from 0 to 4294967295.");
@@ -508,17 +515,55 @@ function draw(){
   gl.drawArrays(gl.POINTS,0,skeleton.sockets.length);
  }
 }
-$("family").addEventListener("change",()=>{familyDefaults();regenerate();});
+function populatePresetChoices(){
+ const previous=$("preset").value,q=$("presetSearch").value.trim().toLowerCase();
+ $("preset").replaceChildren(new Option("Manual family configuration",""));
+ for(const p of [...treePresets].sort((a,b)=>a.species[0].commonNames[0].localeCompare(b.species[0].commonNames[0]))){
+  const label=p.species.map(s=>s.commonNames.join(", ")+" ("+s.scientificName+")").join("; ");
+  if(!q||label.toLowerCase().includes(q)||p.id.includes(q)||p.id===previous)$("preset").append(new Option(label,p.id));
+ }
+ $("preset").value=previous;
+}
+function assignRange(id,value){const input=$(id);if(input.type==="range"&&!["branches","f-density","f-leafletCount"].includes(id))input.step="any";input.value=value;}
+function applySelectedPreset({fit=false}={}){
+ const id=$("preset").value;if(!id){$("presetInfo").textContent="Manual controls";return false;}
+ const seed=Number($("seed").value);
+ if(!$("seed").value||!Number.isInteger(seed)||seed<0||seed>0xffffffff)return false;
+ const p=getTreePreset(id),c=sampleTreePreset(id,seed),s=c.skeletonOptions;
+ $("family").value=c.skeletonFamily;familyDefaults();
+ $("diameter").max=Math.min(12,s.heightMeters);
+ for(const [key,value] of Object.entries({height:s.heightMeters,diameter:s.diameterMeters,spread:s.spreadFactor,branches:s.branchCount,flare:s.baseFlare,sizeJitter:s.sizeVariation}))assignRange(key,value);
+ for(const [key,field,factor] of structuralFields)assignRange(key,s[field]*factor);
+ $("foliage").value=c.foliageFamily;foliageDefaultsUI();
+ for(const [key,value] of Object.entries(c.foliageOptions))assignRange("f-"+key,value);
+ $("bark").value=c.barkMaterial;barkDefaultsUI();
+ for(const [key,value] of Object.entries(c.barkOptions))assignRange("b-"+key,value);
+ $("material").value=c.foliageMaterial;materialDefaultsUI();
+ for(const [key,value] of Object.entries(c.materialOptions))assignRange("m-"+key,value);
+ $("showFoliage").checked=true;
+ if(fit)$("viewMode").value="fit";
+ $("presetInfo").replaceChildren(document.createTextNode(p.species.map(s=>s.scientificName+" — "+s.commonNames.join(", ")).join("; ")+". "+p.research.notes+" Initial calibration; sliders are editable. New seed restores sampled preset values. "));
+ for(const [label,url] of [["Botanical reference",p.research.botanical[0]],["Photograph reference",p.research.photographs[0]]]){
+  const a=document.createElement("a");a.textContent=label+" ";a.href=url;a.target="_blank";a.rel="noopener noreferrer";a.style.color="#d1ab72";$("presetInfo").append(a);
+ }
+ return true;
+}
+populatePresetChoices();
+$("presetSearch").addEventListener("input",populatePresetChoices);
+$("preset").addEventListener("change",()=>{applySelectedPreset({fit:true});regenerate();});
+$("applyPreset").addEventListener("click",()=>{applySelectedPreset({fit:true});regenerate();});
+$("seed").addEventListener("input",()=>{applySelectedPreset();regenerate();});
+$("family").addEventListener("change",()=>{$("preset").value="";$("presetInfo").textContent="Manual controls";familyDefaults();regenerate();});
 $("foliage").addEventListener("change",()=>{foliageDefaultsUI();if($("material").value==="auto")materialDefaultsUI();regenerate();});
 $("material").addEventListener("change",()=>{materialDefaultsUI();regenerate();});
 $("bark").addEventListener("change",()=>{barkDefaultsUI();regenerate();});
 for(const id of ["senescence","legacy"])$(id).addEventListener("input",regenerate);
 $("showFoliage").addEventListener("input",regenerate);
 for(const id of ["phenology","phase","phaseOffset"])$(id).addEventListener("input",regenerate);
-for(const id of ["lod","seed",...geometryInputs])$(id).addEventListener("input",regenerate);
+for(const id of ["lod",...geometryInputs])$(id).addEventListener("input",regenerate);
 for(const id of ["sockets","reference","viewMode","viewSpan"])$(id).addEventListener("input",draw);
-$("next").addEventListener("click",()=>{$("seed").value=(Number($("seed").value)+1)>>>0;regenerate();});
-$("reset").addEventListener("click",()=>{$("seed").value=42;$("bark").value="auto";$("material").value="auto";$("senescence").value=0;$("legacy").checked=false;$("phenology").value="manual";$("phase").value=.5;$("phaseOffset").value=0;$("height").value=10;$("diameter").max=3;$("spread").value=1;$("viewMode").value="fixed";$("viewSpan").value=24;yaw=.55;pitch=.12;zoom=1;familyDefaults();regenerate();});
+$("next").addEventListener("click",()=>{$("seed").value=(Number($("seed").value)+1)>>>0;applySelectedPreset();regenerate();});
+$("reset").addEventListener("click",()=>{$("preset").value="";$("presetInfo").textContent="Manual controls";$("seed").value=42;$("bark").value="auto";$("material").value="auto";$("senescence").value=0;$("legacy").checked=false;$("phenology").value="manual";$("phase").value=.5;$("phaseOffset").value=0;$("height").value=10;$("diameter").max=12;$("spread").value=1;$("viewMode").value="fixed";$("viewSpan").value=24;yaw=.55;pitch=.12;zoom=1;familyDefaults();regenerate();});
 canvas.addEventListener("pointerdown",e=>{drag={id:e.pointerId,x:e.clientX,y:e.clientY};canvas.setPointerCapture(e.pointerId);});
 canvas.addEventListener("pointermove",e=>{if(drag?.id!==e.pointerId)return;yaw+=(e.clientX-drag.x)*.012;pitch=impostor?.12:Math.max(-1.45,Math.min(1.45,pitch+(e.clientY-drag.y)*.012));drag.x=e.clientX;drag.y=e.clientY;draw();});
 for(const event of ["pointerup","pointercancel","lostpointercapture"])canvas.addEventListener(event,()=>{drag=null;});
