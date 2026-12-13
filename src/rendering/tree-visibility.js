@@ -1,6 +1,8 @@
 // Surface-owned pure selection and model handoff. No GPU or world state.
-import {treeGraphicsKeeps,treeLodAtDistance} from './tree-graphics.js';
+import {treeGraphicsCoverage,treeLodAtDistance} from './tree-graphics.js';
 export const MAX_TREE_MODELS=54,MAX_TREE_DRAW_GROUPS=MAX_TREE_MODELS-1;
+// base xyz, rotation xy, seasonal coverage/growth/senescence, dither coverage.
+export const TREE_INSTANCE_FLOATS=9;
 const keyFor=(t,lod)=>t.treeId+':'+t.sizeClass+':'+lod;
 const nearer=(a,b)=>a.distanceMeters-b.distanceMeters||a.seed-b.seed||(a.id<b.id?-1:a.id>b.id?1:0);
 export function selectGroundedTrees(rows,terrain,inv,settings,previous,maxTrees){
@@ -8,8 +10,10 @@ export function selectGroundedTrees(rows,terrain,inv,settings,previous,maxTrees)
  for(const t of rows){
   const dx=t.values[0]-terrain.x,dy=t.values[1]-terrain.y;
   const d=Math.hypot(inv[0]*dx+inv[2]*dy,inv[1]*dx+inv[3]*dy);
-  if(d>settings.distanceMeters||!treeGraphicsKeeps(t.seed,d,settings))continue;
-  selected.push({...t,distanceMeters:d,lod:treeLodAtDistance(d,settings,previous.get(t.id))});
+  if(d>settings.distanceMeters)continue;
+  const visibilityCoverage=treeGraphicsCoverage(t.seed,d,settings);
+  if(!visibilityCoverage)continue;
+  selected.push({...t,distanceMeters:d,visibilityCoverage,lod:treeLodAtDistance(d,settings,previous.get(t.id))});
  }
  selected.sort(nearer);
  return selected.slice(0,maxTrees);
@@ -40,7 +44,7 @@ export function planTreeModels(selected,ready,previous,maxGroups=MAX_TREE_DRAW_G
   groups.get(u.fallback).rows.every(t=>keyFor(t,t.lod)===u.key));
  for(const g of groups.values()){
   g.rows.sort((a,b)=>a.id<b.id?-1:a.id>b.id?1:0);
-  g.values=g.rows.flatMap(t=>t.values);delete g.rows;
+  g.values=g.rows.flatMap(t=>[...t.values,t.visibilityCoverage??1]);delete g.rows;
  }
  return {groups,assignments,request:cold??upgrade??null,omitted};
 }
