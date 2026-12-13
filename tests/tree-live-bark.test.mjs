@@ -41,3 +41,9 @@ for(const lod of ['low','medium','detailed']){
  assert.ok(wood>0&&repeat>0);
 }
 console.log('Live bark cache, texture upload staging, cleanup, fallback and metric UV regression passed');
+
+// Travelling to another region must reclaim textures and cancel late decodes.
+const travel=createLiveBarkCache(gl,{imageFactory:()=>{const image={removeAttribute(){this.cancelled=true;}};images.push(image);return image;},warn:()=>{}});
+travel.ensure('fine-scaly');const oldImage=images.at(-1),callback=oldImage.onload;
+travel.retain(['smooth-grey']);assert.equal(oldImage.cancelled,true);callback();
+travel.ensure('smooth-grey');const replacement=images.at(-1);[replacement.naturalWidth,replacement.naturalHeight]=barkTextureDimensions.albedo;replacement.onload();travel.prepare();assert.ok(travel.textures('smooth-grey').albedo);assert.equal(travel.textures('fine-scaly').albedo,null);travel.dispose();

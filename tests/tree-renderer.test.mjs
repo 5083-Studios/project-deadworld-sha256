@@ -9,7 +9,7 @@ const profile=catalog.profileFor(334),frame={lat:45.5017,lon:-73.5673,date:new D
 for(const p of [[45.5017,-73.5673],[45.56492,-73.56165],[43.7,-79.4]]){
  const q=treePilotGeographic(...treePilotLocal(...p));assert.ok(Math.abs(q[0]-p[0])<1e-9&&Math.abs(q[1]-p[1])<1e-9);
 }
-const atlas={regionMask:id=>id===334?()=>true:null};
+const atlas={regionMask:id=>id===334?()=>true:null,regionIdsInWindow:()=>[334],regionDistances:()=>[{id:334,distanceMeters:0}]};
 const field={pack:{width:1000,height:1000},sample:()=>12,frame:{position:(lat,lon)=>{const [x,z]=treePilotLocal(lat,lon);return {x:x+500,y:500-z};}}};
 const terrain={field,x:500,y:500,ground:12,axes:[1,0,0,1]},region={map:{pixels:new Uint8Array(MAP_SIZE*MAP_SIZE).fill(1),sizeX:1000,sizeY:1000},dx:0,dy:0};
 const candidates=treePilotCandidates(profile,atlas,frame);

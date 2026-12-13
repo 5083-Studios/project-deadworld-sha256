@@ -72,13 +72,24 @@ export function woodlandAt(profile,seed,x,z){
 }
 // Seed + lattice coordinates identify candidates independently of view/season.
 // Local priority thinning checks even outside the requested rectangle.
-export function generateTreePatch(profile,seed,{x=0,z=0,width=100,depth=100}={}){
+export function generateTreePatch(profile,seed,rect={}){
+ return generatePatch(()=>profile,seed,rect,Math.max(profile.minSeparationMeters,...profile.species.map(s=>s.minSeparationMeters)),false);
+}
+// Surface geographic placement chooses one habitat recipe per canonical slot,
+// including the halo used for separation. Empty/unknown recipes yield no tree.
+export function generateMixedTreePatch(profileAt,seed,rect,maxSeparation=MAX_SEPARATION){
+ if(typeof profileAt!=="function")throw TypeError("Missing tree habitat resolver");
+ num(maxSeparation,0,MAX_SEPARATION,"maximum separation");
+ return generatePatch(profileAt,seed,rect,maxSeparation,true);
+}
+function generatePatch(profileAt,seed,{x=0,z=0,width=100,depth=100}={},maxSeparation,mixed){
  uint(seed);num(x,-1e8,1e8,"x");num(z,-1e8,1e8,"z");num(width,1,MAX_SIZE,"width");num(depth,1,MAX_SIZE,"depth");
- if(!profile.treesPerHectare)return Object.freeze([]);
- const memo=new Map(),maxSeparation=Math.max(profile.minSeparationMeters,...profile.species.map(s=>s.minSeparationMeters)),reach=maxSeparation?Math.ceil(maxSeparation/CELL)+1:0;
+ const memo=new Map(),reach=maxSeparation?Math.ceil(maxSeparation/CELL)+1:0;
  const candidate=(i,j)=>{
   const key=i+":"+j;if(memo.has(key))return memo.get(key);
   const px=(i+rand(seed,i,j,11))*CELL,pz=(j+rand(seed,i,j,12))*CELL;
+  const profile=profileAt(px,pz,i,j);
+  if(!profile?.treesPerHectare){memo.set(key,null);return null;}
   const woodland=insideWoodland(profile.woodland,seed,px,pz);
   const local=lerp(1,2*field(seed,px,pz,profile.clumpScaleMeters,20),profile.clumping);
   const probability=Math.min(1,profile.treesPerHectare/2500*local*(woodland?1:profile.woodland.outsideDensityFraction));
@@ -91,6 +102,7 @@ export function generateTreePatch(profile,seed,{x=0,z=0,width=100,depth=100}={})
    c={id:key,x:px,z:pz,woodland,treeId:s.treeId,seed:hash(seed,i,j,15),rotation:rand(seed,i,j,16)*Math.PI*2,
     sizeClass,phenologyOffsetDays:(rand(seed,i,j,17)*2-1)*s.phenologyVariationDays,
     separation:Math.max(profile.minSeparationMeters,s.minSeparationMeters),priority:hash(seed,i,j,18)};
+   if(mixed)c.ecoId=profile.ecoId;
   }
   memo.set(key,c);return c;
  };
@@ -105,7 +117,7 @@ export function generateTreePatch(profile,seed,{x=0,z=0,width=100,depth=100}={})
    if(b&&(b.priority<c.priority||(b.priority===c.priority&&b.id<c.id))&&
       (c.x-b.x)**2+(c.z-b.z)**2<Math.max(c.separation,b.separation)**2){keep=false;break;}
   }
-  if(keep){const {priority,separation,...tree}=c;out.push(Object.freeze(tree));}
+  if(keep){const {priority,separation,...tree}=c;out.push(Object.freeze(mixed?{...tree,priority,separation}:tree));}
  }
  return Object.freeze(out);
 }

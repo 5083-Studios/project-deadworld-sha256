@@ -1,7 +1,7 @@
 // Live WebGL1 bark cache: one texture per material/kind, not per tree or LOD.
 // Image callbacks only publish decoded images; GPU uploads happen in shared prepare.
 import {barkMaterials,barkTextureDimensions} from './bark-material.js';
-export const MAX_LIVE_BARK_MATERIALS=6; // Montréal has six species.
+export const MAX_LIVE_BARK_MATERIALS=6; // Retain the pilot's texture memory budget.
 export function liveBarkUV(angular,meters,repeats,bark){
  return [angular*Math.max(1,Math.floor(repeats*bark.horizontalScale+.5))+bark.offset[0],meters*2*bark.verticalScale+bark.offset[1]];
 }
@@ -13,7 +13,7 @@ export function createLiveBarkCache(gl,{imageFactory=typeof Image==='undefined'?
   try{
    const image=imageFactory();slot.image=image;
    image.onload=()=>{
-    if(disposed)return;
+    if(disposed||slot.cancelled)return;
     const [w,h]=barkTextureDimensions[kind];
     if(image.naturalWidth!==w||image.naturalHeight!==h){fail('unexpected dimensions');return;}
     image.onload=image.onerror=null;slot.decoded=true;
@@ -21,7 +21,7 @@ export function createLiveBarkCache(gl,{imageFactory=typeof Image==='undefined'?
    image.onerror=()=>fail('missing or unreadable image');
    function fail(reason){
     image.onload=image.onerror=null;slot.image=null;slot.decoded=false;
-    if(!disposed)warn('Tree bark '+id+'/'+kind+': '+reason+'; using fallback');
+    if(!disposed&&!slot.cancelled)warn('Tree bark '+id+'/'+kind+': '+reason+'; using fallback');
    }
    image.src=new URL('../../../assets/trees/bark/'+id+'/'+kind+'.png',import.meta.url).href;
   }catch(e){slot.image=null;warn('Tree bark '+id+'/'+kind+': '+e.message+'; using fallback');}
@@ -61,13 +61,18 @@ export function createLiveBarkCache(gl,{imageFactory=typeof Image==='undefined'?
   }
  }
  function textures(id){const e=materials.get(id);return {albedo:e?.albedo?.texture??null,normal:e?.normal?.texture??null};}
- function dispose(){
-  disposed=true;
-  for(const entry of materials.values())for(const slot of Object.values(entry)){
+ function evict(id){
+  const entry=materials.get(id);if(!entry)return;
+  for(const slot of Object.values(entry)){
+   slot.cancelled=true;
    if(slot.image){slot.image.onload=slot.image.onerror=null;if(!slot.decoded)slot.image.removeAttribute?.('src');slot.image=null;}
    if(slot.texture)gl.deleteTexture(slot.texture);
   }
-  materials.clear();
+  materials.delete(id);
  }
- return {ensure,prepare,textures,dispose};
+ // Only retain materials used by the current nearest-priority model groups.
+ // Late image callbacks cannot revive an evicted entry.
+ function retain(ids){const keep=new Set(ids);for(const id of materials.keys())if(!keep.has(id))evict(id);}
+ function dispose(){disposed=true;retain([]);}
+ return {ensure,prepare,textures,retain,dispose};
 }

@@ -1,5 +1,5 @@
-// Surface-owned live Montréal visual pilot. Shared preparation, WebGL1 instancing.
-// Geographic positions use a fixed Montréal equal-area regional lattice; no mutable tree state.
+// Surface-owned global tree rendering. Shared preparation, WebGL1 instancing.
+// Legacy Montréal diagnostic helpers retained for regression comparison.
 import {generateTreePatch,treeSeason} from '../world-data/tree-ecoregions.js';
 import {getTreePreset,sampleTreePreset,generatePresetTree} from './trees/presets.js';
 import {buildTreeSkeletonLod} from './trees/skeleton.js';
@@ -9,9 +9,10 @@ import {grassCell} from './grass-renderer.js';
 import {inverseAxes} from './terrain-mesh-renderer.js';
 import {materialAt} from '../world-data/soil-lookup.js';
 import {DEFAULT_TREE_GRAPHICS,getTreeGraphicsSettings,treeGraphicsKeeps,treeLodAtDistance} from './tree-graphics.js';
-import {createLiveBarkCache,liveBarkUV} from './trees/live-bark-cache.js';
+import {createLiveBarkCache,liveBarkUV,MAX_LIVE_BARK_MATERIALS} from './trees/live-bark-cache.js';
+import {treeGeographicWindow,treeGeographicCandidates,createTreeTransition,MAX_VISIBLE_TREES} from './tree-geographic.js';
 export const TREE_PILOT_ID=334,TREE_RANGE_METERS=DEFAULT_TREE_GRAPHICS.distanceMeters;
-export const MAX_VISIBLE_TREES=600;
+export {MAX_VISIBLE_TREES};
 const R=6371000,RAD=Math.PI/180,LAT=45.5017,LON=-73.5673,C=Math.cos(LAT*RAD),S=Math.sin(LAT*RAD);
 const SNAP=12,PADDING=10,SEED=42,MAX_MODELS=54;
 export function treePilotLocal(lat,lon){return [(lon-LON)*RAD*R*C,-R*(Math.sin(lat*RAD)-S)/C];}
@@ -47,11 +48,18 @@ export function treePilotInstances(candidates,profile,terrain,region,date){
   const dx=p.x-terrain.x,dy=p.y-terrain.y,id=materialAt(region,inv[0]*dx+inv[2]*dy,inv[1]*dx+inv[3]*dy);
   if(id<1||id>32)continue;
   const cell=grassCell(f,p.x,p.y);if(!cell)continue;
-  const season=treeSeason(profile,t,phase),lod=t.lod??'low',key=t.treeId+':'+t.sizeClass+':'+lod;
+  const recipe=typeof profile.profileFor==='function'?profile.profileFor(t.ecoId):profile;
+  if(!recipe)continue;
+  const season=treeSeason(recipe,t,phase),lod=t.lod??'low',key=t.treeId+':'+t.sizeClass+':'+lod;
   if(!groups.has(key))groups.set(key,{treeId:t.treeId,sizeClass:t.sizeClass,lod,values:[]});
   groups.get(key).values.push(p.x,p.y,cell.height,Math.cos(t.rotation),Math.sin(t.rotation),season.coverage,season.growth,season.senescence);
  }
  return groups;
+}
+// The legacy single-profile helper and the live global path share geometry
+// grounding and seasonal batching; a mixed candidate carries its own ECO1 ID.
+export function treeGeographicInstances(candidates,catalog,terrain,region,date){
+ return treePilotInstances(candidates,catalog,terrain,region,date);
 }
 function variantSeed(id,k){
  const range=getTreePreset(id).skeleton.ranges.heightMeters,target=range[0]+[.15,.5,.85][k]*(range[1]-range[0]);
@@ -195,17 +203,23 @@ varying mediump vec3 vBarkNormal,vBarkPosition;`)
   }`);
 }
 export function createTreeRenderer(gl,program,{enabled=true,diagnostics=false,readSettings=getTreeGraphicsSettings,barkImageFactory}={}){
- let data=null,profile=null,shader=null,instanced=null,field=null,map=null,key=null,day=null,failed=false,candidates=[],groups=new Map();
+ let data=null,transition=null,shader=null,instanced=null,field=null,map=null,key=null,day=null,failed=false,candidates=[],groups=new Map(),omittedGroups=0;
  const models=new Map();let loggedKey=null,settings=null,barkCache=null,normalMaps=false;
+ function deleteModel(k){
+  const m=models.get(k);if(!m)return;
+  for(const c of m.chunks){gl.deleteBuffer(c.vertices);gl.deleteBuffer(c.indices);}
+  gl.deleteBuffer(m.instances);gl.deleteTexture(m.texture);models.delete(k);
+ }
  function release(){
-  for(const m of models.values()){for(const c of m.chunks){gl.deleteBuffer(c.vertices);gl.deleteBuffer(c.indices);}gl.deleteBuffer(m.instances);gl.deleteTexture(m.texture);}models.clear();
+  for(const k of models.keys())deleteModel(k);
   barkCache?.dispose();barkCache=null;normalMaps=false;
   if(shader)gl.deleteProgram(shader.p);shader=instanced=null;field=map=key=day=null;candidates=[];groups=new Map();loggedKey=null;
  }
- function setData(value){release();data=value;profile=data?.treeCatalog?.profileFor(TREE_PILOT_ID)??null;failed=false;}
+ function setData(value){release();data=value;transition=null;failed=false;}
  function init(){if(shader)return;instanced=gl.getExtension('ANGLE_instanced_arrays');if(!instanced)throw Error('Tree pilot requires ANGLE_instanced_arrays');normalMaps=Boolean(gl.getExtension('OES_standard_derivatives'));shader=program(gl,vs,fragmentSource(normalMaps));barkCache=createLiveBarkCache(gl,{imageFactory:barkImageFactory});}
  function uploadModel(k,g){
-  if(models.size>=MAX_MODELS)throw Error('Tree model limit exceeded');
+  if(models.size>=MAX_MODELS){const inactive=[...models.keys()].find(id=>!groups.has(id));if(inactive!==undefined)deleteModel(inactive);}
+  if(models.size>=MAX_MODELS)throw Error('Tree model limit invariant violated');
   const src=buildLiveTreeModel(g.treeId,g.sizeClass,g.lod),m={chunks:[],instances:gl.createBuffer(),texture:gl.createTexture(),count:0,triangles:0,palette:src.palette,bark:src.bark,barkId:src.barkId,barkTint:src.barkTint,barkNormalStrength:g.lod==='detailed'?src.barkNormalStrength:0};
   models.set(k,m);
   if(!m.instances||!m.texture)throw Error('Tree GPU allocation unavailable');
@@ -222,7 +236,6 @@ export function createTreeRenderer(gl,program,{enabled=true,diagnostics=false,re
   gl.texImage2D(gl.TEXTURE_2D,0,gl.LUMINANCE_ALPHA,w,h,0,gl.LUMINANCE_ALPHA,gl.UNSIGNED_BYTE,rg);
   gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MIN_FILTER,gl.LINEAR_MIPMAP_LINEAR);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MAG_FILTER,gl.LINEAR);
   gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_S,gl.CLAMP_TO_EDGE);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_T,gl.CLAMP_TO_EDGE);gl.generateMipmap(gl.TEXTURE_2D);
-  barkCache.ensure(m.barkId,normalMaps&&m.barkNormalStrength>0);
   return m;
  }
  function uploadInstances(m,g){
@@ -232,20 +245,35 @@ export function createTreeRenderer(gl,program,{enabled=true,diagnostics=false,re
   const nextSettings=readSettings(),settingsChanged=nextSettings!==settings;
   settings=nextSettings;
   if(!enabled||settings.quality==='off'||!settings.densityPercent){if(shader||models.size)release();return;}
-  if(!profile||failed||!s.ready){for(const m of models.values())m.count=0;field=map=key=day=null;return;}
+  if(!data?.treeCatalog||!data.atlas||failed||!s.ready){for(const m of models.values())m.count=0;field=map=key=day=null;return;}
   try{
-   const w=windowFor(s.frame,settings);
+   const w=treeGeographicWindow(s.frame,settings);
    if(!w){for(const m of models.values())m.count=0;key=null;groups=new Map();return;}
    const nextDay=Math.floor(s.frame.date.getTime()/86400000),changed=settingsChanged||w.key!==key||field!==s.terrain.field||map!==s.region.map||day!==nextDay;
    if(changed){
     if(settingsChanged)loggedKey=null;
-    if(settingsChanged||w.key!==key)candidates=treePilotCandidates(profile,data.atlas,s.frame,settings);
-    groups=treePilotInstances(candidates,profile,s.terrain,s.region,s.frame.date);
+    if(settingsChanged||w.key!==key){
+     transition??=createTreeTransition(data.atlas,data.treeCatalog);
+     candidates=treeGeographicCandidates(data.treeCatalog,data.atlas,s.frame,settings,transition);
+    }
+    const allGroups=treeGeographicInstances(candidates,data.treeCatalog,s.terrain,s.region,s.frame.date);
+    // Candidate ordering is nearest-first. Preserve the existing 54-model
+    // budget even in diverse forests instead of disabling all tree rendering.
+    omittedGroups=Math.max(0,allGroups.size-MAX_MODELS);
+    groups=new Map([...allGroups].slice(0,MAX_MODELS));
     key=w.key;field=s.terrain.field;map=s.region.map;day=nextDay;
     for(const [k,m] of models){const g=groups.get(k);if(g)uploadInstances(m,g);else m.count=0;}
    }
    if(!groups.size)return;
    init();
+   const barkIds=new Map();
+   for(const g of groups.values()){
+    const id=getTreePreset(g.treeId).bark.family;
+    if(!barkIds.has(id)&&barkIds.size>=MAX_LIVE_BARK_MATERIALS)continue;
+    barkIds.set(id,Boolean(barkIds.get(id)||normalMaps&&g.lod==='detailed'));
+   }
+   barkCache.retain(barkIds.keys());
+   for(const [id,normal] of barkIds)barkCache.ensure(id,normal);
    barkCache.prepare();
    // Stage at most one previously unseen variant per shared frame.
    let uploaded=false;
@@ -254,9 +282,9 @@ export function createTreeRenderer(gl,program,{enabled=true,diagnostics=false,re
    if(diagnostics&&[...groups.keys()].every(k=>models.has(k))&&(settingsChanged||loggedKey!==key+'/'+day)){
     loggedKey=key+'/'+day;let trees=0,triangles=0,batches=0;
     for(const m of models.values())if(m.count){trees+=m.count;triangles+=m.count*m.triangles;batches+=m.chunks.length;}
-    console.info('[Deadworld trees] Pilot workload (padded range, per eye)',{trees,triangles,batches,rangeMeters:settings.distanceMeters,quality:settings.quality,densityPercent:settings.densityPercent,thinningPercent:settings.thinningPercent});
+    console.info('[Deadworld trees] Global workload (padded range, per eye)',{trees,triangles,batches,omittedGroups,rangeMeters:settings.distanceMeters,quality:settings.quality,densityPercent:settings.densityPercent,thinningPercent:settings.thinningPercent});
    }
-  }catch(e){release();failed=true;console.warn('Tree pilot unavailable:',e);}
+  }catch(e){release();failed=true;console.warn('Tree rendering unavailable:',e);}
  }
  function draw(s,eye){
   if(!shader||![...models.values()].some(m=>m.count))return;

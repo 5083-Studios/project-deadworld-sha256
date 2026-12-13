@@ -1,0 +1,32 @@
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+import {createTreeEcoregionCatalog} from '../src/world-data/tree-ecoregions.js';
+import {treeGeographicCandidates,treeGeographicWindow,MAX_VISIBLE_TREES} from '../src/rendering/tree-geographic.js';
+import {treePilotCandidates} from '../src/rendering/tree-renderer.js';
+import {DEFAULT_TREE_GRAPHICS} from '../src/rendering/tree-graphics.js';
+const catalog=createTreeEcoregionCatalog(JSON.parse(readFileSync(new URL('../assets/vegetation/tree-ecoregions.json',import.meta.url))));
+const pure=id=>({regionIdsInWindow:(w,s,e,n)=>{assert.ok(w>=-180&&e<=180&&w<e&&e-w<=1&&s<n&&n-s<=1);return [id];},
+ regionMask:(key,w,s,e,n)=>key===id?(lat,lon)=>lat>=s&&lat<=n&&lon>=w&&lon<=e:null,
+ regionDistances:()=>[{id,distanceMeters:0}]});
+const date=new Date('2026-07-15T12:00:00Z'),frame=(lat,lon)=>({lat,lon,date});
+const settings={...DEFAULT_TREE_GRAPHICS,densityPercent:100,thinningPercent:0};
+const montreal=frame(45.5017,-73.5673),old=treePilotCandidates(catalog.profileFor(334),pure(334),montreal,settings);
+const now=treeGeographicCandidates(catalog,pure(334),montreal,settings);
+assert.deepEqual(now.map(t=>[t.seed,t.treeId,t.lat,t.lon]),old.map(t=>[t.seed,t.treeId,t.lat,t.lon]));
+for(const [lat,lon,id] of [[-3,-60,446],[-18,47,17],[35,138,684],[-33,151,184],[80,20,17],[88.8,179.999,17],[49.9999,0,17],[50.0001,0,17],[-.0001,0,17],[0.0001,0,17],[10,179.9999,17],[10,-179.9999,17]]){
+ const f=frame(lat,lon),a=pure(id),p=catalog.profileFor(id);assert.ok(p?.treesPerHectare);
+ const list=treeGeographicCandidates(catalog,a,f,settings);
+ assert.deepEqual(list,treeGeographicCandidates(catalog,a,f,settings));
+ assert.ok(list.length<=MAX_VISIBLE_TREES);
+ for(const t of list){assert.equal(t.ecoId,id);assert.ok(p.species.some(s=>s.treeId===t.treeId));assert.ok(t.lon>=-180&&t.lon<180);assert.ok(Number.isFinite(t.lat));}
+ assert.equal(new Set(list.map(t=>t.id)).size,list.length);
+}
+assert.deepEqual(treeGeographicCandidates(catalog,pure(0),frame(-70,0),settings),[]);
+assert.deepEqual(treeGeographicCandidates(catalog,pure(117),frame(-67,140),settings),[]);
+assert.deepEqual(treeGeographicCandidates(catalog,pure(9999),frame(0,0),settings),[]);
+assert.equal(treeGeographicWindow(frame(90,0),settings),null);
+const seam={regionIdsInWindow:()=>[17,0],regionMask:(id,w,s,e,n)=>(lat,lon)=>lat>=s&&lat<=n&&lon>=w&&lon<=e&&(id===17?lon>=0:lon<0),
+ regionDistances:(lat,lon)=>lon>=0?[{id:17,distanceMeters:0},{id:0,distanceMeters:Math.abs(lon)*111000}]:[{id:0,distanceMeters:0},{id:17,distanceMeters:Math.abs(lon)*111000}]};
+const mixed=treeGeographicCandidates(catalog,seam,frame(1,0),settings);
+assert.ok(mixed.every(t=>t.ecoId===17));assert.equal(new Set(mixed.map(t=>t.id)).size,mixed.length);
+console.log('Global tree geography, bounded masks, date line, band seams and treeless profiles passed');
