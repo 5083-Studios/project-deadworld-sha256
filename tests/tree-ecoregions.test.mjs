@@ -156,3 +156,43 @@ for(const id of [54,69,70,73,78,80,86,89,90,103,822,845]){
  assert.ok(found,"Missing localized woody refugia "+id);
 }
 console.log("African profile regressions passed:",africanIds.length);
+
+// Asian habitat placement checkpoint: exact ECO1 identities, stable patches and seasonal regimes.
+const asianIds=[56,59,107,108,109,218,222,223,224,225,226,228,232,233,234,235,236,237,238,239,242,243,244,249,250,251,252,253,255,256,257,258,259,260,261,263,264,265,266,268,269,270,272,274,282,283,284,285,286,287,290,291,292,293,294,295,296,297,298,299,300,301,302,304,306,307,308,309,310,311,314,315,316,317,318,319,320,321,323,642,643,649,652,653,655,656,657,659,662,666,667,669,670,671,673,677,680,681,682,683,684,685,687,688,690,693,694,695,696,697,698,699,700,702,703,704,705,706,707,709,710,712,713,714,715,716,718,720,721,722,723,724,725,726,727,730,731,732,733,734,737,738,739,740,741,743,746,747,750,751,754,756,757,759,760,762,764,767,768,769,771,772,773,775,777,779,781,782,783,786,791,804,807,808,809,810,811,812,813,814,816,817,818,819,820,821,824,825,826,827,828,829,830,831,832,834,835,838,840,841,843];
+const asianCounts=new Map();
+for(const id of asianIds){
+ const profile=c.profileFor(id);
+ assert.ok(profile,"Missing Asian ecosystem "+id);
+ assert.equal(profile.name,ecosystemNames.get(id));
+ const patch=generateTreePatch(profile,42,{width:100,depth:100});
+ assert.deepEqual(patch,generateTreePatch(profile,42,{width:100,depth:100}));
+ asianCounts.set(id,patch.length);
+ const species=new Set(profile.species.map(s=>s.treeId));
+ for(const tree of patch){
+  assert.ok(species.has(tree.treeId));
+  assert.equal(tree.woodland,woodlandAt(profile,42,tree.x,tree.z));
+  for(const phase of [0,.25,.5,.75,1])
+   assert.ok(Object.values(treeSeason(profile,tree,phase)).every(v=>Number.isFinite(v)&&v>=-1e-9&&v<=1+1e-9));
+ }
+ for(const s of profile.species)for(const phase of [0,.25,.5,.75,1])
+  assert.ok(Object.values(seasonAtSample(profile,s.treeId,phase)).every(v=>Number.isFinite(v)&&v>=-1e-9&&v<=1+1e-9));
+ if(!profile.treesPerHectare)assert.deepEqual(patch,[]);
+}
+for(const id of [750,754,759,762,764,768,772,775,777,783]){
+ assert.equal(c.profileFor(id).species.length,0);
+ assert.equal(c.profileFor(id).treesPerHectare,0);
+}
+assert.equal(seasonAt(710,"larix-gmelinii",0).coverage,0);
+assert.equal(seasonAt(710,"larix-gmelinii",.5).coverage,1);
+assert.equal(seasonAt(710,"pinus-sylvestris",0).coverage,1);
+assert.ok(seasonAt(714,"larix-gmelinii",.43).coverage<seasonAt(710,"larix-gmelinii",.43).coverage);
+assert.ok(seasonAt(290,"tectona-grandis",.32).coverage>seasonAt(290,"tectona-grandis",.16).coverage);
+assert.ok(seasonAt(56,"anogeissus-dhofarica",.6).coverage>seasonAt(56,"anogeissus-dhofarica",.2).coverage);
+assert.equal(seasonAt(268,"castanopsis-chinensis",0).coverage,1);
+assert.ok(asianCounts.get(299)>asianCounts.get(291));
+assert.ok(asianCounts.get(656)>asianCounts.get(741));
+assert.equal(c.profileFor(320).species[0].treeId,"avicennia-marina");
+assert.equal(c.profileFor(320).species[0].proportion,1);
+assert.equal(c.profileFor(818).woodland.outsideDensityFraction,.015);
+assert.equal(trees.length,1133);
+console.log("Asian profile regressions passed:",asianIds.length);
