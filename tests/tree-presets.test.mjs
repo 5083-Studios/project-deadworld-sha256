@@ -173,3 +173,13 @@ for(const seed of [0,1,42,57,123456,4294967295]){
  assert.equal(sampleTreePreset("xanthorrhoea-preissii",seed).foliageFamily,"succulent-rosettes");
  assert.ok(generatePresetTree("rhopalostylis-sapida",seed).foliage.instances.length>=14);
 }
+
+// Oceania second increment: distinct xeric, montane, fern and island identities.
+for(const id of ["eucalyptus-salmonophloia","eucalyptus-miniata","eucalyptus-obliqua","eucalyptus-coolabah","melaleuca-quinquenervia","banksia-grandis","callitris-columellaris","licuala-ramsayi","dicksonia-antarctica","fuscospora-cliffortioides","shawia-traversiorum","dracophyllum-arboreum","agathis-ovata","cibotium-glaucum"]) assert.ok(treePresets.some(p=>p.id===id),id);
+assert.ok(treePresets.find(p=>p.id==="metrosideros-excelsa").species.some(s=>s.scientificName==="Metrosideros kermadecensis"));
+for(const seed of [0,1,42,57,123456,4294967295]){
+ assert.equal(sampleTreePreset("banksia-grandis",seed).foliageFamily,"lobed-broadleaf");
+ assert.equal(sampleTreePreset("callitris-columellaris",seed).skeletonFamily,"columnar");
+ assert.ok(generatePresetTree("licuala-ramsayi",seed).foliage.instances.length>=15);
+ assert.ok(sampleTreePreset("agathis-ovata",seed).skeletonOptions.heightMeters<sampleTreePreset("agathis-australis",seed).skeletonOptions.heightMeters);
+}

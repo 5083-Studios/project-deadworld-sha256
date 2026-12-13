@@ -4183,6 +4183,12 @@ export const oceanianTreePresets = [
     "commonNames": [
      "Pōhutukawa"
     ]
+   },
+   {
+    "scientificName": "Metrosideros kermadecensis",
+    "commonNames": [
+     "Kermadec pōhutukawa"
+    ]
    }
   ],
   "skeleton": {
@@ -4328,12 +4334,13 @@ export const oceanianTreePresets = [
   "research": {
    "status": "provisional-photo-and-description-calibration",
    "botanical": [
-    "https://www.doc.govt.nz/get-involved/conservation-activities/collect-seeds-and-propagate-native-trees-and-shrubs"
+    "https://www.doc.govt.nz/get-involved/conservation-activities/collect-seeds-and-propagate-native-trees-and-shrubs",
+    "https://www.nzpcn.org.nz/flora/species/metrosideros-kermadecensis/"
    ],
    "photographs": [
     "https://naomisorganicgarden.blogspot.com/2012/09/pohutukawa-new-zealand-christmas-tree.html"
    ],
-   "notes": "Low spreading coastal crown; flowers and aerial roots omitted. Thumbnail inspected; not a full bark/leaf/specimen survey.",
+   "notes": "Low spreading coastal crown; flowers and aerial roots omitted. Thumbnail inspected; not a full bark/leaf/specimen survey. Shared Kermadec tree identity is a provisional visual consolidation based on broad domed crown, multiple trunks and leathery foliage; leaves smaller than mainland pōhutukawa. Separate photo calibration pending.",
    "visualScale": "Crown-scale foliage shoot render proxy except terminal fronds; artistic ranges, not measured distributions."
   }
  },
@@ -6264,6 +6271,2262 @@ export const oceanianTreePresets = [
    "photographs": [],
    "notes": "Whorled foliage and branch tiers; New Guinea lowland associate, dimensions pending. Individual mature photo review outstanding.",
    "visualScale": "Crown-scale foliage shoot render proxy except terminal fronds; artistic ranges, not measured distributions."
+  }
+ },
+ {
+  "id": "eucalyptus-salmonophloia",
+  "species": [
+   {
+    "scientificName": "Eucalyptus salmonophloia",
+    "commonNames": [
+     "Salmon gum"
+    ]
+   }
+  ],
+  "skeleton": {
+   "family": "decurrent",
+   "ranges": {
+    "heightMeters": [
+     12,
+     24
+    ],
+    "diameterMeters": [
+     0.4,
+     1.1
+    ],
+    "spreadFactor": [
+     0.83,
+     1.2
+    ],
+    "crownStart": [
+     0.26,
+     0.46
+    ],
+    "branchCount": [
+     8,
+     13
+    ],
+    "branchInclinationDegrees": [
+     30,
+     52
+    ],
+    "baseFlare": [
+     0.1,
+     0.35
+    ],
+    "trunkCurvature": [
+     0.025,
+     0.09
+    ],
+    "trunkInclinationDegrees": [
+     0,
+     3
+    ],
+    "branchCurvature": [
+     0.07,
+     0.2
+    ],
+    "trunkTaper": [
+     0.62,
+     0.8
+    ],
+    "branchTaper": [
+     0.72,
+     0.86
+    ],
+    "branchAsymmetry": [
+     0.25,
+     0.43
+    ],
+    "sizeVariation": [
+     0,
+     0
+    ]
+   }
+  },
+  "foliage": {
+   "family": "narrow-lanceolate",
+   "ranges": {
+    "coverage": [
+     1,
+     1
+    ],
+    "growth": [
+     1,
+     1
+    ],
+    "distribution": [
+     0.72,
+     0.92
+    ],
+    "sizeVariation": [
+     0.12,
+     0.23
+    ],
+    "angularVariation": [
+     0.15,
+     0.28
+    ],
+    "lengthMeters": [
+     1.1,
+     2
+    ],
+    "widthMeters": [
+     0.15,
+     0.32
+    ],
+    "clusterMeters": [
+     1.4,
+     2.4
+    ],
+    "density": [
+     8,
+     12
+    ],
+    "leafletCount": [
+     7,
+     9
+    ],
+    "droop": [
+     16,
+     32
+    ],
+    "orientation": [
+     4,
+     14
+    ],
+    "curvature": [
+     0.1,
+     0.24
+    ]
+   }
+  },
+  "bark": {
+   "family": "reddish-papery",
+   "ranges": {
+    "variation": [
+     0.08,
+     0.16
+    ],
+    "maturity": [
+     0.85,
+     1
+    ]
+   }
+  },
+  "material": {
+   "family": "sclerophyll",
+   "ranges": {
+    "variation": [
+     0.08,
+     0.16
+    ]
+   }
+  },
+  "research": {
+   "status": "provisional-photo-and-description-calibration",
+   "botanical": [
+    "https://apps.lucidcentral.org/euclid/text/entities/eucalyptus_salmonophloia.htm"
+   ],
+   "photographs": [
+    "https://www.livinggreenandfeelingseedy.com/product-page/eucalyptus-salmonophloia-salmon-gum-wurak-20-seeds"
+   ],
+   "notes": "Smooth salmon-colored bark and sparse high branch-tip clusters. Existing papery material is a colour proxy, not smooth seasonal bark. Thumbnail inspected; full reference and rendered specimen review pending.",
+   "visualScale": "Crown-scale foliage shoot proxy except terminal fronds; artistic ranges, not measured distributions."
+  }
+ },
+ {
+  "id": "eucalyptus-miniata",
+  "species": [
+   {
+    "scientificName": "Eucalyptus miniata",
+    "commonNames": [
+     "Darwin woollybutt"
+    ]
+   }
+  ],
+  "skeleton": {
+   "family": "decurrent",
+   "ranges": {
+    "heightMeters": [
+     13,
+     26
+    ],
+    "diameterMeters": [
+     0.35,
+     0.9
+    ],
+    "spreadFactor": [
+     0.71,
+     0.99
+    ],
+    "crownStart": [
+     0.34,
+     0.52
+    ],
+    "branchCount": [
+     8,
+     14
+    ],
+    "branchInclinationDegrees": [
+     20,
+     37
+    ],
+    "baseFlare": [
+     0,
+     0.12
+    ],
+    "trunkCurvature": [
+     0.02,
+     0.09
+    ],
+    "trunkInclinationDegrees": [
+     0,
+     3
+    ],
+    "branchCurvature": [
+     0.07,
+     0.2
+    ],
+    "trunkTaper": [
+     0.65,
+     0.83
+    ],
+    "branchTaper": [
+     0.72,
+     0.86
+    ],
+    "branchAsymmetry": [
+     0.19,
+     0.36
+    ],
+    "sizeVariation": [
+     0,
+     0
+    ]
+   }
+  },
+  "foliage": {
+   "family": "narrow-lanceolate",
+   "ranges": {
+    "coverage": [
+     1,
+     1
+    ],
+    "growth": [
+     1,
+     1
+    ],
+    "distribution": [
+     0.72,
+     0.92
+    ],
+    "sizeVariation": [
+     0.12,
+     0.23
+    ],
+    "angularVariation": [
+     0.15,
+     0.28
+    ],
+    "lengthMeters": [
+     1.2,
+     2.2
+    ],
+    "widthMeters": [
+     0.39,
+     0.7
+    ],
+    "clusterMeters": [
+     1.6,
+     2.7
+    ],
+    "density": [
+     10,
+     15
+    ],
+    "leafletCount": [
+     7,
+     9
+    ],
+    "droop": [
+     12,
+     25
+    ],
+    "orientation": [
+     5,
+     18
+    ],
+    "curvature": [
+     0.1,
+     0.24
+    ]
+   }
+  },
+  "bark": {
+   "family": "reddish-fibrous",
+   "ranges": {
+    "variation": [
+     0.08,
+     0.16
+    ],
+    "maturity": [
+     0.85,
+     1
+    ]
+   }
+  },
+  "material": {
+   "family": "sclerophyll",
+   "ranges": {
+    "variation": [
+     0.08,
+     0.16
+    ]
+   }
+  },
+  "research": {
+   "status": "provisional-description-calibration",
+   "botanical": [
+    "https://apps.lucidcentral.org/euclid/text/entities/eucalyptus_miniata.htm"
+   ],
+   "photographs": [],
+   "notes": "Rough lower trunk and white upper trunk; single bark proxy cannot reproduce contrast. Wider leaves than stringybark. Individual photographic review pending.",
+   "visualScale": "Crown-scale foliage shoot proxy except terminal fronds; artistic ranges, not measured distributions."
+  }
+ },
+ {
+  "id": "eucalyptus-obliqua",
+  "species": [
+   {
+    "scientificName": "Eucalyptus obliqua",
+    "commonNames": [
+     "Messmate stringybark"
+    ]
+   }
+  ],
+  "skeleton": {
+   "family": "tropical-emergent",
+   "ranges": {
+    "heightMeters": [
+     29,
+     58
+    ],
+    "diameterMeters": [
+     0.8,
+     2.1
+    ],
+    "spreadFactor": [
+     0.64,
+     0.87
+    ],
+    "crownStart": [
+     0.48,
+     0.68
+    ],
+    "branchCount": [
+     12,
+     18
+    ],
+    "branchInclinationDegrees": [
+     18,
+     37
+    ],
+    "baseFlare": [
+     0.1,
+     0.35
+    ],
+    "trunkCurvature": [
+     0.012,
+     0.055
+    ],
+    "trunkInclinationDegrees": [
+     0,
+     3
+    ],
+    "branchCurvature": [
+     0.07,
+     0.2
+    ],
+    "trunkTaper": [
+     0.62,
+     0.79
+    ],
+    "branchTaper": [
+     0.72,
+     0.86
+    ],
+    "branchAsymmetry": [
+     0.19,
+     0.36
+    ],
+    "sizeVariation": [
+     0,
+     0
+    ]
+   }
+  },
+  "foliage": {
+   "family": "narrow-lanceolate",
+   "ranges": {
+    "coverage": [
+     1,
+     1
+    ],
+    "growth": [
+     1,
+     1
+    ],
+    "distribution": [
+     0.72,
+     0.92
+    ],
+    "sizeVariation": [
+     0.12,
+     0.23
+    ],
+    "angularVariation": [
+     0.15,
+     0.28
+    ],
+    "lengthMeters": [
+     1.8,
+     3.1
+    ],
+    "widthMeters": [
+     0.38,
+     0.7
+    ],
+    "clusterMeters": [
+     2.4,
+     3.6
+    ],
+    "density": [
+     12,
+     17
+    ],
+    "leafletCount": [
+     7,
+     9
+    ],
+    "droop": [
+     15,
+     27
+    ],
+    "orientation": [
+     4,
+     15
+    ],
+    "curvature": [
+     0.1,
+     0.24
+    ]
+   }
+  },
+  "bark": {
+   "family": "grey-fibrous",
+   "ranges": {
+    "variation": [
+     0.08,
+     0.16
+    ],
+    "maturity": [
+     0.85,
+     1
+    ]
+   }
+  },
+  "material": {
+   "family": "sclerophyll",
+   "ranges": {
+    "variation": [
+     0.08,
+     0.16
+    ]
+   }
+  },
+  "research": {
+   "status": "provisional-description-calibration",
+   "botanical": [
+    "https://apps.lucidcentral.org/euclid/text/entities/eucalyptus_obliqua.htm"
+   ],
+   "photographs": [],
+   "notes": "Tall wet sclerophyll tree, persistent rough stringybark to branches. Individual photographic review pending.",
+   "visualScale": "Crown-scale foliage shoot proxy except terminal fronds; artistic ranges, not measured distributions."
+  }
+ },
+ {
+  "id": "eucalyptus-coolabah",
+  "species": [
+   {
+    "scientificName": "Eucalyptus coolabah",
+    "commonNames": [
+     "Coolibah"
+    ]
+   }
+  ],
+  "skeleton": {
+   "family": "tortuous",
+   "ranges": {
+    "heightMeters": [
+     5,
+     10
+    ],
+    "diameterMeters": [
+     0.22,
+     0.65
+    ],
+    "spreadFactor": [
+     0.95,
+     1.35
+    ],
+    "crownStart": [
+     0.17,
+     0.38
+    ],
+    "branchCount": [
+     7,
+     12
+    ],
+    "branchInclinationDegrees": [
+     16,
+     35
+    ],
+    "baseFlare": [
+     0,
+     0.15
+    ],
+    "trunkCurvature": [
+     0.07,
+     0.18
+    ],
+    "trunkInclinationDegrees": [
+     1,
+     8
+    ],
+    "branchCurvature": [
+     0.3,
+     0.54
+    ],
+    "trunkTaper": [
+     0.63,
+     0.83
+    ],
+    "branchTaper": [
+     0.72,
+     0.86
+    ],
+    "branchAsymmetry": [
+     0.19,
+     0.36
+    ],
+    "sizeVariation": [
+     0,
+     0
+    ]
+   }
+  },
+  "foliage": {
+   "family": "narrow-lanceolate",
+   "ranges": {
+    "coverage": [
+     1,
+     1
+    ],
+    "growth": [
+     1,
+     1
+    ],
+    "distribution": [
+     0.72,
+     0.92
+    ],
+    "sizeVariation": [
+     0.12,
+     0.23
+    ],
+    "angularVariation": [
+     0.15,
+     0.28
+    ],
+    "lengthMeters": [
+     0.65,
+     1.4
+    ],
+    "widthMeters": [
+     0.15,
+     0.29
+    ],
+    "clusterMeters": [
+     0.9,
+     1.7
+    ],
+    "density": [
+     8,
+     13
+    ],
+    "leafletCount": [
+     6,
+     8
+    ],
+    "droop": [
+     15,
+     28
+    ],
+    "orientation": [
+     4,
+     14
+    ],
+    "curvature": [
+     0.1,
+     0.24
+    ]
+   }
+  },
+  "bark": {
+   "family": "fine-scaly",
+   "ranges": {
+    "variation": [
+     0.08,
+     0.16
+    ],
+    "maturity": [
+     0.85,
+     1
+    ]
+   }
+  },
+  "material": {
+   "family": "glaucous",
+   "ranges": {
+    "variation": [
+     0.08,
+     0.16
+    ]
+   }
+  },
+  "research": {
+   "status": "provisional-description-calibration",
+   "botanical": [
+    "https://apps.lucidcentral.org/euclid/text/entities/eucalyptus_coolabah.htm"
+   ],
+   "photographs": [],
+   "notes": "Straggly inland floodplain box tree with grey-green foliage. Rough lower bark only approximated. Individual photographic review pending.",
+   "visualScale": "Crown-scale foliage shoot proxy except terminal fronds; artistic ranges, not measured distributions."
+  }
+ },
+ {
+  "id": "melaleuca-quinquenervia",
+  "species": [
+   {
+    "scientificName": "Melaleuca quinquenervia",
+    "commonNames": [
+     "Broad-leaved paperbark"
+    ]
+   }
+  ],
+  "skeleton": {
+   "family": "decurrent",
+   "ranges": {
+    "heightMeters": [
+     9,
+     16
+    ],
+    "diameterMeters": [
+     0.32,
+     0.8
+    ],
+    "spreadFactor": [
+     0.7,
+     1
+    ],
+    "crownStart": [
+     0.16,
+     0.35
+    ],
+    "branchCount": [
+     9,
+     15
+    ],
+    "branchInclinationDegrees": [
+     35,
+     55
+    ],
+    "baseFlare": [
+     0.1,
+     0.35
+    ],
+    "trunkCurvature": [
+     0.05,
+     0.15
+    ],
+    "trunkInclinationDegrees": [
+     0,
+     3
+    ],
+    "branchCurvature": [
+     0.07,
+     0.2
+    ],
+    "trunkTaper": [
+     0.62,
+     0.8
+    ],
+    "branchTaper": [
+     0.72,
+     0.86
+    ],
+    "branchAsymmetry": [
+     0.19,
+     0.36
+    ],
+    "sizeVariation": [
+     0,
+     0
+    ]
+   }
+  },
+  "foliage": {
+   "family": "narrow-lanceolate",
+   "ranges": {
+    "coverage": [
+     1,
+     1
+    ],
+    "growth": [
+     1,
+     1
+    ],
+    "distribution": [
+     0.72,
+     0.92
+    ],
+    "sizeVariation": [
+     0.12,
+     0.23
+    ],
+    "angularVariation": [
+     0.15,
+     0.28
+    ],
+    "lengthMeters": [
+     0.8,
+     1.6
+    ],
+    "widthMeters": [
+     0.25,
+     0.5
+    ],
+    "clusterMeters": [
+     1.2,
+     2.1
+    ],
+    "density": [
+     13,
+     19
+    ],
+    "leafletCount": [
+     7,
+     9
+    ],
+    "droop": [
+     16,
+     32
+    ],
+    "orientation": [
+     4,
+     14
+    ],
+    "curvature": [
+     0.1,
+     0.24
+    ]
+   }
+  },
+  "bark": {
+   "family": "white-papery",
+   "ranges": {
+    "variation": [
+     0.08,
+     0.16
+    ],
+    "maturity": [
+     0.85,
+     1
+    ]
+   }
+  },
+  "material": {
+   "family": "sclerophyll",
+   "ranges": {
+    "variation": [
+     0.08,
+     0.16
+    ]
+   }
+  },
+  "research": {
+   "status": "provisional-photo-and-description-calibration",
+   "botanical": [
+    "https://plantnet.rbgsyd.nsw.gov.au/cgi-bin/NSWfl.pl?lvl=sp&name=Melaleuca~quinquenervia&page=nswfl"
+   ],
+   "photographs": [
+    "https://mucheatreefarm.com.au/product/melaleuca-quinquinervia/"
+   ],
+   "notes": "Pale peeling thick paper bark and low branching upright irregular crown; multi-bole approximation. Thumbnail inspected; full reference and rendered specimen review pending.",
+   "visualScale": "Crown-scale foliage shoot proxy except terminal fronds; artistic ranges, not measured distributions."
+  }
+ },
+ {
+  "id": "banksia-grandis",
+  "species": [
+   {
+    "scientificName": "Banksia grandis",
+    "commonNames": [
+     "Bull banksia"
+    ]
+   }
+  ],
+  "skeleton": {
+   "family": "tortuous",
+   "ranges": {
+    "heightMeters": [
+     4,
+     10
+    ],
+    "diameterMeters": [
+     0.18,
+     0.45
+    ],
+    "spreadFactor": [
+     0.68,
+     1.03
+    ],
+    "crownStart": [
+     0.22,
+     0.43
+    ],
+    "branchCount": [
+     8,
+     13
+    ],
+    "branchInclinationDegrees": [
+     28,
+     45
+    ],
+    "baseFlare": [
+     0,
+     0.15
+    ],
+    "trunkCurvature": [
+     0.08,
+     0.2
+    ],
+    "trunkInclinationDegrees": [
+     1,
+     8
+    ],
+    "branchCurvature": [
+     0.3,
+     0.54
+    ],
+    "trunkTaper": [
+     0.63,
+     0.83
+    ],
+    "branchTaper": [
+     0.72,
+     0.86
+    ],
+    "branchAsymmetry": [
+     0.19,
+     0.36
+    ],
+    "sizeVariation": [
+     0,
+     0
+    ]
+   }
+  },
+  "foliage": {
+   "family": "lobed-broadleaf",
+   "ranges": {
+    "coverage": [
+     1,
+     1
+    ],
+    "growth": [
+     1,
+     1
+    ],
+    "distribution": [
+     0.72,
+     0.92
+    ],
+    "sizeVariation": [
+     0.12,
+     0.23
+    ],
+    "angularVariation": [
+     0.15,
+     0.28
+    ],
+    "lengthMeters": [
+     0.6,
+     1.2
+    ],
+    "widthMeters": [
+     0.18,
+     0.38
+    ],
+    "clusterMeters": [
+     0.85,
+     1.6
+    ],
+    "density": [
+     11,
+     17
+    ],
+    "leafletCount": [
+     7,
+     9
+    ],
+    "droop": [
+     15,
+     28
+    ],
+    "orientation": [
+     4,
+     14
+    ],
+    "curvature": [
+     0.1,
+     0.24
+    ]
+   }
+  },
+  "bark": {
+   "family": "dark-irregular-cracked",
+   "ranges": {
+    "variation": [
+     0.08,
+     0.16
+    ],
+    "maturity": [
+     0.85,
+     1
+    ]
+   }
+  },
+  "material": {
+   "family": "sclerophyll",
+   "ranges": {
+    "variation": [
+     0.08,
+     0.16
+    ]
+   }
+  },
+  "research": {
+   "status": "provisional-photo-and-description-calibration",
+   "botanical": [
+    "https://anpsa.org.au/plant_profiles/banksia-grandis/"
+   ],
+   "photographs": [
+    "https://honkeynuts.com.au/bull-banksia-banksia-grandis/"
+   ],
+   "notes": "Deeply cut triangular leaf lobes approximated with lobed blades; yellow flower spikes not modeled. Thumbnail inspected; full reference and rendered specimen review pending.",
+   "visualScale": "Crown-scale foliage shoot proxy except terminal fronds; artistic ranges, not measured distributions."
+  }
+ },
+ {
+  "id": "callitris-columellaris",
+  "species": [
+   {
+    "scientificName": "Callitris columellaris",
+    "commonNames": [
+     "Coast cypress pine"
+    ]
+   }
+  ],
+  "skeleton": {
+   "family": "columnar",
+   "ranges": {
+    "heightMeters": [
+     9,
+     22
+    ],
+    "diameterMeters": [
+     0.22,
+     0.6
+    ],
+    "spreadFactor": [
+     0.42,
+     0.72
+    ],
+    "crownStart": [
+     0.06,
+     0.19
+    ],
+    "branchCount": [
+     17,
+     25
+    ],
+    "branchInclinationDegrees": [
+     35,
+     55
+    ],
+    "baseFlare": [
+     0,
+     0.1
+    ],
+    "trunkCurvature": [
+     0.004,
+     0.025
+    ],
+    "trunkInclinationDegrees": [
+     0,
+     3
+    ],
+    "branchCurvature": [
+     0.07,
+     0.2
+    ],
+    "trunkTaper": [
+     0.77,
+     0.89
+    ],
+    "branchTaper": [
+     0.72,
+     0.86
+    ],
+    "branchAsymmetry": [
+     0.07,
+     0.16
+    ],
+    "sizeVariation": [
+     0,
+     0
+    ]
+   }
+  },
+  "foliage": {
+   "family": "scale-sprays",
+   "ranges": {
+    "coverage": [
+     1,
+     1
+    ],
+    "growth": [
+     1,
+     1
+    ],
+    "distribution": [
+     0.72,
+     0.92
+    ],
+    "sizeVariation": [
+     0.12,
+     0.23
+    ],
+    "angularVariation": [
+     0.15,
+     0.28
+    ],
+    "lengthMeters": [
+     0.6,
+     1.3
+    ],
+    "widthMeters": [
+     0.2,
+     0.4
+    ],
+    "clusterMeters": [
+     0.9,
+     1.7
+    ],
+    "density": [
+     13,
+     19
+    ],
+    "leafletCount": [
+     13,
+     19
+    ],
+    "droop": [
+     5,
+     14
+    ],
+    "orientation": [
+     6,
+     16
+    ],
+    "curvature": [
+     0.1,
+     0.24
+    ]
+   }
+  },
+  "bark": {
+   "family": "deep-vertical-fissures",
+   "ranges": {
+    "variation": [
+     0.08,
+     0.16
+    ],
+    "maturity": [
+     0.85,
+     1
+    ]
+   }
+  },
+  "material": {
+   "family": "scale-foliage",
+   "ranges": {
+    "variation": [
+     0.08,
+     0.16
+    ]
+   }
+  },
+  "research": {
+   "status": "provisional-photo-and-description-calibration",
+   "botanical": [
+    "https://www.conifers.org/~conifers/cu/Callitris_columellaris.php"
+   ],
+   "photographs": [
+    "https://www.gardensonline.com.au/gardenshed/plantfinder/show_1136.aspx"
+   ],
+   "notes": "Columnar mature coastal tree; rough furrowed bark. Not equivalent to broader inland white cypress pine. Thumbnail inspected; full reference and rendered specimen review pending.",
+   "visualScale": "Crown-scale foliage shoot proxy except terminal fronds; artistic ranges, not measured distributions."
+  }
+ },
+ {
+  "id": "licuala-ramsayi",
+  "species": [
+   {
+    "scientificName": "Licuala ramsayi",
+    "commonNames": [
+     "Queensland fan palm"
+    ]
+   }
+  ],
+  "skeleton": {
+   "family": "palm",
+   "ranges": {
+    "heightMeters": [
+     12,
+     23
+    ],
+    "diameterMeters": [
+     0.14,
+     0.2
+    ],
+    "spreadFactor": [
+     0.15,
+     0.22
+    ],
+    "crownStart": [
+     1,
+     1
+    ],
+    "branchCount": [
+     0,
+     0
+    ],
+    "branchInclinationDegrees": [
+     0,
+     0
+    ],
+    "baseFlare": [
+     0,
+     0.08
+    ],
+    "trunkCurvature": [
+     0.004,
+     0.025
+    ],
+    "trunkInclinationDegrees": [
+     0,
+     3
+    ],
+    "branchCurvature": [
+     0.07,
+     0.2
+    ],
+    "trunkTaper": [
+     0.05,
+     0.12
+    ],
+    "branchTaper": [
+     0.72,
+     0.86
+    ],
+    "branchAsymmetry": [
+     0.19,
+     0.36
+    ],
+    "sizeVariation": [
+     0,
+     0
+    ]
+   }
+  },
+  "foliage": {
+   "family": "fan-fronds",
+   "ranges": {
+    "coverage": [
+     1,
+     1
+    ],
+    "growth": [
+     1,
+     1
+    ],
+    "distribution": [
+     0.72,
+     0.92
+    ],
+    "sizeVariation": [
+     0.08,
+     0.17
+    ],
+    "angularVariation": [
+     0.15,
+     0.28
+    ],
+    "lengthMeters": [
+     2,
+     3.15
+    ],
+    "widthMeters": [
+     1.7,
+     2.5
+    ],
+    "clusterMeters": [
+     1,
+     1
+    ],
+    "density": [
+     15,
+     22
+    ],
+    "leafletCount": [
+     24,
+     32
+    ],
+    "droop": [
+     10,
+     19
+    ],
+    "orientation": [
+     20,
+     32
+    ],
+    "curvature": [
+     0.26,
+     0.5
+    ]
+   }
+  },
+  "bark": {
+   "family": "ringed-palm",
+   "ranges": {
+    "variation": [
+     0.08,
+     0.16
+    ],
+    "maturity": [
+     0.85,
+     1
+    ]
+   }
+  },
+  "material": {
+   "family": "palm",
+   "ranges": {
+    "variation": [
+     0.08,
+     0.16
+    ]
+   }
+  },
+  "research": {
+   "status": "provisional-photo-and-description-calibration",
+   "botanical": [
+    "https://www.botanicgardens.org.au/our-science/our-collections/plant-names-and-classifications/palms"
+   ],
+   "photographs": [
+    "https://plantiary.com/plant/licuala-ramsayi_24112.html"
+   ],
+   "notes": "Tall slender stem; near-circular pleated fan approximation. Photo shows leaf and juvenile habit, not mature stem. Thumbnail inspected; full reference and rendered specimen review pending.",
+   "visualScale": "Crown-scale foliage shoot proxy except terminal fronds; artistic ranges, not measured distributions."
+  }
+ },
+ {
+  "id": "dicksonia-antarctica",
+  "species": [
+   {
+    "scientificName": "Dicksonia antarctica",
+    "commonNames": [
+     "Soft tree fern"
+    ]
+   }
+  ],
+  "skeleton": {
+   "family": "palm",
+   "ranges": {
+    "heightMeters": [
+     2,
+     5.5
+    ],
+    "diameterMeters": [
+     0.28,
+     0.53
+    ],
+    "spreadFactor": [
+     0.15,
+     0.22
+    ],
+    "crownStart": [
+     1,
+     1
+    ],
+    "branchCount": [
+     0,
+     0
+    ],
+    "branchInclinationDegrees": [
+     0,
+     0
+    ],
+    "baseFlare": [
+     0,
+     0.08
+    ],
+    "trunkCurvature": [
+     0.012,
+     0.05
+    ],
+    "trunkInclinationDegrees": [
+     0,
+     5
+    ],
+    "branchCurvature": [
+     0.07,
+     0.2
+    ],
+    "trunkTaper": [
+     0.05,
+     0.14
+    ],
+    "branchTaper": [
+     0.72,
+     0.86
+    ],
+    "branchAsymmetry": [
+     0.19,
+     0.36
+    ],
+    "sizeVariation": [
+     0,
+     0
+    ]
+   }
+  },
+  "foliage": {
+   "family": "fern-fronds",
+   "ranges": {
+    "coverage": [
+     1,
+     1
+    ],
+    "growth": [
+     1,
+     1
+    ],
+    "distribution": [
+     0.72,
+     0.92
+    ],
+    "sizeVariation": [
+     0.08,
+     0.17
+    ],
+    "angularVariation": [
+     0.15,
+     0.28
+    ],
+    "lengthMeters": [
+     2.2,
+     3.7
+    ],
+    "widthMeters": [
+     0.9,
+     1.4
+    ],
+    "clusterMeters": [
+     1,
+     1
+    ],
+    "density": [
+     16,
+     23
+    ],
+    "leafletCount": [
+     16,
+     24
+    ],
+    "droop": [
+     17,
+     29
+    ],
+    "orientation": [
+     12,
+     24
+    ],
+    "curvature": [
+     0.26,
+     0.5
+    ]
+   }
+  },
+  "bark": {
+   "family": "rough-fibrous-palm",
+   "ranges": {
+    "variation": [
+     0.08,
+     0.16
+    ],
+    "maturity": [
+     0.85,
+     1
+    ]
+   }
+  },
+  "material": {
+   "family": "fern",
+   "ranges": {
+    "variation": [
+     0.08,
+     0.16
+    ]
+   }
+  },
+  "research": {
+   "status": "provisional-photo-and-description-calibration",
+   "botanical": [
+    "https://plantselector.botanicgardens.sa.gov.au/Plants/Details/18074"
+   ],
+   "photographs": [
+    "https://wanderlustnursery.com/shop/products/p/tasmanian-tree-fern"
+   ],
+   "notes": "Stout dark fibrous trunk, broad umbrella of arching fronds; dense forest understory. Thumbnail inspected; full reference and rendered specimen review pending.",
+   "visualScale": "Crown-scale foliage shoot proxy except terminal fronds; artistic ranges, not measured distributions."
+  }
+ },
+ {
+  "id": "fuscospora-cliffortioides",
+  "species": [
+   {
+    "scientificName": "Fuscospora cliffortioides",
+    "commonNames": [
+     "Mountain beech"
+    ]
+   }
+  ],
+  "skeleton": {
+   "family": "tortuous",
+   "ranges": {
+    "heightMeters": [
+     6,
+     16
+    ],
+    "diameterMeters": [
+     0.25,
+     0.72
+    ],
+    "spreadFactor": [
+     0.72,
+     1.13
+    ],
+    "crownStart": [
+     0.15,
+     0.39
+    ],
+    "branchCount": [
+     9,
+     15
+    ],
+    "branchInclinationDegrees": [
+     22,
+     41
+    ],
+    "baseFlare": [
+     0.15,
+     0.5
+    ],
+    "trunkCurvature": [
+     0.05,
+     0.15
+    ],
+    "trunkInclinationDegrees": [
+     0,
+     3
+    ],
+    "branchCurvature": [
+     0.2,
+     0.43
+    ],
+    "trunkTaper": [
+     0.62,
+     0.8
+    ],
+    "branchTaper": [
+     0.72,
+     0.86
+    ],
+    "branchAsymmetry": [
+     0.19,
+     0.36
+    ],
+    "sizeVariation": [
+     0,
+     0
+    ]
+   }
+  },
+  "foliage": {
+   "family": "simple-broadleaf",
+   "ranges": {
+    "coverage": [
+     1,
+     1
+    ],
+    "growth": [
+     1,
+     1
+    ],
+    "distribution": [
+     0.72,
+     0.92
+    ],
+    "sizeVariation": [
+     0.12,
+     0.23
+    ],
+    "angularVariation": [
+     0.15,
+     0.28
+    ],
+    "lengthMeters": [
+     0.65,
+     1.3
+    ],
+    "widthMeters": [
+     0.32,
+     0.61
+    ],
+    "clusterMeters": [
+     1,
+     1.8
+    ],
+    "density": [
+     12,
+     18
+    ],
+    "leafletCount": [
+     7,
+     9
+    ],
+    "droop": [
+     7,
+     18
+    ],
+    "orientation": [
+     8,
+     19
+    ],
+    "curvature": [
+     0.1,
+     0.24
+    ]
+   }
+  },
+  "bark": {
+   "family": "fine-scaly",
+   "ranges": {
+    "variation": [
+     0.08,
+     0.16
+    ],
+    "maturity": [
+     0.85,
+     1
+    ]
+   }
+  },
+  "material": {
+   "family": "sclerophyll",
+   "ranges": {
+    "variation": [
+     0.08,
+     0.16
+    ]
+   }
+  },
+  "research": {
+   "status": "provisional-photo-and-description-calibration",
+   "botanical": [
+    "https://www.nzpcn.org.nz/flora/species/fuscospora-cliffortioides/"
+   ],
+   "photographs": [
+    "https://www.sciencelearn.org.nz/images/mountain-beech-tree"
+   ],
+   "notes": "Low montane form with twisted trunks and fine leathery leaves; not all lowland black beech forms. Thumbnail inspected; full reference and rendered specimen review pending.",
+   "visualScale": "Crown-scale foliage shoot proxy except terminal fronds; artistic ranges, not measured distributions."
+  }
+ },
+ {
+  "id": "shawia-traversiorum",
+  "species": [
+   {
+    "scientificName": "Shawia traversiorum",
+    "commonNames": [
+     "Chatham Island akeake"
+    ]
+   }
+  ],
+  "skeleton": {
+   "family": "tortuous",
+   "ranges": {
+    "heightMeters": [
+     4,
+     10
+    ],
+    "diameterMeters": [
+     0.18,
+     0.45
+    ],
+    "spreadFactor": [
+     0.8,
+     1.18
+    ],
+    "crownStart": [
+     0.19,
+     0.39
+    ],
+    "branchCount": [
+     8,
+     13
+    ],
+    "branchInclinationDegrees": [
+     23,
+     45
+    ],
+    "baseFlare": [
+     0,
+     0.25
+    ],
+    "trunkCurvature": [
+     0.06,
+     0.17
+    ],
+    "trunkInclinationDegrees": [
+     1,
+     8
+    ],
+    "branchCurvature": [
+     0.3,
+     0.54
+    ],
+    "trunkTaper": [
+     0.64,
+     0.82
+    ],
+    "branchTaper": [
+     0.72,
+     0.86
+    ],
+    "branchAsymmetry": [
+     0.19,
+     0.36
+    ],
+    "sizeVariation": [
+     0,
+     0
+    ]
+   }
+  },
+  "foliage": {
+   "family": "leathery-broadleaf",
+   "ranges": {
+    "coverage": [
+     1,
+     1
+    ],
+    "growth": [
+     1,
+     1
+    ],
+    "distribution": [
+     0.72,
+     0.92
+    ],
+    "sizeVariation": [
+     0.12,
+     0.23
+    ],
+    "angularVariation": [
+     0.15,
+     0.28
+    ],
+    "lengthMeters": [
+     0.6,
+     1.35
+    ],
+    "widthMeters": [
+     0.37,
+     0.71
+    ],
+    "clusterMeters": [
+     0.9,
+     1.8
+    ],
+    "density": [
+     12,
+     18
+    ],
+    "leafletCount": [
+     7,
+     9
+    ],
+    "droop": [
+     7,
+     18
+    ],
+    "orientation": [
+     7,
+     19
+    ],
+    "curvature": [
+     0.1,
+     0.24
+    ]
+   }
+  },
+  "bark": {
+   "family": "smooth-grey",
+   "ranges": {
+    "variation": [
+     0.08,
+     0.16
+    ],
+    "maturity": [
+     0.85,
+     1
+    ]
+   }
+  },
+  "material": {
+   "family": "sclerophyll",
+   "ranges": {
+    "variation": [
+     0.08,
+     0.16
+    ]
+   }
+  },
+  "research": {
+   "status": "provisional-description-calibration",
+   "botanical": [
+    "https://www.nzpcn.org.nz/flora/species/shawia-traversiorum/"
+   ],
+   "photographs": [],
+   "notes": "Chatham endemic small leathery-leaved tree, Olearia traversiorum synonym. Native dimensions provisional. Individual photographic review pending.",
+   "visualScale": "Crown-scale foliage shoot proxy except terminal fronds; artistic ranges, not measured distributions."
+  }
+ },
+ {
+  "id": "dracophyllum-arboreum",
+  "species": [
+   {
+    "scientificName": "Dracophyllum arboreum",
+    "commonNames": [
+     "Tarahinau"
+    ]
+   }
+  ],
+  "skeleton": {
+   "family": "decurrent",
+   "ranges": {
+    "heightMeters": [
+     7,
+     16
+    ],
+    "diameterMeters": [
+     0.25,
+     0.65
+    ],
+    "spreadFactor": [
+     0.44,
+     0.75
+    ],
+    "crownStart": [
+     0.35,
+     0.57
+    ],
+    "branchCount": [
+     7,
+     12
+    ],
+    "branchInclinationDegrees": [
+     25,
+     47
+    ],
+    "baseFlare": [
+     0,
+     0.1
+    ],
+    "trunkCurvature": [
+     0.025,
+     0.1
+    ],
+    "trunkInclinationDegrees": [
+     0,
+     3
+    ],
+    "branchCurvature": [
+     0.07,
+     0.2
+    ],
+    "trunkTaper": [
+     0.53,
+     0.76
+    ],
+    "branchTaper": [
+     0.72,
+     0.86
+    ],
+    "branchAsymmetry": [
+     0.19,
+     0.36
+    ],
+    "sizeVariation": [
+     0,
+     0
+    ]
+   }
+  },
+  "foliage": {
+   "family": "succulent-rosettes",
+   "ranges": {
+    "coverage": [
+     1,
+     1
+    ],
+    "growth": [
+     1,
+     1
+    ],
+    "distribution": [
+     0.72,
+     0.92
+    ],
+    "sizeVariation": [
+     0.12,
+     0.23
+    ],
+    "angularVariation": [
+     0.15,
+     0.28
+    ],
+    "lengthMeters": [
+     0.5,
+     0.95
+    ],
+    "widthMeters": [
+     0.018,
+     0.045
+    ],
+    "clusterMeters": [
+     0.5,
+     0.95
+    ],
+    "density": [
+     9,
+     14
+    ],
+    "leafletCount": [
+     1,
+     1
+    ],
+    "droop": [
+     18,
+     33
+    ],
+    "orientation": [
+     10,
+     25
+    ],
+    "curvature": [
+     0.1,
+     0.24
+    ]
+   }
+  },
+  "bark": {
+   "family": "grey-fibrous",
+   "ranges": {
+    "variation": [
+     0.08,
+     0.16
+    ],
+    "maturity": [
+     0.85,
+     1
+    ]
+   }
+  },
+  "material": {
+   "family": "sclerophyll",
+   "ranges": {
+    "variation": [
+     0.08,
+     0.16
+    ]
+   }
+  },
+  "research": {
+   "status": "provisional-description-calibration",
+   "botanical": [
+    "https://www.nzpcn.org.nz/flora/species/dracophyllum-arboreum/"
+   ],
+   "photographs": [],
+   "notes": "Chatham endemic tree with narrow grass-like adult leaves; rosette geometry approximates shoot ends. Individual photographic review pending.",
+   "visualScale": "Crown-scale foliage shoot proxy except terminal fronds; artistic ranges, not measured distributions."
+  }
+ },
+ {
+  "id": "agathis-ovata",
+  "species": [
+   {
+    "scientificName": "Agathis ovata",
+    "commonNames": [
+     "Scrub kauri"
+    ]
+   }
+  ],
+  "skeleton": {
+   "family": "umbrella",
+   "ranges": {
+    "heightMeters": [
+     3.5,
+     10
+    ],
+    "diameterMeters": [
+     0.2,
+     0.65
+    ],
+    "spreadFactor": [
+     0.8,
+     1.25
+    ],
+    "crownStart": [
+     0.2,
+     0.43
+    ],
+    "branchCount": [
+     7,
+     12
+    ],
+    "branchInclinationDegrees": [
+     15,
+     35
+    ],
+    "baseFlare": [
+     0.08,
+     0.3
+    ],
+    "trunkCurvature": [
+     0.025,
+     0.12
+    ],
+    "trunkInclinationDegrees": [
+     1,
+     8
+    ],
+    "branchCurvature": [
+     0.3,
+     0.54
+    ],
+    "trunkTaper": [
+     0.52,
+     0.73
+    ],
+    "branchTaper": [
+     0.72,
+     0.86
+    ],
+    "branchAsymmetry": [
+     0.19,
+     0.36
+    ],
+    "sizeVariation": [
+     0,
+     0
+    ]
+   }
+  },
+  "foliage": {
+   "family": "leathery-broadleaf",
+   "ranges": {
+    "coverage": [
+     1,
+     1
+    ],
+    "growth": [
+     1,
+     1
+    ],
+    "distribution": [
+     0.72,
+     0.92
+    ],
+    "sizeVariation": [
+     0.12,
+     0.23
+    ],
+    "angularVariation": [
+     0.15,
+     0.28
+    ],
+    "lengthMeters": [
+     0.55,
+     1.25
+    ],
+    "widthMeters": [
+     0.4,
+     0.8
+    ],
+    "clusterMeters": [
+     0.9,
+     1.7
+    ],
+    "density": [
+     8,
+     13
+    ],
+    "leafletCount": [
+     7,
+     9
+    ],
+    "droop": [
+     8,
+     20
+    ],
+    "orientation": [
+     7,
+     17
+    ],
+    "curvature": [
+     0.1,
+     0.24
+    ]
+   }
+  },
+  "bark": {
+   "family": "deep-vertical-fissures",
+   "ranges": {
+    "variation": [
+     0.08,
+     0.16
+    ],
+    "maturity": [
+     0.85,
+     1
+    ]
+   }
+  },
+  "material": {
+   "family": "glaucous",
+   "ranges": {
+    "variation": [
+     0.08,
+     0.16
+    ]
+   }
+  },
+  "research": {
+   "status": "provisional-photo-and-description-calibration",
+   "botanical": [
+    "https://threatenedconifers.rbge.org.uk/conifers/agathis-ovata"
+   ],
+   "photographs": [
+    "https://www.conifers.org/~conifers/ar/Agathis_ovata.php"
+   ],
+   "notes": "Low maquis tree with wide flat-topped crown and sparse clusters of broad leathery leaves. Thumbnail inspected; full reference and rendered specimen review pending.",
+   "visualScale": "Crown-scale foliage shoot proxy except terminal fronds; artistic ranges, not measured distributions."
+  }
+ },
+ {
+  "id": "cibotium-glaucum",
+  "species": [
+   {
+    "scientificName": "Cibotium glaucum",
+    "commonNames": [
+     "Hāpuʻu pulu"
+    ]
+   }
+  ],
+  "skeleton": {
+   "family": "palm",
+   "ranges": {
+    "heightMeters": [
+     1.3,
+     4.2
+    ],
+    "diameterMeters": [
+     0.18,
+     0.38
+    ],
+    "spreadFactor": [
+     0.15,
+     0.22
+    ],
+    "crownStart": [
+     1,
+     1
+    ],
+    "branchCount": [
+     0,
+     0
+    ],
+    "branchInclinationDegrees": [
+     0,
+     0
+    ],
+    "baseFlare": [
+     0,
+     0.08
+    ],
+    "trunkCurvature": [
+     0.035,
+     0.11
+    ],
+    "trunkInclinationDegrees": [
+     0,
+     5
+    ],
+    "branchCurvature": [
+     0.07,
+     0.2
+    ],
+    "trunkTaper": [
+     0.05,
+     0.14
+    ],
+    "branchTaper": [
+     0.72,
+     0.86
+    ],
+    "branchAsymmetry": [
+     0.19,
+     0.36
+    ],
+    "sizeVariation": [
+     0,
+     0
+    ]
+   }
+  },
+  "foliage": {
+   "family": "fern-fronds",
+   "ranges": {
+    "coverage": [
+     1,
+     1
+    ],
+    "growth": [
+     1,
+     1
+    ],
+    "distribution": [
+     0.72,
+     0.92
+    ],
+    "sizeVariation": [
+     0.08,
+     0.17
+    ],
+    "angularVariation": [
+     0.15,
+     0.28
+    ],
+    "lengthMeters": [
+     2.1,
+     3.5
+    ],
+    "widthMeters": [
+     0.9,
+     1.5
+    ],
+    "clusterMeters": [
+     1,
+     1
+    ],
+    "density": [
+     14,
+     21
+    ],
+    "leafletCount": [
+     17,
+     24
+    ],
+    "droop": [
+     19,
+     33
+    ],
+    "orientation": [
+     12,
+     24
+    ],
+    "curvature": [
+     0.26,
+     0.5
+    ]
+   }
+  },
+  "bark": {
+   "family": "rough-fibrous-palm",
+   "ranges": {
+    "variation": [
+     0.08,
+     0.16
+    ],
+    "maturity": [
+     0.85,
+     1
+    ]
+   }
+  },
+  "material": {
+   "family": "fern",
+   "ranges": {
+    "variation": [
+     0.08,
+     0.16
+    ]
+   }
+  },
+  "research": {
+   "status": "provisional-description-calibration",
+   "botanical": [
+    "https://nativeplants.leeward.hawaii.edu/plants/cibotium-glaucum/"
+   ],
+   "photographs": [],
+   "notes": "Hawaiian low trunk and wide arching crown; golden hairs and dead frond skirt absent. Photo of stand inspected but no stable specimen link. Individual photographic review pending.",
+   "visualScale": "Crown-scale foliage shoot proxy except terminal fronds; artistic ranges, not measured distributions."
   }
  }
 ];
