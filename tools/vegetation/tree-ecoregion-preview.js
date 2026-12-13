@@ -7,7 +7,7 @@ const $=id=>document.getElementById(id),clone=o=>JSON.parse(JSON.stringify(o));
 const colors=["#c6d266","#77a762","#d9bb71","#3b8367","#b4b965","#598f9f","#d19b66","#a996c7"];
 const map=$("map"),ctx=map.getContext("2d"),canvas=$("scene"),gl=canvas.getContext("webgl2",{antialias:true});
 const MAX_3D=600,VIEW=100;
-let catalog,profile,trees=[],extent=200,seed=42,center=[0,0],eye=[0,0],yaw=0,pitch=0,orbit=false,zoom=1,program,uniforms,batches=[],drag=null,stats="",rebuildQueued=false;
+let catalog,profile,trees=[],extent=200,seed=42,center=[0,0],eye=[0,0],yaw=0,pitch=0,orbit=false,zoom=1,program,uniforms,batches=[],drag=null,stats="",fallbackTexture=null;
 const clamp=(v,a,b)=>Math.max(a,Math.min(b,v));
 const error=e=>{$("error").textContent=e?.message??String(e);};
 function shader(type,src){const s=gl.createShader(type);gl.shaderSource(s,src);gl.compileShader(s);if(!gl.getShaderParameter(s,gl.COMPILE_STATUS)){const msg=gl.getShaderInfoLog(s);gl.deleteShader(s);throw Error(msg);}return s;}
@@ -25,6 +25,7 @@ function initGL(){
  gl.attachShader(program,vs);gl.attachShader(program,fs);gl.linkProgram(program);gl.deleteShader(vs);gl.deleteShader(fs);
  if(!gl.getProgramParameter(program,gl.LINK_STATUS))throw Error(gl.getProgramInfoLog(program));
  uniforms=Object.fromEntries(["vp","cards","atlas"].map(k=>[k,gl.getUniformLocation(program,k)]));
+ fallbackTexture=gl.createTexture();gl.bindTexture(gl.TEXTURE_2D,fallbackTexture);gl.texImage2D(gl.TEXTURE_2D,0,gl.RG8,1,1,0,gl.RG,gl.UNSIGNED_BYTE,new Uint8Array([255,255]));gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MIN_FILTER,gl.NEAREST);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MAG_FILTER,gl.NEAREST);
  gl.enable(gl.DEPTH_TEST);gl.clearColor(.68,.79,.87,1);
 }
 function release(){if(!gl)return;for(const b of batches){for(const buffer of b.buffers)gl.deleteBuffer(buffer);gl.deleteVertexArray(b.vao);if(b.texture)gl.deleteTexture(b.texture);}batches=[];}
@@ -114,7 +115,7 @@ function drawScene(){
  else{pos=[eye[0],1.75,eye[1]];target=[eye[0]+Math.sin(yaw)*Math.cos(pitch),1.75+Math.sin(pitch),eye[1]-Math.cos(yaw)*Math.cos(pitch)];}
  const f=1/Math.tan(Math.PI/6),n=.1,far=350,proj=[f/(w/h),0,0,0,0,f,0,0,0,0,(far+n)/(n-far),-1,0,0,2*far*n/(n-far),0];
  gl.uniformMatrix4fv(uniforms.vp,false,mul(proj,view(pos,target)));gl.uniform1i(uniforms.atlas,0);
- for(const b of batches){gl.bindVertexArray(b.vao);gl.uniform1i(uniforms.cards,b.texture?1:0);gl.activeTexture(gl.TEXTURE0);gl.bindTexture(gl.TEXTURE_2D,b.texture);gl.drawElementsInstanced(gl.TRIANGLES,b.count,gl.UNSIGNED_INT,0,b.instances);}
+ for(const b of batches){gl.bindVertexArray(b.vao);gl.uniform1i(uniforms.cards,b.texture?1:0);gl.activeTexture(gl.TEXTURE0);gl.bindTexture(gl.TEXTURE_2D,b.texture||fallbackTexture);gl.drawElementsInstanced(gl.TRIANGLES,b.count,gl.UNSIGNED_INT,0,b.instances);}
  gl.bindVertexArray(null);
 }
 const fields=[["wood","patchesPerKm2","Patch centres / km²",0,100,1],["wood","radiusMinMeters","Minimum patch radius (m)",5,250,5],["wood","radiusMaxMeters","Maximum patch radius (m)",5,250,5],["wood","outsideDensityFraction","Outside-patch density fraction",0,1,.01],["stand","treesPerHectare","Candidate trees / ha inside patches",0,2500,25],["stand","clumping","Regional clumping",0,1,.05],["stand","clumpScaleMeters","Regional clump scale (m)",4,100,1],["stand","minSeparationMeters","Minimum trunk separation (m)",0,12,.25]];
@@ -161,21 +162,24 @@ function regenerate(){
  let cover=0,total=0;for(let z=-extent/2+2.5;z<extent/2;z+=5)for(let x=-extent/2+2.5;x<extent/2;x+=5){cover+=Number(woodlandAt(profile,seed,x,z));total++;}
  const ha=extent*extent/10000,inside=trees.filter(t=>t.woodland).length;
  stats=trees.length+" trees in "+ha+" ha • "+(trees.length/ha).toFixed(1)+" realized trees/ha • "+(100*cover/total).toFixed(1)+"% sampled woodland coverage"+(cover?" • "+(inside/(ha*cover/total)).toFixed(1)+" realized trees/wooded ha":"");
+ const counts=new Map();for(const t of trees)counts.set(t.treeId,(counts.get(t.treeId)||0)+1);
+ for(let i=0;i<profile.species.length;i++){const p=profile.species[i],n=counts.get(p.treeId)||0,legend=$("legend").children[i];if(legend){const swatch=legend.firstChild;legend.replaceChildren(swatch,getTreePreset(p.treeId).species[0].commonNames[0]+" — "+n+" ("+(trees.length?100*n/trees.length:0).toFixed(1)+"%)");}}
  dateLabel();drawMap();rebuild3D();}catch(e){error(e);}
 }
 function dateLabel(){const date=new Date(Date.UTC(2025,0,1)+Math.min(364,Math.round(Number($("phase").value)*365))*86400000);$("date").textContent=date.toLocaleDateString("en-US",{month:"short",day:"numeric",timeZone:"UTC"});}
-function seasonChanged(){dateLabel();drawMap();if(!rebuildQueued){rebuildQueued=true;requestAnimationFrame(()=>{rebuildQueued=false;try{rebuild3D();}catch(e){error(e);}});}}
+function seasonChanged(){dateLabel();drawMap();}
+function commitSeason(){try{rebuild3D();}catch(e){error(e);}}
 function walk(step){eye=[clamp(eye[0]+Math.sin(yaw)*step,center[0]-VIEW/2,center[0]+VIEW/2),clamp(eye[1]-Math.cos(yaw)*step,center[1]-VIEW/2,center[1]+VIEW/2)];drawMap();drawScene();}
 map.onclick=e=>{const b=map.getBoundingClientRect();const size=Math.min(b.width,b.height);center=[(e.clientX-b.left-(b.width-size)/2)/size*extent-extent/2,(e.clientY-b.top-(b.height-size)/2)/size*extent-extent/2];regenerate();};
 $("mode").onclick=()=>{orbit=!orbit;pitch=0;$("mode").textContent=orbit?"Switch to ground level":"Switch to overhead orbit";drawScene();};
 $("left").onclick=()=>{yaw-=.25;drawScene();};$("right").onclick=()=>{yaw+=.25;drawScene();};$("forward").onclick=()=>walk(3);$("back").onclick=()=>walk(-3);
 canvas.onpointerdown=e=>{drag=[e.clientX,e.clientY];canvas.setPointerCapture(e.pointerId);};canvas.onpointerup=canvas.onpointercancel=()=>{drag=null;};canvas.onpointermove=e=>{if(!drag)return;yaw+=(e.clientX-drag[0])*.007;pitch=clamp(pitch+(drag[1]-e.clientY)*.005,-1.1,1.1);drag=[e.clientX,e.clientY];drawScene();};
 canvas.addEventListener("wheel",e=>{e.preventDefault();if(orbit){zoom=clamp(zoom*Math.exp(e.deltaY*.001),.4,3);drawScene();}else walk(-Math.sign(e.deltaY)*3);},{passive:false});
-$("phase").oninput=seasonChanged;$("regen").onclick=regenerate;$("seed").onchange=regenerate;$("extent").onchange=regenerate;
+$("phase").oninput=seasonChanged;$("phase").onchange=commitSeason;$("regen").onclick=regenerate;$("seed").onchange=regenerate;$("extent").onchange=regenerate;
 $("reset").onclick=$("eco").onchange=()=>{profile=catalog.profileFor(Number($("eco").value));center=[0,0];controls();regenerate();};
 $("apply").onclick=()=>{try{applyProfile(JSON.parse($("json").value));}catch(e){error(e);}};
 $("export").onclick=()=>{const a=document.createElement("a"),url=URL.createObjectURL(new Blob([JSON.stringify(profile,null,2)+"\n"],{type:"application/json"}));a.href=url;a.download="tree-ecoregion-"+profile.ecoId+".json";a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);};
-window.addEventListener("resize",drawScene);window.addEventListener("pagehide",e=>{if(!e.persisted){release();if(program)gl.deleteProgram(program);}});
+window.addEventListener("resize",drawScene);window.addEventListener("pagehide",e=>{if(!e.persisted){release();if(program)gl.deleteProgram(program);if(fallbackTexture)gl.deleteTexture(fallbackTexture);}});
 canvas.addEventListener("webglcontextlost",e=>{e.preventDefault();program=null;error("WebGL context lost; reload to restore 3D.");});
 try{
  try{initGL();}catch(e){program=null;error(e);}
