@@ -43,21 +43,37 @@ export function applyTreeGraphicsPreset(name){
  return setTreeGraphicsSettings(treeGraphicsPresets[name]);
 }
 export function resetTreeGraphicsSettings(){return setTreeGraphicsSettings(DEFAULT_TREE_GRAPHICS);}
-// Distances are measured from the shared snapped window centre, never per eye.
-export function treeLodAtDistance(distance,settings){
+// Horizontal player-to-trunk distance, shared by both eyes. Retain the
+// previous desired tier for a one-metre retreat band (clamped to range).
+export function treeLodAtDistance(distance,settings,previous){
  if(settings.quality==='off')return null;
- if(settings.quality==='high'&&settings.detailMeters>0&&distance<=Math.min(settings.detailMeters,settings.distanceMeters))return 'detailed';
- if((settings.quality==='high'||settings.quality==='medium')&&settings.mediumMeters>0&&distance<=Math.min(settings.mediumMeters,settings.distanceMeters))return 'medium';
+ const detailExit=previous==='detailed'?1:0,mediumExit=previous==='medium'||previous==='detailed'?1:0;
+ if(settings.quality==='high'&&settings.detailMeters>0&&distance<=Math.min(settings.detailMeters+detailExit,settings.distanceMeters))return 'detailed';
+ if((settings.quality==='high'||settings.quality==='medium')&&settings.mediumMeters>0&&distance<=Math.min(settings.mediumMeters+mediumExit,settings.distanceMeters))return 'medium';
  return 'low';
 }
-// One independent stable graphics rank per ecological specimen. Lowering
-// density/thinning never changes the ecological placement or re-rolls identity.
-export function treeGraphicsKeeps(seed,distance,settings){
- if(settings.quality==='off'||settings.densityPercent===0)return false;
+// One stable graphics rank per ecological specimen. The exact density
+// selection and fully retained outer-edge subset are unchanged.
+export const TREE_DITHER_LEVELS=64;
+export function treeGraphicsCoverage(seed,distance,settings){
+ if(settings.quality==='off'||settings.densityPercent===0)return 0;
  let h=Math.imul((seed^0x51ed270b)>>>0,0x7feb352d);
  h=Math.imul(h^(h>>>15),0x846ca68b);
- const rank=((h^(h>>>16))>>>0)/4294967296;
- const t=Math.max(0,Math.min(1,distance/settings.distanceMeters));
- const probability=settings.densityPercent/100*(1-settings.thinningPercent/100*t*t);
- return rank<probability;
+ const rank=((h^(h>>>16))>>>0)/4294967296,density=settings.densityPercent/100,thinning=settings.thinningPercent/100;
+ if(rank>=density)return 0;
+ const range=settings.distanceMeters,inner=.75*range;
+ if(!thinning||distance<=inner||rank<density*(1-thinning))return 1;
+ // Invert the old squared probability curve to recover this tree's
+ // unique disappearance threshold. Centre a short fade on it, shifting
+ // at the outer-band endpoints so interior trees stay solid and the
+ // original outer-edge thinning strength is preserved.
+ const threshold=inner+(range-inner)*Math.sqrt(Math.max(0,(1-rank/density)/thinning));
+ const width=Math.min(2,range*.1),start=Math.max(inner,Math.min(threshold-width/2,range-width));
+ const t=Math.max(0,Math.min(1,(start+width-distance)/width));
+ // Quantize to the actual 64-cell mask. Avoid redundant buffer uploads
+ // and never submit a tree for which every dither cell would be discarded.
+ return Math.round(TREE_DITHER_LEVELS*t*t*(3-2*t))/TREE_DITHER_LEVELS;
+}
+export function treeGraphicsKeeps(seed,distance,settings){
+ return treeGraphicsCoverage(seed,distance,settings)>0;
 }

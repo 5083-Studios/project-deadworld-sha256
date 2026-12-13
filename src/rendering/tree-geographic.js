@@ -3,7 +3,7 @@
 // band retains the Montréal pilot origin, seed and canonical candidate lattice.
 import {generateMixedTreePatch} from '../world-data/tree-ecoregions.js';
 import {createGrassTransition} from './grass-renderer.js';
-import {DEFAULT_TREE_GRAPHICS,treeGraphicsKeeps,treeLodAtDistance} from './tree-graphics.js';
+import {DEFAULT_TREE_GRAPHICS,treeGraphicsCoverage,treeLodAtDistance} from './tree-graphics.js';
 const R=6371000,RAD=Math.PI/180,M=R*RAD,SNAP=12,PADDING=10,HALO=18,SEED=42;
 export const TREE_TRANSITION_HALF_WIDTH_METERS=500,MAX_VISIBLE_TREES=600;
 const wrap=x=>x>=-180&&x<180?x:((x%360+540)%360)-180;
@@ -44,10 +44,12 @@ export function createTreeTransition(atlas,catalog){
  return createGrassTransition(atlas,{profileFor:id=>catalog.profileFor(id)?{ecosystemId:id}:null},TREE_TRANSITION_HALF_WIDTH_METERS);
 }
 function discover(atlas,bounds){return [...new Set(bounds.flatMap(b=>atlas.regionIdsInWindow(...b)))].sort((a,b)=>a-b);}
-function physicalDistance(a,b,lat){
+export function treeTrunkDistance(a,b,lat=b.lat){
  return Math.hypot(wrap(a.lon-b.lon)*M*Math.cos(lat*RAD),(a.lat-b.lat)*M);
 }
-export function treeGeographicCandidates(catalog,atlas,frame,settings=DEFAULT_TREE_GRAPHICS,transition){
+// Broad phase only: no graphics density, LOD, or nearest-first cap here.
+// The halo covers every player location inside the snapped cell.
+export function treeGeographicPool(catalog,atlas,frame,settings=DEFAULT_TREE_GRAPHICS,transition){
  const w=treeGeographicWindow(frame,settings);
  if(!w||!catalog||!atlas||settings.quality==='off'||!settings.densityPercent)return [];
  const area=boundsAt(w.lat,w.lon,w.radius+HALO+4),padded=boundsAt(w.lat,w.lon,w.radius+HALO+TREE_TRANSITION_HALF_WIDTH_METERS+150);
@@ -95,19 +97,26 @@ export function treeGeographicCandidates(catalog,atlas,frame,settings=DEFAULT_TR
  }
  const selected=[];
  for(const t of raw){
-  const d=t.bandId===w.band.id&&Math.abs(t.lon-w.rawLon)<180?
-   Math.hypot((t.x-w.center[0])*w.scale,(t.z-w.center[1])/w.scale):
-   physicalDistance(t,w,w.lat);
-  if(d>w.radius||!treeGraphicsKeeps(t.seed,d,settings))continue;
+  if(treeTrunkDistance(t,w)>w.radius+HALO)continue;
   // Across independent projection seams, compare retained ecological
   // neighbours before graphics filtering. Interior thinning is in the
   // placement generator; only seam candidates need this extra comparison.
   const seam=Math.min(Math.abs(t.lat-bandEdges[t.bandId])*M,Math.abs(t.lat-bandEdges[t.bandId+1])*M,(180-Math.abs(t.lon))*M*Math.cos(t.lat*RAD));
   if(seam<14&&raw.some(b=>b!==t&&(b.bandId!==t.bandId||Math.abs(b.lon-t.lon)>180)&&
-    (b.priority<t.priority||(b.priority===t.priority&&b.id<t.id))&&physicalDistance(t,b,t.lat)<Math.max(t.separation,b.separation)))continue;
+    (b.priority<t.priority||(b.priority===t.priority&&b.id<t.id))&&treeTrunkDistance(t,b,t.lat)<Math.max(t.separation,b.separation)))continue;
   const {priority,separation,bandId,...tree}=t;
-  selected.push({...tree,distanceMeters:d,lod:treeLodAtDistance(d,settings)});
+  selected.push(tree);
  }
- selected.sort((a,b)=>a.distanceMeters-b.distanceMeters||(a.id<b.id?-1:a.id>b.id?1:0));
+ return selected;
+}
+// Stateless geographic helper for tests/consumers. Live renderer measures
+// the same trunk in the terrain tangent frame used by its shader.
+export function treeGeographicCandidates(catalog,atlas,frame,settings=DEFAULT_TREE_GRAPHICS,transition){
+ const selected=treeGeographicPool(catalog,atlas,frame,settings,transition).flatMap(t=>{
+  const d=treeTrunkDistance(t,frame),visibilityCoverage=treeGraphicsCoverage(t.seed,d,settings);
+  return d<=settings.distanceMeters&&visibilityCoverage>0?
+   [{...t,distanceMeters:d,visibilityCoverage,lod:treeLodAtDistance(d,settings)}]:[];
+ });
+ selected.sort((a,b)=>a.distanceMeters-b.distanceMeters||a.seed-b.seed||(a.id<b.id?-1:a.id>b.id?1:0));
  return selected.slice(0,MAX_VISIBLE_TREES);
 }
