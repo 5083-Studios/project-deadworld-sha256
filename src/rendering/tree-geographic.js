@@ -3,7 +3,7 @@
 // band retains the Montréal pilot origin, seed and canonical candidate lattice.
 import {generateMixedTreePatch} from '../world-data/tree-ecoregions.js';
 import {createGrassTransition} from './grass-renderer.js';
-import {DEFAULT_TREE_GRAPHICS,treeGraphicsKeeps,treeLodAtDistance} from './tree-graphics.js';
+import {DEFAULT_TREE_GRAPHICS,treeGraphicsCoverage,treeLodAtDistance} from './tree-graphics.js';
 const R=6371000,RAD=Math.PI/180,M=R*RAD,SNAP=12,PADDING=10,HALO=18,SEED=42;
 export const TREE_TRANSITION_HALF_WIDTH_METERS=500,MAX_VISIBLE_TREES=600;
 const wrap=x=>x>=-180&&x<180?x:((x%360+540)%360)-180;
@@ -113,9 +113,9 @@ export function treeGeographicPool(catalog,atlas,frame,settings=DEFAULT_TREE_GRA
 // the same trunk in the terrain tangent frame used by its shader.
 export function treeGeographicCandidates(catalog,atlas,frame,settings=DEFAULT_TREE_GRAPHICS,transition){
  const selected=treeGeographicPool(catalog,atlas,frame,settings,transition).flatMap(t=>{
-  const d=treeTrunkDistance(t,frame);
-  return d<=settings.distanceMeters&&treeGraphicsKeeps(t.seed,d,settings)?
-   [{...t,distanceMeters:d,lod:treeLodAtDistance(d,settings)}]:[];
+  const d=treeTrunkDistance(t,frame),visibilityCoverage=treeGraphicsCoverage(t.seed,d,settings);
+  return d<=settings.distanceMeters&&visibilityCoverage>0?
+   [{...t,distanceMeters:d,visibilityCoverage,lod:treeLodAtDistance(d,settings)}]:[];
  });
  selected.sort((a,b)=>a.distanceMeters-b.distanceMeters||a.seed-b.seed||(a.id<b.id?-1:a.id>b.id?1:0));
  return selected.slice(0,MAX_VISIBLE_TREES);
