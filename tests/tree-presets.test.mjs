@@ -143,3 +143,14 @@ assert.ok(sampleTreePreset('phoenix-theophrasti',42).foliageOptions.crownLayerin
 assert.ok(treePresets.some(p=>p.id==="zelkova-carpinifolia"));
 assert.ok(sampleTreePreset("zelkova-carpinifolia",42).skeletonOptions.heightMeters>sampleTreePreset("zelkova-abelicea",42).skeletonOptions.heightMeters);
 assert.equal(sampleTreePreset("cupressus-sempervirens",42).skeletonFamily,"tiered");
+
+// Malay Archipelago identity-only extension; global sweep above exercises six seeds and four LODs.
+for(const id of ["rubroshorea-leprosula","dipterocarpus-grandiflorus","dryobalanops-aromatica","koompassia-excelsa","dyera-costulata","dyera-polyphylla","shorea-albida","gonystylus-bancanus","agathis-borneensis","agathis-dammara","pinus-kesiya","pinus-merkusii","dacrycarpus-imbricatus","castanopsis-javanica","lithocarpus-sundaicus","diospyros-celebica","eucalyptus-deglupta","eucalyptus-urophylla","pterocarpus-indicus","intsia-bijuga","ficus-benjamina","casuarina-equisetifolia","terminalia-catappa","aleurites-moluccanus","santalum-album","myristica-fragrans","syzygium-aromaticum","bruguiera-gymnorhiza","pandanus-tectorius","araucaria-hunsteinii","nothofagus-pullei","arenga-pinnata","metroxylon-sagu","saribus-rotundifolius","sphaeropteris-glauca","nypa-fruticans","borassus-flabellifer","caryota-mitis"]) assert.ok(treePresets.some(p=>p.id===id),id);
+for(const seed of [0,1,42,57,123456,4294967295]){
+ const t=generatePresetTree("koompassia-excelsa",seed),s=generatePresetTree("dyera-polyphylla",seed);
+ assert.ok(t.skeleton.heightMeters>s.skeleton.heightMeters);
+ assert.ok(t.skeleton.paths.some(p=>p.kind==="root"));
+ assert.equal(sampleTreePreset("pandanus-tectorius",seed).foliageFamily,"succulent-rosettes");
+ assert.ok(generatePresetTree("metroxylon-sagu",seed).foliage.instances.length>=14);
+ assert.ok(sampleTreePreset("nypa-fruticans",seed).skeletonOptions.heightMeters<=.45);
+}
