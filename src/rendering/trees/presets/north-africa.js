@@ -186,8 +186,8 @@ export const northAfricanTreePresets = [
      28
     ],
     "diameterMeters": [
-     0.45,
-     0.95
+     0.55,
+     1.25
     ],
     "spreadFactor": [
      0.8,
@@ -319,13 +319,16 @@ export const northAfricanTreePresets = [
    }
   },
   "research": {
-   "status": "candidate-reference-review-pending",
+   "status": "provisional-regional-calibration",
    "botanical": [
     "https://www.conifers.org/pi/Abies_marocana.php",
-    "https://www.conifers.org/pi/Abies_numidica.php"
+    "https://www.conifers.org/pi/Abies_numidica.php",
+    "https://threatenedconifers.rbge.org.uk/conifers/abies-pinsapo-var.-marocana"
    ],
-   "photographs": [],
-   "notes": "Dense conical dark crown; low tiers and straight bole. Shared visual proxy for Algerian fir. Individual photographic/dimension review remains pending.",
+   "photographs": [
+    "https://threatenedconifers.rbge.org.uk/conifers/abies-pinsapo-var.-marocana"
+   ],
+   "notes": "Dense conical dark crown; low tiers and straight bole. Shared visual proxy for Algerian fir. Rif forest image shows narrow tiered mature crowns, some irregular thinning. RBGE describes 30 m and 1–1.5 m DBH upper sizes. Complete mature bark/foliage/dimension cross-check and viewer acceptance remain pending.",
    "visualScale": "Crown-scale render proxy, not literal leaf measurements; ranges are provisional artistic estimates."
   }
  },
@@ -480,12 +483,14 @@ export const northAfricanTreePresets = [
    }
   },
   "research": {
-   "status": "candidate-reference-review-pending",
+   "status": "provisional-regional-calibration",
    "botanical": [
     "https://www.conifers.org/pi/Pinus_halepensis.php"
    ],
-   "photographs": [],
-   "notes": "Open irregular rounded to flat crown; slender asymmetrical branches. Individual photographic/dimension review remains pending.",
+   "photographs": [
+    "https://www.ebay.co.uk/itm/356778238358"
+   ],
+   "notes": "Open irregular rounded to flat crown; slender asymmetrical branches. Commercial image attributed to species shows irregular rounded separated foliage lobes and angled trunk. Identification not independently verified; botanical description is stronger evidence. Complete mature bark/foliage/dimension cross-check and viewer acceptance remain pending.",
    "visualScale": "Crown-scale render proxy, not literal leaf measurements; ranges are provisional artistic estimates."
   }
  },
@@ -640,12 +645,14 @@ export const northAfricanTreePresets = [
    }
   },
   "research": {
-   "status": "candidate-reference-review-pending",
+   "status": "provisional-regional-calibration",
    "botanical": [
     "https://www.conifers.org/pi/Pinus_pinea.php"
    ],
-   "photographs": [],
-   "notes": "High broad parasol crown, thick plate bark. Ancient cultivation obscures native limits; do not infer natural North African occurrence from this identity. Individual photographic/dimension review remains pending.",
+   "photographs": [
+    "https://commons.wikimedia.org/wiki/File:Boadilla_del_Monte,_árboles_3.jpg"
+   ],
+   "notes": "High broad parasol crown, thick plate bark. Ancient cultivation obscures native limits; do not infer natural North African occurrence from this identity. Photo shows flat dense parasol, high clear trunk and stout ascending forks. Complete mature bark/foliage/dimension cross-check and viewer acceptance remain pending.",
    "visualScale": "Crown-scale render proxy, not literal leaf measurements; ranges are provisional artistic estimates."
   }
  },
@@ -824,7 +831,7 @@ export const northAfricanTreePresets = [
    "ranges": {
     "heightMeters": [
      5,
-     12
+     10
     ],
     "diameterMeters": [
      0.18,
@@ -960,12 +967,15 @@ export const northAfricanTreePresets = [
    }
   },
   "research": {
-   "status": "candidate-reference-review-pending",
+   "status": "provisional-regional-calibration",
    "botanical": [
-    "https://www.treesandshrubsonline.org/articles/tetraclinis/tetraclinis-articulata/"
+    "https://www.treesandshrubsonline.org/articles/tetraclinis/tetraclinis-articulata/",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC9483659/"
    ],
-   "photographs": [],
-   "notes": "Irregular narrow to rounded crown, ascending branches and flattened scale sprays; coppice architecture approximate. Individual photographic/dimension review remains pending.",
+   "photographs": [
+    "https://fjpower.forumgratuit.org/t7734-tetraclinis-articulata-thuya-de-berberie"
+   ],
+   "notes": "Irregular narrow to rounded crown, ascending branches and flattened scale sprays; coppice architecture approximate. Image attributed to species shows low thick clustered stems and ascending compact foliage. Literature describes usually 6–8 m, rarely 15 m. Complete mature bark/foliage/dimension cross-check and viewer acceptance remain pending.",
    "visualScale": "Crown-scale render proxy, not literal leaf measurements; ranges are provisional artistic estimates."
   }
  },
@@ -1282,12 +1292,14 @@ export const northAfricanTreePresets = [
    }
   },
   "research": {
-   "status": "candidate-reference-review-pending",
+   "status": "provisional-regional-calibration",
    "botanical": [
     "https://threatenedconifers.rbge.org.uk/conifers/cupressus-dupreziana"
    ],
-   "photographs": [],
-   "notes": "More regular open conic crown than old Saharan cypress; often treated as C. dupreziana var. atlantica; distinct visual identity provisional. Individual photographic/dimension review remains pending.",
+   "photographs": [
+    "https://commons.wikimedia.org/wiki/Category:Cupressus_atlantica"
+   ],
+   "notes": "More regular open conic crown than old Saharan cypress; often treated as C. dupreziana var. atlantica; distinct visual identity provisional. Atlas landscape photo shows conical, rather irregular green crown; lower bole not visible. Complete mature bark/foliage/dimension cross-check and viewer acceptance remain pending.",
    "visualScale": "Crown-scale render proxy, not literal leaf measurements; ranges are provisional artistic estimates."
   }
  },
@@ -1442,12 +1454,14 @@ export const northAfricanTreePresets = [
    }
   },
   "research": {
-   "status": "candidate-reference-review-pending",
+   "status": "provisional-regional-calibration",
    "botanical": [
     "https://www.conifers.org/cu/Juniperus_thurifera.php"
    ],
-   "photographs": [],
-   "notes": "Stocky weathered mountain tree with compact rounded crown and fibrous bark. Individual photographic/dimension review remains pending.",
+   "photographs": [
+    "https://www.tela-botanica.org/2025/02/lavantage-davoir-des-petites-feuilles-pour-certains-arbres/"
+   ],
+   "notes": "Stocky weathered mountain tree with compact rounded crown and fibrous bark. Atlas image shows short broad trunk with multiple ascending branches and rounded dense foliage lobes. Complete mature bark/foliage/dimension cross-check and viewer acceptance remain pending.",
    "visualScale": "Crown-scale render proxy, not literal leaf measurements; ranges are provisional artistic estimates."
   }
  },
@@ -1602,12 +1616,14 @@ export const northAfricanTreePresets = [
    }
   },
   "research": {
-   "status": "candidate-reference-review-pending",
+   "status": "provisional-regional-calibration",
    "botanical": [
     "https://www.conifers.org/cu/Juniperus_turbinata.php"
    ],
-   "photographs": [],
-   "notes": "Coastal wind-shaped small tree; compact dense scale foliage. Canarian taxon retained separately. Individual photographic/dimension review remains pending.",
+   "photographs": [
+    "https://www.conifers.org/cu/Juniperus_turbinata.php"
+   ],
+   "notes": "Coastal wind-shaped small tree; compact dense scale foliage. Canarian taxon retained separately. Rock ledge image shows contorted fibrous trunk and compact scale foliage, extreme wind form. Complete mature bark/foliage/dimension cross-check and viewer acceptance remain pending.",
    "visualScale": "Crown-scale render proxy, not literal leaf measurements; ranges are provisional artistic estimates."
   }
  },
@@ -1767,8 +1783,9 @@ export const northAfricanTreePresets = [
     "https://www.conifers.org/cu/Juniperus_canariensis.php"
    ],
    "photographs": [],
-   "notes": "Wind-shaped broad asymmetrical crown and twisted bole; not J. cedrus. Individual photographic/dimension review remains pending.",
-   "visualScale": "Crown-scale render proxy, not literal leaf measurements; ranges are provisional artistic estimates."
+   "notes": "Wind-shaped broad asymmetrical crown and twisted bole; not J. cedrus. Inspected El Hierro wind-sculpted specimen in image search (specific source URL unavailable). Extreme horizontal distortion cannot be reproduced exactly. Complete mature bark/foliage/dimension cross-check and viewer acceptance remain pending.",
+   "visualScale": "Crown-scale render proxy, not literal leaf measurements; ranges are provisional artistic estimates.",
+   "visualReferenceUnlinked": "Inspected El Hierro wind-sculpted specimen in image search (specific source URL unavailable). Extreme horizontal distortion cannot be reproduced exactly."
   }
  },
  {
@@ -1922,12 +1939,14 @@ export const northAfricanTreePresets = [
    }
   },
   "research": {
-   "status": "candidate-reference-review-pending",
+   "status": "provisional-regional-calibration",
    "botanical": [
     "https://www.conifers.org/cu/Juniperus_cedrus.php"
    ],
-   "photographs": [],
-   "notes": "Drooping fine prickly foliage on irregular spreading branches; cliff and montane form. Individual photographic/dimension review remains pending.",
+   "photographs": [
+    "https://discoverexperience.com/flora-del-parque-nacional-del-teide/"
+   ],
+   "notes": "Drooping fine prickly foliage on irregular spreading branches; cliff and montane form. Image shows ancient cliff tree with contorted trunk and sparse irregular tufts, not a representative straight-grown adult. Complete mature bark/foliage/dimension cross-check and viewer acceptance remain pending.",
    "visualScale": "Crown-scale render proxy, not literal leaf measurements; ranges are provisional artistic estimates."
   }
  },
@@ -2250,13 +2269,15 @@ export const northAfricanTreePresets = [
    }
   },
   "research": {
-   "status": "candidate-reference-review-pending",
+   "status": "provisional-regional-calibration",
    "botanical": [
     "https://www.oneearth.org/bioregions/south-mediterranean-mixed-woodlands-forests-pa23/",
     "https://powo.science.kew.org/results?q=Quercus%20rotundifolia"
    ],
-   "photographs": [],
-   "notes": "Dense dark rounded evergreen crown; Q. rotundifolia is a provisional similar visual proxy. Individual photographic/dimension review remains pending.",
+   "photographs": [
+    "https://www.promessedefleurs.com/conseil-plantes-jardin/ficheconseil/10-arbres-resistant-au-vent/"
+   ],
+   "notes": "Dense dark rounded evergreen crown; Q. rotundifolia is a provisional similar visual proxy. Mature tree with low dark forks and large rounded crown. Complete mature bark/foliage/dimension cross-check and viewer acceptance remain pending.",
    "visualScale": "Crown-scale render proxy, not literal leaf measurements; ranges are provisional artistic estimates."
   }
  },
@@ -2417,13 +2438,16 @@ export const northAfricanTreePresets = [
    }
   },
   "research": {
-   "status": "candidate-reference-review-pending",
+   "status": "provisional-regional-calibration",
    "botanical": [
     "https://www.treesandshrubsonline.org/articles/quercus/",
-    "https://www.treesandshrubsonline.org/articles/quercus/quercus-afares/"
+    "https://www.treesandshrubsonline.org/articles/quercus/quercus-afares/",
+    "https://hortflora.rbg.vic.gov.au/taxon/ad8de332-5340-11e7-b82b-005056b0018f"
    ],
-   "photographs": [],
-   "notes": "Tall broad canopy, comparatively large shallow-lobed leaves. Q. afares represented provisionally by same deciduous oak form. Individual photographic/dimension review remains pending.",
+   "photographs": [
+    "https://www.treesandshrubsonline.org/articles/quercus/quercus-canariensis/"
+   ],
+   "notes": "Tall broad canopy, comparatively large shallow-lobed leaves. Q. afares represented provisionally by same deciduous oak form. Mature cultivated specimen shows large rounded dense crown and stout trunk; native stature can vary. Complete mature bark/foliage/dimension cross-check and viewer acceptance remain pending.",
    "visualScale": "Crown-scale render proxy, not literal leaf measurements; ranges are provisional artistic estimates."
   }
  },
@@ -2578,12 +2602,14 @@ export const northAfricanTreePresets = [
    }
   },
   "research": {
-   "status": "candidate-reference-review-pending",
+   "status": "provisional-regional-calibration",
    "botanical": [
     "https://www.oneearth.org/bioregions/south-mediterranean-mixed-woodlands-forests-pa23/"
    ],
-   "photographs": [],
-   "notes": "Large arborescent maquis form, not typical low scrub; sharp leaf margins approximated. Individual photographic/dimension review remains pending.",
+   "photographs": [
+    "https://commons.wikimedia.org/wiki/File:Quercus_coccifera_-_Kermes_Oak_-3.JPG"
+   ],
+   "notes": "Large arborescent maquis form, not typical low scrub; sharp leaf margins approximated. Tree-sized individual from Turkey shows dense rounded crown atop short clustered stems; smaller shrub habit common. Complete mature bark/foliage/dimension cross-check and viewer acceptance remain pending.",
    "visualScale": "Crown-scale render proxy, not literal leaf measurements; ranges are provisional artistic estimates."
   }
  },
@@ -3062,12 +3088,14 @@ export const northAfricanTreePresets = [
    }
   },
   "research": {
-   "status": "candidate-reference-review-pending",
+   "status": "provisional-regional-calibration",
    "botanical": [
     "https://www.floracanaria.com/canary_islands_flora/canarias/piso_termocanario_seco.html"
    ],
-   "photographs": [],
-   "notes": "Arborescent maquis form with compact dense evergreen pinnate foliage. Individual photographic/dimension review remains pending.",
+   "photographs": [
+    "https://www.apatita.com/herbario/especie.php?id=Pistacia_lentiscus"
+   ],
+   "notes": "Arborescent maquis form with compact dense evergreen pinnate foliage. Mature tree form shows compact dark rounded canopy and low fork; retain basal-stem maquis approximation. Complete mature bark/foliage/dimension cross-check and viewer acceptance remain pending.",
    "visualScale": "Crown-scale render proxy, not literal leaf measurements; ranges are provisional artistic estimates."
   }
  },
@@ -3228,13 +3256,16 @@ export const northAfricanTreePresets = [
    }
   },
   "research": {
-   "status": "candidate-reference-review-pending",
+   "status": "provisional-regional-calibration",
    "botanical": [
     "https://www.oneearth.org/bioregions/south-mediterranean-mixed-woodlands-forests-pa23/",
-    "https://www.floracanaria.com/canary_islands_flora/canarias/piso_termocanario_seco.html"
+    "https://www.floracanaria.com/canary_islands_flora/canarias/piso_termocanario_seco.html",
+    "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A610675-1/general-information"
    ],
-   "photographs": [],
-   "notes": "Gnarled short trunk, grey-green narrow leaves, open rounded crown; wild rather than managed orchard form. Individual photographic/dimension review remains pending.",
+   "photographs": [
+    "https://www.teline.fr/en/photos/oleaceae/olea-europaea-subsp.-europaea-var.-sylvestris"
+   ],
+   "notes": "Gnarled short trunk, grey-green narrow leaves, open rounded crown; wild rather than managed orchard form. Moroccan wild olive photo shows very short broad twisted trunk and dense spreading narrow-leaved canopy. Kew reports height up to 15 m. Complete mature bark/foliage/dimension cross-check and viewer acceptance remain pending.",
    "visualScale": "Crown-scale render proxy, not literal leaf measurements; ranges are provisional artistic estimates."
   }
  },
@@ -3264,16 +3295,16 @@ export const northAfricanTreePresets = [
      1.05
     ],
     "crownStart": [
-     0.1,
-     0.29
+     0.08,
+     0.24
     ],
     "branchCount": [
      5,
      9
     ],
     "branchInclinationDegrees": [
-     15,
-     35
+     30,
+     55
     ],
     "trunkCurvature": [
      0.07,
@@ -3325,8 +3356,8 @@ export const northAfricanTreePresets = [
      0.85
     ],
     "density": [
-     8,
-     12
+     5,
+     9
     ],
     "leafletCount": [
      7,
@@ -3389,12 +3420,14 @@ export const northAfricanTreePresets = [
    }
   },
   "research": {
-   "status": "candidate-reference-review-pending",
+   "status": "provisional-regional-calibration",
    "botanical": [
     "https://www.oneearth.org/ecoregions/east-saharan-montane-xeric-woodlands/"
    ],
-   "photographs": [],
-   "notes": "Small contorted Saharan mountain refugium olive; separate size and architecture from Mediterranean olive. Individual photographic/dimension review remains pending.",
+   "photographs": [
+    "https://commons.wikimedia.org/wiki/File:Olea_europaea_subsp_laperrinei.jpg"
+   ],
+   "notes": "Small contorted Saharan mountain refugium olive; separate size and architecture from Mediterranean olive. Hoggar image shows multi-fork twisted pale trunk, sparse narrow foliage, more upright branches than coastal wild olive. Complete mature bark/foliage/dimension cross-check and viewer acceptance remain pending.",
    "visualScale": "Crown-scale render proxy, not literal leaf measurements; ranges are provisional artistic estimates."
   }
  },
@@ -3549,12 +3582,14 @@ export const northAfricanTreePresets = [
    }
   },
   "research": {
-   "status": "candidate-reference-review-pending",
+   "status": "provisional-regional-calibration",
    "botanical": [
     "https://www.oneearth.org/bioregions/south-mediterranean-mixed-woodlands-forests-pa23/"
    ],
-   "photographs": [],
-   "notes": "Low broad crown, dark leathery paired leaflets and sturdy branches. Individual photographic/dimension review remains pending.",
+   "photographs": [
+    "https://nectasource.co.za/product/ceratonia-siliqua-carob/"
+   ],
+   "notes": "Low broad crown, dark leathery paired leaflets and sturdy branches. Cultivated reference shows broad low dense round crown; bark largely shadowed. Complete mature bark/foliage/dimension cross-check and viewer acceptance remain pending.",
    "visualScale": "Crown-scale render proxy, not literal leaf measurements; ranges are provisional artistic estimates."
   }
  },
@@ -3871,12 +3906,14 @@ export const northAfricanTreePresets = [
    }
   },
   "research": {
-   "status": "candidate-reference-review-pending",
+   "status": "provisional-regional-calibration",
    "botanical": [
     "https://ecocrop.apps.fao.org/ecocrop/srv/en/cropView?id=3608"
    ],
-   "photographs": [],
-   "notes": "Spiny irregular dryland tree; paired leaflets approximated by minimal compound mesh. Individual photographic/dimension review remains pending.",
+   "photographs": [
+    "https://mahally.com/products/1283974994/552590687/"
+   ],
+   "notes": "Spiny irregular dryland tree; paired leaflets approximated by minimal compound mesh. Commercial photo attributed to desert date shows irregular dense crown and hanging outer twigs; identity not independently confirmed. Complete mature bark/foliage/dimension cross-check and viewer acceptance remain pending.",
    "visualScale": "Crown-scale render proxy, not literal leaf measurements; ranges are provisional artistic estimates."
   }
  },
@@ -4031,12 +4068,14 @@ export const northAfricanTreePresets = [
    }
   },
   "research": {
-   "status": "candidate-reference-review-pending",
+   "status": "provisional-regional-calibration",
    "botanical": [
     "https://powo.science.kew.org/results?q=Ziziphus%20spina-christi"
    ],
-   "photographs": [],
-   "notes": "Rounded thorny dryland tree with small ovate leaves; source and photograph review pending. Individual photographic/dimension review remains pending.",
+   "photographs": [
+    "https://www.cacti.ae/products/ziziphus-spina-christi"
+   ],
+   "notes": "Rounded thorny dryland tree with small ovate leaves; source and photograph review pending. Cultivated reference shows sloping dark trunk, broad rounded light-green foliage and slight hanging tips; site dimensions still pending. Complete mature bark/foliage/dimension cross-check and viewer acceptance remain pending.",
    "visualScale": "Crown-scale render proxy, not literal leaf measurements; ranges are provisional artistic estimates."
   }
  },
@@ -4051,7 +4090,7 @@ export const northAfricanTreePresets = [
    }
   ],
   "skeleton": {
-   "family": "umbrella",
+   "family": "tortuous",
    "ranges": {
     "heightMeters": [
      3,
@@ -4062,24 +4101,24 @@ export const northAfricanTreePresets = [
      0.3
     ],
     "spreadFactor": [
-     0.7,
-     1.25
+     0.75,
+     1.2
     ],
     "crownStart": [
-     0.26,
-     0.48
+     0.05,
+     0.19
     ],
     "branchCount": [
-     5,
-     9
+     8,
+     12
     ],
     "branchInclinationDegrees": [
-     5,
-     22
+     35,
+     62
     ],
     "trunkCurvature": [
-     0.04,
-     0.13
+     0.06,
+     0.15
     ],
     "branchCurvature": [
      0.2,
@@ -4191,12 +4230,14 @@ export const northAfricanTreePresets = [
    }
   },
   "research": {
-   "status": "candidate-reference-review-pending",
+   "status": "provisional-regional-calibration",
    "botanical": [
     "https://powo.science.kew.org/results?q=Vachellia%20flava"
    ],
-   "photographs": [],
-   "notes": "Small fine-leaved desert acacia (syn. Acacia ehrenbergiana), distinct from the existing taller umbrella thorn. Individual photographic/dimension review remains pending.",
+   "photographs": [
+    "https://www.teline.fr/en/photos/fabaceae/vachellia-flava"
+   ],
+   "notes": "Small fine-leaved desert acacia (syn. Acacia ehrenbergiana), distinct from the existing taller umbrella thorn. Moroccan image shows low forked stems and ascending thorny branches; not flat-topped like V. tortilis. Recalibrated to basal irregular ascending crown. Complete mature bark/foliage/dimension cross-check and viewer acceptance remain pending.",
    "visualScale": "Crown-scale render proxy, not literal leaf measurements; ranges are provisional artistic estimates."
   }
  },
@@ -4287,8 +4328,8 @@ export const northAfricanTreePresets = [
      0.75
     ],
     "density": [
-     8,
-     13
+     5,
+     9
     ],
     "leafletCount": [
      7,
@@ -4351,12 +4392,14 @@ export const northAfricanTreePresets = [
    }
   },
   "research": {
-   "status": "candidate-reference-review-pending",
+   "status": "provisional-regional-calibration",
    "botanical": [
     "https://powo.science.kew.org/results?q=Maerua%20crassifolia"
    ],
-   "photographs": [],
-   "notes": "Small desert wadi tree, compact leathery foliage; mature dimensions need further review. Individual photographic/dimension review remains pending.",
+   "photographs": [
+    "https://www.teline.fr/fr/photos/capparaceae/maerua-crassifolia"
+   ],
+   "notes": "Small desert wadi tree, compact leathery foliage; mature dimensions need further review. Morocco image shows pale multiple slender stems and sparse fine crown; reduced proxy density. Complete mature bark/foliage/dimension cross-check and viewer acceptance remain pending.",
    "visualScale": "Crown-scale render proxy, not literal leaf measurements; ranges are provisional artistic estimates."
   }
  },
@@ -4515,12 +4558,14 @@ export const northAfricanTreePresets = [
    }
   },
   "research": {
-   "status": "candidate-reference-review-pending",
+   "status": "provisional-regional-calibration",
    "botanical": [
     "https://ask.ifas.ufl.edu/publication/FR314"
    ],
-   "photographs": [],
-   "notes": "Slender trunk with retained leaf bases, relatively open arched grey-green crown; wild provenance uncertain because of ancient cultivation. Individual photographic/dimension review remains pending.",
+   "photographs": [
+    "https://www.arborescence.ma/produit/phoenix-dactylifera-dattier"
+   ],
+   "notes": "Slender trunk with retained leaf bases, relatively open arched grey-green crown; wild provenance uncertain because of ancient cultivation. Cultivated Moroccan image shows slender tall patterned trunks and looser crown than Canary date palm. Complete mature bark/foliage/dimension cross-check and viewer acceptance remain pending.",
    "visualScale": "Crown-scale render proxy, not literal leaf measurements; ranges are provisional artistic estimates."
   }
  },
@@ -4841,12 +4886,14 @@ export const northAfricanTreePresets = [
    }
   },
   "research": {
-   "status": "candidate-reference-review-pending",
+   "status": "provisional-regional-calibration",
    "botanical": [
     "https://pmc.ncbi.nlm.nih.gov/articles/PMC4963400/"
    ],
-   "photographs": [],
-   "notes": "Natural low fan palm; single-stem approximation only, no basal clump support. Individual photographic/dimension review remains pending.",
+   "photographs": [
+    "https://meteosierra.com/naturaleza/flora/chamaerops-humilis/"
+   ],
+   "notes": "Natural low fan palm; single-stem approximation only, no basal clump support. Photo shows clustered short rough stems and fan blades with retained dead skirts; current single-stem form cannot reproduce full clump. Complete mature bark/foliage/dimension cross-check and viewer acceptance remain pending.",
    "visualScale": "Crown-scale render proxy, not literal leaf measurements; ranges are provisional artistic estimates."
   }
  },
@@ -5272,12 +5319,15 @@ export const northAfricanTreePresets = [
    }
   },
   "research": {
-   "status": "candidate-reference-review-pending",
+   "status": "provisional-regional-calibration",
    "botanical": [
-    "https://www.floracanaria.com/canary_islands_flora/canarias/pisos_vegetacion_canarias.html"
+    "https://www.floracanaria.com/canary_islands_flora/canarias/pisos_vegetacion_canarias.html",
+    "https://www.biodiversidadcanarias.es/biota/especie/F00766"
    ],
-   "photographs": [],
-   "notes": "Dense basal candelabra succulent stems; current generator approximates rather than reproduces multi-stem clumps. Individual photographic/dimension review remains pending.",
+   "photographs": [
+    "https://www.inoutviajes.com/noticia/20557/turismo-nacional/las-palmas-de-gran-canaria-cuenta-con-rutas-y-paisajes-en-entornos-naturales-inolvidables.html"
+   ],
+   "notes": "Dense basal candelabra succulent stems; current generator approximates rather than reproduces multi-stem clumps. Botanical-garden image and wild Tenerife image search show dense upright green ribbed columns from low bases. Existing candelabra proxy lacks exact clump architecture. Complete mature bark/foliage/dimension cross-check and viewer acceptance remain pending.",
    "visualScale": "Crown-scale render proxy, not literal leaf measurements; ranges are provisional artistic estimates."
   }
  },
@@ -5379,12 +5429,14 @@ export const northAfricanTreePresets = [
    }
   },
   "research": {
-   "status": "candidate-reference-review-pending",
+   "status": "provisional-regional-calibration",
    "botanical": [
     "https://www.oneearth.org/ecoregions/mediterranean-acacia-argania-dry-woodlands-and-succulent-thickets/"
    ],
-   "photographs": [],
-   "notes": "Low succulent thicket framework; no imported cactus identity, no true basal clump geometry. Individual photographic/dimension review remains pending.",
+   "photographs": [
+    "https://www.teline.fr/fr/photos/euphorbiaceae/euphorbia-officinarum-subsp.-officinarum"
+   ],
+   "notes": "Low succulent thicket framework; no imported cactus identity, no true basal clump geometry. Morocco image shows compact low succulent colony of closely spaced spiny upright ribs; no tall exposed central stem. Complete mature bark/foliage/dimension cross-check and viewer acceptance remain pending.",
    "visualScale": "Crown-scale render proxy, not literal leaf measurements; ranges are provisional artistic estimates."
   }
  },
@@ -5403,7 +5455,7 @@ export const northAfricanTreePresets = [
    "ranges": {
     "heightMeters": [
      10,
-     22
+     20
     ],
     "diameterMeters": [
      0.32,
@@ -5539,12 +5591,15 @@ export const northAfricanTreePresets = [
    }
   },
   "research": {
-   "status": "candidate-reference-review-pending",
+   "status": "provisional-regional-calibration",
    "botanical": [
-    "https://ifcn.madeira.gov.pt/pt/areas-protegidas/parque-natural-da-madeira/valores-naturais.html"
+    "https://ifcn.madeira.gov.pt/pt/areas-protegidas/parque-natural-da-madeira/valores-naturais.html",
+    "https://www.macaronesian.org/en/show/laurel-loro-laurus-novocanariensis"
    ],
-   "photographs": [],
-   "notes": "Dense evergreen cloud-forest canopy with lanceolate leaves; no regional seasonal behavior. Individual photographic/dimension review remains pending.",
+   "photographs": [
+    "https://marimurtra.cat/museu/gb/22-laurus-novocanariensis/"
+   ],
+   "notes": "Dense evergreen cloud-forest canopy with lanceolate leaves; no regional seasonal behavior. Botanical garden image shows pale straight stems and dense dark glossy foliage; species description reports to 20 m. Complete mature bark/foliage/dimension cross-check and viewer acceptance remain pending.",
    "visualScale": "Crown-scale render proxy, not literal leaf measurements; ranges are provisional artistic estimates."
   }
  },
@@ -5699,12 +5754,14 @@ export const northAfricanTreePresets = [
    }
   },
   "research": {
-   "status": "candidate-reference-review-pending",
+   "status": "provisional-regional-calibration",
    "botanical": [
     "https://onlinelibrary.wiley.com/doi/full/10.1111/jbi.15091"
    ],
-   "photographs": [],
-   "notes": "Tall dense laurel-forest canopy; old irregular trunk, modest basal flare only. Individual photographic/dimension review remains pending.",
+   "photographs": [
+    "https://www.rexby.com/themadeiratravelista/ttd/mystical-forest-with-twisted-trees"
+   ],
+   "notes": "Tall dense laurel-forest canopy; old irregular trunk, modest basal flare only. Fanal image shows massive dark mossy branches and irregular canopy; image is a partial view and ancient open-grown form is not representative of every tree. Complete mature bark/foliage/dimension cross-check and viewer acceptance remain pending.",
    "visualScale": "Crown-scale render proxy, not literal leaf measurements; ranges are provisional artistic estimates."
   }
  },
@@ -5859,12 +5916,14 @@ export const northAfricanTreePresets = [
    }
   },
   "research": {
-   "status": "candidate-reference-review-pending",
+   "status": "provisional-regional-calibration",
    "botanical": [
     "https://ifcn.madeira.gov.pt/pt/areas-protegidas/parque-natural-da-madeira/valores-naturais.html"
    ],
-   "photographs": [],
-   "notes": "Large elongated lauroid leaves, broad evergreen crown; no seasonal red leaf rule. Individual photographic/dimension review remains pending.",
+   "photographs": [
+    "https://de.la-palma.travel/vinatigo-indische-persea-persea-indica/"
+   ],
+   "notes": "Large elongated lauroid leaves, broad evergreen crown; no seasonal red leaf rule. La Palma image shows tall dense crown, elongated leaves, grey stem and basal regrowth. Complete mature bark/foliage/dimension cross-check and viewer acceptance remain pending.",
    "visualScale": "Crown-scale render proxy, not literal leaf measurements; ranges are provisional artistic estimates."
   }
  },
@@ -6019,12 +6078,14 @@ export const northAfricanTreePresets = [
    }
   },
   "research": {
-   "status": "candidate-reference-review-pending",
+   "status": "provisional-regional-calibration",
    "botanical": [
     "https://ifcn.madeira.gov.pt/pt/areas-protegidas/parque-natural-da-madeira/valores-naturais.html"
    ],
-   "photographs": [],
-   "notes": "Smaller dense dark leathery laurel crown, comparatively fine foliage. Individual photographic/dimension review remains pending.",
+   "photographs": [
+    "https://www.icia.es/icia/jao/autoguiajao/Apollonias%20barbujana.html?lang=2"
+   ],
+   "notes": "Smaller dense dark leathery laurel crown, comparatively fine foliage. Botanical garden image shows rough dark brown multi-forked bole; full canopy not visible. Complete mature bark/foliage/dimension cross-check and viewer acceptance remain pending.",
    "visualScale": "Crown-scale render proxy, not literal leaf measurements; ranges are provisional artistic estimates."
   }
  },
@@ -6179,12 +6240,14 @@ export const northAfricanTreePresets = [
    }
   },
   "research": {
-   "status": "candidate-reference-review-pending",
+   "status": "provisional-regional-calibration",
    "botanical": [
     "https://www.oneearth.org/ecoregions/madeira-evergreen-forests/"
    ],
-   "photographs": [],
-   "notes": "Fine dense twig foliage approximated by scale sprays, woody tree heath rather than low heather. Individual photographic/dimension review remains pending.",
+   "photographs": [
+    "https://www.inaturalist.org/taxa/82688-Erica-arborea"
+   ],
+   "notes": "Fine dense twig foliage approximated by scale sprays, woody tree heath rather than low heather. Image search shows thick twisted bark and narrow twig crowns; photographed old specimen does not establish common mature dimensions. Complete mature bark/foliage/dimension cross-check and viewer acceptance remain pending.",
    "visualScale": "Crown-scale render proxy, not literal leaf measurements; ranges are provisional artistic estimates."
   }
  },
@@ -6339,12 +6402,15 @@ export const northAfricanTreePresets = [
    }
   },
   "research": {
-   "status": "candidate-reference-review-pending",
+   "status": "provisional-regional-calibration",
    "botanical": [
-    "https://powo.science.kew.org/results?q=Arbutus%20canariensis"
+    "https://powo.science.kew.org/results?q=Arbutus%20canariensis",
+    "https://www.treesandshrubsonline.org/articles/arbutus/arbutus-canariensis/"
    ],
-   "photographs": [],
-   "notes": "Reddish peeling bark and rounded broadleaf crown; individual visual source review pending. Individual photographic/dimension review remains pending.",
+   "photographs": [
+    "https://www.treesandshrubsonline.org/articles/arbutus/arbutus-canariensis/"
+   ],
+   "notes": "Reddish peeling bark and rounded broadleaf crown; individual visual source review pending. Botanical collection image shows reddish smooth peeling bark and irregular forks; canopy not fully visible. Complete mature bark/foliage/dimension cross-check and viewer acceptance remain pending.",
    "visualScale": "Crown-scale render proxy, not literal leaf measurements; ranges are provisional artistic estimates."
   }
  },
@@ -6499,12 +6565,14 @@ export const northAfricanTreePresets = [
    }
   },
   "research": {
-   "status": "candidate-reference-review-pending",
+   "status": "provisional-regional-calibration",
    "botanical": [
     "https://ifcn.madeira.gov.pt/pt/areas-protegidas/parque-natural-da-madeira/valores-naturais.html"
    ],
-   "photographs": [],
-   "notes": "Evergreen small to medium laurel-forest tree with opposite leathery leaves. Individual photographic/dimension review remains pending.",
+   "photographs": [
+    "https://www.gardenhistorysociety.org.au/2021/02/picconia-excelsa-in-australia-and-new-zealand/"
+   ],
+   "notes": "Evergreen small to medium laurel-forest tree with opposite leathery leaves. Mature cultivated specimen shows spreading dense round crown and stout multiple forks. Complete mature bark/foliage/dimension cross-check and viewer acceptance remain pending.",
    "visualScale": "Crown-scale render proxy, not literal leaf measurements; ranges are provisional artistic estimates."
   }
  },
@@ -6659,12 +6727,14 @@ export const northAfricanTreePresets = [
    }
   },
   "research": {
-   "status": "candidate-reference-review-pending",
+   "status": "provisional-regional-calibration",
    "botanical": [
     "https://www.oneearth.org/ecoregions/mediterranean-high-atlas-juniper-steppe/"
    ],
-   "photographs": [],
-   "notes": "Small mountain ash with open pinnate crown; dimensions and exact taxon/locality validation pending. Individual photographic/dimension review remains pending.",
+   "photographs": [
+    "https://books.openedition.org/irdeditions/63365"
+   ],
+   "notes": "Small mountain ash with open pinnate crown; dimensions and exact taxon/locality validation pending. Atlas photo depicts heavily pollarded mature ash, useful for bark and trunk only, not natural canopy proportions. Complete mature bark/foliage/dimension cross-check and viewer acceptance remain pending.",
    "visualScale": "Crown-scale render proxy, not literal leaf measurements; ranges are provisional artistic estimates."
   }
  },
@@ -6819,12 +6889,14 @@ export const northAfricanTreePresets = [
    }
   },
   "research": {
-   "status": "candidate-reference-review-pending",
+   "status": "provisional-regional-calibration",
    "botanical": [
     "https://powo.science.kew.org/results?q=Ficus%20sycomorus"
    ],
-   "photographs": [],
-   "notes": "Broad spreading riparian fig and pale bole, candidate for Nile and Sahel; native/local cultivated status needs review. Individual photographic/dimension review remains pending.",
+   "photographs": [
+    "https://www.hacen.net/%D8%AC%D9%85%D9%8A%D8%B2"
+   ],
+   "notes": "Broad spreading riparian fig and pale bole, candidate for Nile and Sahel; native/local cultivated status needs review. Image attributed to species shows massive pale spreading forks and broad layered crown; native status and dimensions still pending. Complete mature bark/foliage/dimension cross-check and viewer acceptance remain pending.",
    "visualScale": "Crown-scale render proxy, not literal leaf measurements; ranges are provisional artistic estimates."
   }
  }
