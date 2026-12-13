@@ -1,0 +1,55 @@
+import assert from 'node:assert/strict';
+import {treeGraphicsKeeps,treeLodAtDistance,DEFAULT_TREE_GRAPHICS} from '../src/rendering/tree-graphics.js';
+import {selectGroundedTrees,planTreeModels,MAX_TREE_MODELS,MAX_TREE_DRAW_GROUPS} from '../src/rendering/tree-visibility.js';
+const settings={...DEFAULT_TREE_GRAPHICS,quality:'high',densityPercent:100,thinningPercent:95,detailMeters:5,mediumMeters:15};
+const row=(id,x,seed=42,treeId='oak')=>({id,seed,treeId,sizeClass:0,values:[x,0,0,1,0,1,1,0]});
+const rows=[row('near',12),row('far',30,43,'birch')];
+const select=(x,prev=new Map(),s=settings)=>selectGroundedTrees(rows,{x,y:0},[1,0,0,1],s,prev,600);
+for(const thinningPercent of [0,95])for(let seed=0;seed<2000;seed++){
+ const s={...settings,thinningPercent};
+ assert.equal(treeGraphicsKeeps(seed,1,s),treeGraphicsKeeps(seed,29,s));
+}
+for(const thinningPercent of [0,95]){
+ const s={...settings,thinningPercent};
+ for(const x of [0,11.9,12.1,11.9,0])assert.ok(select(x,new Map(),s).some(t=>t.id==='near'));
+}
+assert.equal(treeLodAtDistance(5.5,settings,'detailed'),'detailed');
+assert.equal(treeLodAtDistance(6.1,settings,'detailed'),'medium');
+assert.equal(treeLodAtDistance(15.5,settings,'medium'),'medium');
+assert.equal(treeLodAtDistance(16.1,settings,'medium'),'low');
+const ready=new Map([['birch:0:low',{}]]);
+const near=select(9);
+let p=planTreeModels(near,ready,new Map());
+assert.equal(p.request.key,'oak:0:low');
+ready.set(p.request.key,{});
+p=planTreeModels(near,ready,p.assignments);
+assert.equal(p.assignments.get('near'),'oak:0:low');
+assert.equal(p.request.key,'oak:0:detailed');
+ready.set(p.request.key,{});
+p=planTreeModels(near,ready,p.assignments);
+assert.equal(p.assignments.get('near'),'oak:0:detailed');
+const retreat=select(-5);
+p=planTreeModels(retreat,ready,p.assignments);
+assert.equal(p.assignments.get('near'),'oak:0:low');
+assert.equal(p.groups.get('oak:0:low').values.length,8);
+assert.ok(p.groups.size<=MAX_TREE_DRAW_GROUPS);
+assert.equal(MAX_TREE_DRAW_GROUPS+1,MAX_TREE_MODELS);
+const medium=select(2);
+ready.delete('oak:0:low');
+p=planTreeModels(medium,ready,new Map([['near','oak:0:detailed']]));
+assert.equal(p.assignments.get('near'),'oak:0:detailed');
+assert.equal(p.request.key,'oak:0:medium');
+ready.set(p.request.key,{});
+p=planTreeModels(medium,ready,p.assignments);
+assert.equal(p.assignments.get('near'),'oak:0:medium');
+const saturated=Array.from({length:60},(_,i)=>({...row('t'+i,i,i,'species'+i),distanceMeters:i,lod:'low'}));
+const saturatedReady=new Map(saturated.slice(1).map(t=>[t.treeId+':0:low',{}]));
+p=planTreeModels(saturated,saturatedReady,new Map());
+assert.equal(p.request.key,'species0:0:low');
+assert.equal(p.groups.size,MAX_TREE_DRAW_GROUPS);
+saturatedReady.set(p.request.key,{});
+p=planTreeModels(saturated,saturatedReady,p.assignments);
+assert.equal(p.assignments.get('t0'),'species0:0:low');
+assert.equal(p.groups.size,MAX_TREE_DRAW_GROUPS);
+assert.equal(p.assignments.size,MAX_TREE_DRAW_GROUPS);
+console.log('Tree visibility: stable interior, LOD hysteresis, cold priority, fallback and capacity checks passed');
