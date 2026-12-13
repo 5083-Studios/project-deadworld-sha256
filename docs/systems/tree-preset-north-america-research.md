@@ -1,10 +1,10 @@
 # North American tree identity research — initial checkpoint
 
-Scope inventory uses the first 190 profiles of the existing grass expansion only if the previous regional ordering is preserved. Nearctic entries are IDs 324–438; remaining listed entries are the prior grass task's Neotropical selection, not a fresh polygon intersection. This list is a research checklist, not tree occurrence or placement data. Every entry remains pending a tree-specific species inventory. No ecoregion is declared complete or treeless based solely on its name.
+Scope inventory was checked against the installed catalog and first 190 profiles of the existing grass expansion: 115 Nearctic and 75 Neotropical entries, matching the documented regional counts. Nearctic entries are IDs 324–438; remaining listed entries are the prior grass task's Neotropical selection, not a fresh polygon intersection. This list is a research checklist, not tree occurrence or placement data. Every entry remains pending a tree-specific species inventory. No ecoregion is declared complete or treeless based solely on its name.
 
-Initial catalog: 16 separate species identities. Botanical and visual references are per-record links; initial visual calibration is artistic, not measurements of every parameter or full bark/leaf photo review. No photographs copied into the repository. Full regional coverage and review remain open.
+Initial catalog: 40 separate species identities. Botanical and visual references are per-record links; initial visual calibration is artistic, not measurements of every parameter or full bark/leaf photo review. No photographs copied into the repository. Full regional coverage and review remain open.
 
-190 candidate IDs from the existing regional ordering (verify this order before relying on it):
+190 candidate IDs from the existing regional ordering:
 
 - 324: Sonoran-Sinaloan subtropical dry forest — pending tree inventory
 - 325: Bermuda subtropical conifer forests — pending tree inventory
@@ -196,3 +196,7 @@ Initial catalog: 16 separate species identities. Botanical and visual references
 - 614: Northern Mesoamerican Pacific mangroves — pending tree inventory
 - 615: South American Pacific mangroves — pending tree inventory
 - 617: Southern Mesoamerican Pacific mangroves — pending tree inventory
+
+## Evidence-backed regional research checkpoint
+
+The Ontario government ecozone inventory (https://www.ontario.ca/page/ecosystems-ontario-part-1-ecozones-and-ecoregions) documents white/black spruce, balsam fir, eastern white pine, jack pine, trembling aspen and paper birch in shield mixed forests. This confirms candidate species, but is not a complete per-ECO1 inventory. Greenland flora (https://visitgreenland.com/activities/greenlands-flora/) supports dwarf birch and grey willow scrub and sheltered southern birch woodland. Bermuda endemic cedar: https://environment.bm/bermuda-cedar. Mesoamerican high-altitude pine: https://www.conifers.org/pi/Pinus_hartwegii.php. Caribbean pine morphology and regional occurrence: https://conifers.org/pi/Pinus_caribaea.php. Red mangrove occurrence and diagnostic roots: https://www.floridamuseum.ufl.edu/southflorida/habitats/mangroves/species/. Keep these research references separate from eventual runtime distribution data. Remaining tree inventory, trait photos and per-ecoregion coverage require more research.
