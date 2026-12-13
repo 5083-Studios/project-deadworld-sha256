@@ -122,3 +122,14 @@ for(const seed of [0,1,42,57,123456,4294967295]){
  assert.ok(generatePresetTree("borassus-aethiopum",seed).foliage.instances.length>=24);
  assert.equal(generatePresetTree("euphorbia-ingens",seed).foliage.instances.length,0);
 }
+
+// North African data extension: representative distinct identities and crown shape.
+for(const id of ["cedrus-atlantica","abies-marocana","pinus-halepensis","pinus-pinea","pinus-pinaster","tetraclinis-articulata","cupressus-dupreziana","cupressus-atlantica","juniperus-thurifera","juniperus-turbinata","juniperus-canariensis","juniperus-cedrus","quercus-suber","quercus-ilex","quercus-canariensis","quercus-coccifera","argania-spinosa","pistacia-atlantica","pistacia-lentiscus","olea-europaea","olea-europaea-subsp-laperrinei","ceratonia-siliqua","tamarix-aphylla","balanites-aegyptiaca","ziziphus-spina-christi","vachellia-flava","maerua-crassifolia","phoenix-dactylifera","phoenix-canariensis","chamaerops-humilis","pinus-canariensis","dracaena-draco","euphorbia-canariensis","euphorbia-officinarum","laurus-novocanariensis","ocotea-foetens","persea-indica","apollonias-barbujana","erica-arborea","arbutus-canariensis","picconia-excelsa","fraxinus-dimorpha","ficus-sycomorus"])assert.ok(treePresets.some(p=>p.id===id),id);
+for(const seed of [0,1,42,57,123456,4294967295]){
+ const p=sampleTreePreset("phoenix-canariensis",seed),d=sampleTreePreset("phoenix-dactylifera",seed);
+ assert.ok(p.skeletonOptions.diameterMeters>d.skeletonOptions.diameterMeters);
+ assert.ok(p.foliageOptions.crownLayering>=.8);
+ assert.ok(generatePresetTree("phoenix-canariensis",seed).foliage.instances.length>=29);
+ assert.equal(generatePresetTree("euphorbia-canariensis",seed).foliage.instances.length,0);
+ assert.equal(sampleTreePreset("dracaena-draco",seed).foliageFamily,"succulent-rosettes");
+}
