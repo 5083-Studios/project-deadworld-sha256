@@ -30,3 +30,13 @@ const seam={regionIdsInWindow:()=>[17,0],regionMask:(id,w,s,e,n)=>(lat,lon)=>lat
 const mixed=treeGeographicCandidates(catalog,seam,frame(1,0),settings);
 assert.ok(mixed.every(t=>t.ecoId===17));assert.equal(new Set(mixed.map(t=>t.id)).size,mixed.length);
 console.log('Global tree geography, bounded masks, date line, band seams and treeless profiles passed');
+
+// A snapped window can cross the date line while its lattice stays unwrapped.
+const dateLine=frame(10,179.999999),dw=treeGeographicWindow(dateLine,settings);
+const crossed=treeGeographicCandidates(catalog,pure(17),dateLine,settings);
+assert.ok(crossed.some(t=>t.lon<0)&&crossed.some(t=>t.lon>0));
+for(const t of crossed)assert.ok(t.distanceMeters<=dw.radius);
+const two={...seam,regionIdsInWindow:()=>[17,446],regionMask:(id,w,s,e,n)=>(lat,lon)=>lat>=s&&lat<=n&&lon>=w&&lon<=e&&(id===17?lon>=0:lon<0),regionDistances:(lat,lon)=>lon>=0?[{id:17,distanceMeters:0},{id:446,distanceMeters:Math.abs(lon)*111000}]:[{id:446,distanceMeters:0},{id:17,distanceMeters:Math.abs(lon)*111000}]};
+const both=treeGeographicCandidates(catalog,two,frame(1,0),settings);
+assert.ok(both.some(t=>t.ecoId===17)&&both.some(t=>t.ecoId===446));
+for(const t of both)assert.ok(catalog.profileFor(t.ecoId).species.some(s=>s.treeId===t.treeId));

@@ -36,7 +36,7 @@ export function treeGeographicWindow(frame,settings=DEFAULT_TREE_GRAPHICS){
  if(!Number.isFinite(frame.lat)||!Number.isFinite(frame.lon)||Math.abs(frame.lat)>=89)return null;
  const band=bandAt(frame.lat),lon=wrap(frame.lon),[x,z]=band.local(frame.lat,lon),i=Math.floor(x/SNAP),j=Math.floor(z/SNAP);
  const center=[(i+.5)*SNAP,(j+.5)*SNAP],raw=band.geographic(...center),lat=Math.max(-89+1e-9,Math.min(89-1e-9,raw[0])),clon=wrap(raw[1]);
- return {key:band.id+':'+i+':'+j,band,center,lat,lon:clon,radius:settings.distanceMeters+PADDING,scale:Math.cos(frame.lat*RAD)/band.c};
+ return {key:band.id+':'+i+':'+j,band,center,lat,lon:clon,rawLon:raw[1],radius:settings.distanceMeters+PADDING,scale:Math.cos(frame.lat*RAD)/band.c};
 }
 export function createTreeTransition(atlas,catalog){
  // Reuse the existing bounded geographic ecotone interpolation, adapting
@@ -95,7 +95,7 @@ export function treeGeographicCandidates(catalog,atlas,frame,settings=DEFAULT_TR
  }
  const selected=[];
  for(const t of raw){
-  const d=t.bandId===w.band.id&&Math.abs(t.lon-w.lon)<180?
+  const d=t.bandId===w.band.id&&Math.abs(t.lon-w.rawLon)<180?
    Math.hypot((t.x-w.center[0])*w.scale,(t.z-w.center[1])/w.scale):
    physicalDistance(t,w,w.lat);
   if(d>w.radius||!treeGraphicsKeeps(t.seed,d,settings))continue;
