@@ -319,8 +319,10 @@ export const southAmericanTreePresets = [
    "botanical": [
     "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A349913-1/general-information"
    ],
-   "photographs": [],
-   "notes": "Cylindrical pale brown trunk, swollen base and leafy crown; three leaflets approximated.",
+   "photographs": [
+    "https://www.worldwildlife.org/descubre-wwf/historias/que-esperar-en-la-cop30-cerrando-las-brechas-en-belem"
+   ],
+   "notes": "Cylindrical pale brown trunk, swollen base and leafy crown; three leaflets approximated. Viewed upward photo of tall straight bole and dense green canopy.",
    "visualScale": "Crown-scale render proxy: enlarged blades represent omitted foliage on sparse branch sockets, not literal leaf dimensions."
   }
  },
@@ -507,8 +509,8 @@ export const southAmericanTreePresets = [
    "family": "palm",
    "ranges": {
     "heightMeters": [
-     12,
-     24
+     10,
+     20
     ],
     "diameterMeters": [
      0.09,
@@ -649,8 +651,10 @@ export const southAmericanTreePresets = [
     "https://www.nparks.gov.sg/florafaunaweb/flora/2/6/2628",
     "https://pmc.ncbi.nlm.nih.gov/articles/PMC12349038/"
    ],
-   "photographs": [],
-   "notes": "Single slender ringed stem represents one stem of the natural clump; grouped stems not part of identity. E. precatoria shares the slender single-stem render identity; natural E. oleracea clumps remain a future placement concern.",
+   "photographs": [
+    "https://www.nparks.gov.sg/florafaunaweb/flora/2/6/2628"
+   ],
+   "notes": "Single slender ringed stem represents one stem of the natural clump; grouped stems not part of identity. E. precatoria shares the slender single-stem render identity; natural E. oleracea clumps remain a future placement concern. Viewed photograph of cultivated riverside açaí palms; long bare stems and narrow arching crowns support the single-stem visual approximation.",
    "visualScale": "Whole-frond visual proxy; no botanical measurement claim."
   }
  },
@@ -810,8 +814,10 @@ export const southAmericanTreePresets = [
    "botanical": [
     "https://www.nparks.gov.sg/florafaunaweb/flora/7/7/7798"
    ],
-   "photographs": [],
-   "notes": "Solitary smooth stem and large costapalmate fans; segmented fan geometry is an approximation.",
+   "photographs": [
+    "https://museucerrado.com.br/buriti-2/"
+   ],
+   "notes": "Solitary smooth stem and large costapalmate fans; segmented fan geometry is an approximation. Viewed mature palms with large fan crowns; old hanging fronds are not modeled.",
    "visualScale": "Whole-frond visual proxy; no botanical measurement claim."
   }
  },
@@ -972,9 +978,10 @@ export const southAmericanTreePresets = [
     "https://csr.ufmg.br/conab/en/pequi-2/"
    ],
    "photographs": [
+    "https://flickr.com/photos/paulodetarso/2755996539",
     "https://commons.wikimedia.org/wiki/Category:Caryocar_brasiliense"
    ],
-   "notes": "Low crooked corky tree, broad crown and three leaflets; photographic review pending.",
+   "notes": "Low crooked corky tree, broad crown and three leaflets;  Viewed open-grown broad spreading mature crown and short rough trunk.",
    "visualScale": "Crown-scale render proxy: enlarged blades represent omitted foliage on sparse branch sockets, not literal leaf dimensions."
   }
  },
@@ -3703,8 +3710,8 @@ export const southAmericanTreePresets = [
      1.05
     ],
     "crownStart": [
-     0.32,
-     0.57
+     0.48,
+     0.66
     ],
     "branchCount": [
      14,
@@ -3833,9 +3840,10 @@ export const southAmericanTreePresets = [
     "https://www.frontiersin.org/journals/ecology-and-evolution/articles/10.3389/ffgc.2024.1373187/full"
    ],
    "photographs": [
+    "https://www.inaturalist.org/taxa/430276-Nothofagus-dombeyi",
     "https://www.treesandshrubsonline.org/articles/nothofagus/nothofagus-dombeyi/"
    ],
-   "notes": "Large evergreen southern beech; stratified dense small-leaf crown.",
+   "notes": "Large evergreen southern beech; stratified dense small-leaf crown. Viewed mature forest-grown straight trunk, elevated broad irregular crown.",
    "visualScale": "Crown-scale render proxy: enlarged blades represent omitted foliage on sparse branch sockets, not literal leaf dimensions."
   }
  },
@@ -7345,6 +7353,828 @@ export const southAmericanTreePresets = [
    ],
    "photographs": [],
    "notes": "Small tepui arborescent shrub documented to 1.5 m; not a proxy for taller Bonnetia forests; visual calibration pending.",
+   "visualScale": "Crown-scale render proxy: enlarged blades represent omitted foliage on sparse branch sockets, not literal leaf dimensions."
+  }
+ },
+ {
+  "id": "cariniana-legalis",
+  "species": [
+   {
+    "scientificName": "Cariniana legalis",
+    "commonNames": [
+     "Jequitibá-rosa",
+     "Jequitibá-vermelho"
+    ]
+   },
+   {
+    "scientificName": "Cariniana estrellensis",
+    "commonNames": [
+     "Jequitibá-branco",
+     "Jequitibá-rei"
+    ]
+   }
+  ],
+  "skeleton": {
+   "family": "tropical-emergent",
+   "ranges": {
+    "heightMeters": [
+     22,
+     38
+    ],
+    "diameterMeters": [
+     0.55,
+     1.2
+    ],
+    "spreadFactor": [
+     0.52,
+     0.8
+    ],
+    "crownStart": [
+     0.55,
+     0.74
+    ],
+    "branchCount": [
+     10,
+     16
+    ],
+    "branchInclinationDegrees": [
+     8,
+     22
+    ],
+    "trunkCurvature": [
+     0.015,
+     0.055
+    ],
+    "branchCurvature": [
+     0.1,
+     0.24
+    ],
+    "trunkInclinationDegrees": [
+     0,
+     5
+    ],
+    "trunkTaper": [
+     0.75,
+     0.88
+    ],
+    "branchTaper": [
+     0.7,
+     0.87
+    ],
+    "branchAsymmetry": [
+     0.15,
+     0.33
+    ],
+    "baseFlare": [
+     0.15,
+     0.6
+    ],
+    "sizeVariation": [
+     0,
+     0
+    ]
+   }
+  },
+  "foliage": {
+   "family": "leathery-broadleaf",
+   "ranges": {
+    "lengthMeters": [
+     0.85,
+     1.5
+    ],
+    "widthMeters": [
+     0.4,
+     0.78
+    ],
+    "clusterMeters": [
+     1.6,
+     2.8
+    ],
+    "density": [
+     11,
+     17
+    ],
+    "leafletCount": [
+     7,
+     10
+    ],
+    "curvature": [
+     0.1,
+     0.24
+    ],
+    "droop": [
+     8,
+     18
+    ],
+    "orientation": [
+     5,
+     18
+    ],
+    "distribution": [
+     0.68,
+     0.9
+    ],
+    "sizeVariation": [
+     0.15,
+     0.28
+    ],
+    "angularVariation": [
+     0.2,
+     0.4
+    ],
+    "coverage": [
+     1,
+     1
+    ],
+    "growth": [
+     1,
+     1
+    ]
+   }
+  },
+  "bark": {
+   "family": "deep-vertical-fissures",
+   "ranges": {
+    "variation": [
+     0.08,
+     0.14
+    ],
+    "maturity": [
+     0.85,
+     1
+    ]
+   }
+  },
+  "material": {
+   "family": "tropical-glossy",
+   "ranges": {
+    "variation": [
+     0.1,
+     0.17
+    ]
+   }
+  },
+  "research": {
+   "status": "provisional-regional-calibration",
+   "botanical": [
+    "https://cncflora.jbrj.gov.br/taxon/8543",
+    "https://www.scielo.br/scielo.php?pid=S2175-78602012000200002&script=sci_arttext"
+   ],
+   "photographs": [
+    "https://www.esalq.usp.br/trilhas/uteis/ut18.php"
+   ],
+   "notes": "Atlantic forest tall straight emergent with furrowed bark and smaller simple leaves than Brazil nut; visually similar C. estrellensis included; crown dimensions provisional.",
+   "visualScale": "Crown-scale render proxy: enlarged blades represent omitted foliage on sparse branch sockets, not literal leaf dimensions."
+  }
+ },
+ {
+  "id": "neltuma-pallida",
+  "species": [
+   {
+    "scientificName": "Neltuma pallida",
+    "commonNames": [
+     "Algarrobo",
+     "Huarango"
+    ]
+   }
+  ],
+  "skeleton": {
+   "family": "tortuous",
+   "ranges": {
+    "heightMeters": [
+     3,
+     9
+    ],
+    "diameterMeters": [
+     0.18,
+     0.48
+    ],
+    "spreadFactor": [
+     1.12,
+     1.55
+    ],
+    "crownStart": [
+     0.12,
+     0.29
+    ],
+    "branchCount": [
+     6,
+     11
+    ],
+    "branchInclinationDegrees": [
+     5,
+     25
+    ],
+    "trunkCurvature": [
+     0.16,
+     0.3
+    ],
+    "branchCurvature": [
+     0.22,
+     0.42
+    ],
+    "trunkInclinationDegrees": [
+     2,
+     14
+    ],
+    "trunkTaper": [
+     0.66,
+     0.85
+    ],
+    "branchTaper": [
+     0.7,
+     0.87
+    ],
+    "branchAsymmetry": [
+     0.35,
+     0.57
+    ],
+    "baseFlare": [
+     0.04,
+     0.24
+    ],
+    "sizeVariation": [
+     0,
+     0
+    ]
+   }
+  },
+  "foliage": {
+   "family": "bipinnate-compound",
+   "ranges": {
+    "lengthMeters": [
+     0.55,
+     1
+    ],
+    "widthMeters": [
+     0.38,
+     0.72
+    ],
+    "clusterMeters": [
+     0.55,
+     1.1
+    ],
+    "density": [
+     6,
+     10
+    ],
+    "leafletCount": [
+     4,
+     6
+    ],
+    "curvature": [
+     0.1,
+     0.24
+    ],
+    "droop": [
+     8,
+     18
+    ],
+    "orientation": [
+     5,
+     18
+    ],
+    "distribution": [
+     0.68,
+     0.9
+    ],
+    "sizeVariation": [
+     0.15,
+     0.28
+    ],
+    "angularVariation": [
+     0.2,
+     0.4
+    ],
+    "coverage": [
+     1,
+     1
+    ],
+    "growth": [
+     1,
+     1
+    ]
+   }
+  },
+  "bark": {
+   "family": "dark-irregular-cracked",
+   "ranges": {
+    "variation": [
+     0.08,
+     0.14
+    ],
+    "maturity": [
+     0.85,
+     1
+    ]
+   }
+  },
+  "material": {
+   "family": "dry-deciduous",
+   "ranges": {
+    "variation": [
+     0.1,
+     0.17
+    ]
+   }
+  },
+  "research": {
+   "status": "provisional-regional-calibration",
+   "botanical": [
+    "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A77303755-1",
+    "https://www.fao.org/4/Q2580E/Q2580E07.htm"
+   ],
+   "photographs": [],
+   "notes": "Peruvian coastal dry forest and desert river tree; open spreading fine leaf crown, often short irregular stems.",
+   "visualScale": "Crown-scale render proxy: enlarged blades represent omitted foliage on sparse branch sockets, not literal leaf dimensions."
+  }
+ },
+ {
+  "id": "avicennia-germinans",
+  "species": [
+   {
+    "scientificName": "Avicennia germinans",
+    "commonNames": [
+     "Black mangrove",
+     "Mangue-preto"
+    ]
+   }
+  ],
+  "skeleton": {
+   "family": "decurrent",
+   "ranges": {
+    "heightMeters": [
+     4,
+     13
+    ],
+    "diameterMeters": [
+     0.2,
+     0.55
+    ],
+    "spreadFactor": [
+     0.85,
+     1.2
+    ],
+    "crownStart": [
+     0.19,
+     0.42
+    ],
+    "branchCount": [
+     8,
+     14
+    ],
+    "branchInclinationDegrees": [
+     12,
+     30
+    ],
+    "trunkCurvature": [
+     0.07,
+     0.18
+    ],
+    "branchCurvature": [
+     0.18,
+     0.35
+    ],
+    "trunkInclinationDegrees": [
+     0,
+     5
+    ],
+    "trunkTaper": [
+     0.66,
+     0.85
+    ],
+    "branchTaper": [
+     0.7,
+     0.87
+    ],
+    "branchAsymmetry": [
+     0.15,
+     0.33
+    ],
+    "baseFlare": [
+     0.04,
+     0.24
+    ],
+    "sizeVariation": [
+     0,
+     0
+    ]
+   }
+  },
+  "foliage": {
+   "family": "leathery-broadleaf",
+   "ranges": {
+    "lengthMeters": [
+     0.45,
+     0.85
+    ],
+    "widthMeters": [
+     0.22,
+     0.42
+    ],
+    "clusterMeters": [
+     0.7,
+     1.3
+    ],
+    "density": [
+     10,
+     16
+    ],
+    "leafletCount": [
+     7,
+     9
+    ],
+    "curvature": [
+     0.1,
+     0.24
+    ],
+    "droop": [
+     8,
+     18
+    ],
+    "orientation": [
+     5,
+     18
+    ],
+    "distribution": [
+     0.68,
+     0.9
+    ],
+    "sizeVariation": [
+     0.15,
+     0.28
+    ],
+    "angularVariation": [
+     0.2,
+     0.4
+    ],
+    "coverage": [
+     1,
+     1
+    ],
+    "growth": [
+     1,
+     1
+    ]
+   }
+  },
+  "bark": {
+   "family": "dark-irregular-cracked",
+   "ranges": {
+    "variation": [
+     0.08,
+     0.14
+    ],
+    "maturity": [
+     0.85,
+     1
+    ]
+   }
+  },
+  "material": {
+   "family": "silver-pubescent",
+   "ranges": {
+    "variation": [
+     0.1,
+     0.17
+    ]
+   }
+  },
+  "research": {
+   "status": "provisional-regional-calibration",
+   "botanical": [
+    "https://www.worldfloraonline.org/taxon/wfo-0000302902",
+    "https://ask.ifas.ufl.edu/publication/FR321"
+   ],
+   "photographs": [
+    "https://ask.ifas.ufl.edu/publication/FR321"
+   ],
+   "notes": "Black mangrove crown, dark fissured bark and pale leaf undersides; pneumatophores not represented. Shared inter-American identity.",
+   "visualScale": "Crown-scale render proxy: enlarged blades represent omitted foliage on sparse branch sockets, not literal leaf dimensions."
+  }
+ },
+ {
+  "id": "laguncularia-racemosa",
+  "species": [
+   {
+    "scientificName": "Laguncularia racemosa",
+    "commonNames": [
+     "White mangrove",
+     "Mangue-branco"
+    ]
+   }
+  ],
+  "skeleton": {
+   "family": "decurrent",
+   "ranges": {
+    "heightMeters": [
+     3,
+     11
+    ],
+    "diameterMeters": [
+     0.14,
+     0.35
+    ],
+    "spreadFactor": [
+     0.84,
+     1.18
+    ],
+    "crownStart": [
+     0.16,
+     0.36
+    ],
+    "branchCount": [
+     7,
+     12
+    ],
+    "branchInclinationDegrees": [
+     12,
+     30
+    ],
+    "trunkCurvature": [
+     0.1,
+     0.22
+    ],
+    "branchCurvature": [
+     0.18,
+     0.35
+    ],
+    "trunkInclinationDegrees": [
+     0,
+     5
+    ],
+    "trunkTaper": [
+     0.66,
+     0.85
+    ],
+    "branchTaper": [
+     0.7,
+     0.87
+    ],
+    "branchAsymmetry": [
+     0.15,
+     0.33
+    ],
+    "baseFlare": [
+     0.04,
+     0.24
+    ],
+    "sizeVariation": [
+     0,
+     0
+    ]
+   }
+  },
+  "foliage": {
+   "family": "leathery-broadleaf",
+   "ranges": {
+    "lengthMeters": [
+     0.42,
+     0.8
+    ],
+    "widthMeters": [
+     0.28,
+     0.48
+    ],
+    "clusterMeters": [
+     0.58,
+     1.15
+    ],
+    "density": [
+     9,
+     15
+    ],
+    "leafletCount": [
+     7,
+     9
+    ],
+    "curvature": [
+     0.1,
+     0.24
+    ],
+    "droop": [
+     8,
+     18
+    ],
+    "orientation": [
+     5,
+     18
+    ],
+    "distribution": [
+     0.68,
+     0.9
+    ],
+    "sizeVariation": [
+     0.15,
+     0.28
+    ],
+    "angularVariation": [
+     0.2,
+     0.4
+    ],
+    "coverage": [
+     1,
+     1
+    ],
+    "growth": [
+     1,
+     1
+    ]
+   }
+  },
+  "bark": {
+   "family": "interlocking-ridges",
+   "ranges": {
+    "variation": [
+     0.08,
+     0.14
+    ],
+    "maturity": [
+     0.85,
+     1
+    ]
+   }
+  },
+  "material": {
+   "family": "tropical-glossy",
+   "ranges": {
+    "variation": [
+     0.1,
+     0.17
+    ]
+   }
+  },
+  "research": {
+   "status": "provisional-regional-calibration",
+   "botanical": [
+    "https://ecocrop.apps.fao.org/ecocrop/srv/en/cropView?id=7098",
+    "https://dendro.cnre.vt.edu/dendrology/syllabus/factsheet.cfm?ID=386"
+   ],
+   "photographs": [
+    "https://ask.ifas.ufl.edu/publication/fr325"
+   ],
+   "notes": "Rounded irregular low crown, oval leathery blades and interlocking grey bark ridges; roots absent. Shared inter-American identity.",
+   "visualScale": "Crown-scale render proxy: enlarged blades represent omitted foliage on sparse branch sockets, not literal leaf dimensions."
+  }
+ },
+ {
+  "id": "salix-humboldtiana",
+  "species": [
+   {
+    "scientificName": "Salix humboldtiana",
+    "commonNames": [
+     "Humboldt's willow",
+     "Sauce criollo"
+    ]
+   }
+  ],
+  "skeleton": {
+   "family": "pendulous",
+   "ranges": {
+    "heightMeters": [
+     9,
+     18
+    ],
+    "diameterMeters": [
+     0.2,
+     0.6
+    ],
+    "spreadFactor": [
+     0.48,
+     0.76
+    ],
+    "crownStart": [
+     0.27,
+     0.45
+    ],
+    "branchCount": [
+     12,
+     20
+    ],
+    "branchInclinationDegrees": [
+     -22,
+     -5
+    ],
+    "trunkCurvature": [
+     0.02,
+     0.09
+    ],
+    "branchCurvature": [
+     0.18,
+     0.32
+    ],
+    "trunkInclinationDegrees": [
+     0,
+     5
+    ],
+    "trunkTaper": [
+     0.66,
+     0.85
+    ],
+    "branchTaper": [
+     0.7,
+     0.87
+    ],
+    "branchAsymmetry": [
+     0.15,
+     0.33
+    ],
+    "baseFlare": [
+     0.04,
+     0.24
+    ],
+    "sizeVariation": [
+     0,
+     0
+    ]
+   }
+  },
+  "foliage": {
+   "family": "narrow-lanceolate",
+   "ranges": {
+    "lengthMeters": [
+     0.75,
+     1.3
+    ],
+    "widthMeters": [
+     0.12,
+     0.25
+    ],
+    "clusterMeters": [
+     1.1,
+     1.9
+    ],
+    "density": [
+     10,
+     16
+    ],
+    "leafletCount": [
+     8,
+     10
+    ],
+    "curvature": [
+     0.1,
+     0.24
+    ],
+    "droop": [
+     25,
+     48
+    ],
+    "orientation": [
+     -10,
+     5
+    ],
+    "distribution": [
+     0.68,
+     0.9
+    ],
+    "sizeVariation": [
+     0.15,
+     0.28
+    ],
+    "angularVariation": [
+     0.2,
+     0.4
+    ],
+    "coverage": [
+     1,
+     1
+    ],
+    "growth": [
+     1,
+     1
+    ]
+   }
+  },
+  "bark": {
+   "family": "fine-vertical-fissures",
+   "ranges": {
+    "variation": [
+     0.08,
+     0.14
+    ],
+    "maturity": [
+     0.85,
+     1
+    ]
+   }
+  },
+  "material": {
+   "family": "temperate-deciduous",
+   "ranges": {
+    "variation": [
+     0.1,
+     0.17
+    ]
+   }
+  },
+  "research": {
+   "status": "provisional-regional-calibration",
+   "botanical": [
+    "https://www.treesandshrubsonline.org/articles/salix/salix-humboldtiana/"
+   ],
+   "photographs": [],
+   "notes": "Riverine willow with narrow upright framework and pendant narrow-leaf shoots; weeping family used with restrained spread.",
    "visualScale": "Crown-scale render proxy: enlarged blades represent omitted foliage on sparse branch sockets, not literal leaf dimensions."
   }
  }
