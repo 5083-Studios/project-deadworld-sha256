@@ -55,3 +55,26 @@ for(const thinningPercent of [0,95]){
  assert.deepEqual(a,treeGeographicCandidates(catalog,pure(334),before,s));
 }
 console.log('Actual geographic pool crossing: stable interior in both thinning modes');
+
+// Issue #46: dense tropical profiles should not regress to sparse woodland.
+// Synthetic exact single-ECO1 masks isolate placement, not real atlas or GPU.
+// #45 now selects within the actual 40 m radius rather than the old 50 m padded window.
+// Full-density floors recalibrated conservatively for actual range; balanced floors retained.
+const rainforestFixtures=[
+ [-3,-60,446,250,440],[-3,-60,484,240,430],[-3,-60,511,240,430],
+ [-18,47,17,220,370],[1,114,219,190,320],[-2,23,3,140,220],
+ [10,76,254,150,260]
+];
+for(const [lat,lon,id,balancedMin,fullMin] of rainforestFixtures){
+ const f=frame(lat,lon),a=pure(id);
+ const balanced=treeGeographicCandidates(catalog,a,f,DEFAULT_TREE_GRAPHICS);
+ const full=treeGeographicCandidates(catalog,a,f,settings);
+ assert.ok(balanced.length>=balancedMin,'Sparse balanced rainforest '+id);
+ assert.ok(full.length>=fullMin,'Sparse full-density rainforest '+id);
+ assert.ok(full.length<=MAX_VISIBLE_TREES);
+ assert.deepEqual(balanced,treeGeographicCandidates(catalog,a,f,DEFAULT_TREE_GRAPHICS));
+ assert.deepEqual(treeGeographicCandidates(catalog,a,f,{...settings,densityPercent:0}),[]);
+}
+assert.equal(treeGeographicCandidates(catalog,pure(334),montreal,DEFAULT_TREE_GRAPHICS).length,106);
+assert.equal(now.length,190);
+console.log('Rainforest density and unaffected Montréal regression passed');
