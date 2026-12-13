@@ -40,3 +40,24 @@ const two={...seam,regionIdsInWindow:()=>[17,446],regionMask:(id,w,s,e,n)=>(lat,
 const both=treeGeographicCandidates(catalog,two,frame(1,0),settings);
 assert.ok(both.some(t=>t.ecoId===17)&&both.some(t=>t.ecoId===446));
 for(const t of both)assert.ok(catalog.profileFor(t.ecoId).species.some(s=>s.treeId===t.treeId));
+
+// Issue #46: dense tropical profiles should not regress to sparse woodland.
+// Synthetic exact single-ECO1 masks isolate placement, not real atlas or GPU.
+const rainforestFixtures=[
+ [-3,-60,446,250,550],[-3,-60,484,240,550],[-3,-60,511,240,550],
+ [-18,47,17,220,550],[1,114,219,190,500],[-2,23,3,140,350],
+ [10,76,254,150,430]
+];
+for(const [lat,lon,id,balancedMin,fullMin] of rainforestFixtures){
+ const f=frame(lat,lon),a=pure(id);
+ const balanced=treeGeographicCandidates(catalog,a,f,DEFAULT_TREE_GRAPHICS);
+ const full=treeGeographicCandidates(catalog,a,f,settings);
+ assert.ok(balanced.length>=balancedMin,'Sparse balanced rainforest '+id);
+ assert.ok(full.length>=fullMin,'Sparse full-density rainforest '+id);
+ assert.ok(full.length<=MAX_VISIBLE_TREES);
+ assert.deepEqual(balanced,treeGeographicCandidates(catalog,a,f,DEFAULT_TREE_GRAPHICS));
+ assert.deepEqual(treeGeographicCandidates(catalog,a,f,{...settings,densityPercent:0}),[]);
+}
+assert.equal(treeGeographicCandidates(catalog,pure(334),montreal,DEFAULT_TREE_GRAPHICS).length,115);
+assert.equal(now.length,294);
+console.log('Rainforest density and unaffected Montréal regression passed');
