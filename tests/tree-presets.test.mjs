@@ -154,3 +154,12 @@ for(const seed of [0,1,42,57,123456,4294967295]){
  assert.ok(generatePresetTree("metroxylon-sagu",seed).foliage.instances.length>=14);
  assert.ok(sampleTreePreset("nypa-fruticans",seed).skeletonOptions.heightMeters<=.45);
 }
+
+// Additional archipelago dominant forms and shared cross-region mangrove.
+for(const id of ["rubroshorea-polysperma","richetia-faguetiana","parashorea-malaanonan","casuarina-junghuhniana","pometia-pinnata","tetrameles-nudiflora"])assert.ok(treePresets.some(p=>p.id===id),id);
+assert.ok(treePresets.find(p=>p.id==="rhizophora-mucronata").species.some(s=>s.scientificName==="Rhizophora apiculata"));
+for(const seed of [0,1,42,57,123456,4294967295]){
+ assert.ok(sampleTreePreset("richetia-faguetiana",seed).skeletonOptions.crownStart>=.69);
+ assert.equal(sampleTreePreset("casuarina-junghuhniana",seed).skeletonFamily,"excurrent");
+ assert.ok(generatePresetTree("tetrameles-nudiflora",seed).skeleton.paths.some(p=>p.kind==="root"));
+}

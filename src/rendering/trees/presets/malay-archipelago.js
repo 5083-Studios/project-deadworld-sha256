@@ -974,7 +974,7 @@ export const malayArchipelagoTreePresets = [
   "id": "shorea-albida",
   "species": [
    {
-    "scientificName": "Shorea albida",
+    "scientificName": "Rubroshorea albida",
     "commonNames": [
      "Alan",
      "Dark red meranti"
@@ -1124,10 +1124,11 @@ export const malayArchipelagoTreePresets = [
   "research": {
    "status": "provisional-description-calibration",
    "botanical": [
-    "https://www.tropicaltimber.info/specie/dark-red-meranti-alan-shorea-albida/"
+    "https://www.tropicaltimber.info/specie/dark-red-meranti-alan-shorea-albida/",
+    "https://powo.science.kew.org/taxon/77298426-1"
    ],
    "photographs": [],
-   "notes": "Peat dome dominant, long bole; mature open domed crowns; lower-stature peat forms not separately calibrated. Full mature specimen, bark/foliage and browser review remain open.",
+   "notes": "Peat dome dominant, long bole; mature open domed crowns; lower-stature peat forms not separately calibrated. Full mature specimen, bark/foliage and browser review remain open. Shorea albida is the former scientific name; stable preset id retained.",
    "visualScale": "Crown-scale foliage shoot render proxy, not literal leaf size. Artistic ranges, not measured distributions."
   }
  },
@@ -6153,6 +6154,987 @@ export const malayArchipelagoTreePresets = [
    "photographs": [],
    "notes": "Clustering palm with bipinnate wedge-shaped fishtail leaflets; existing pinnate geometry only approximates silhouette and single stem. Full mature specimen, bark/foliage and browser review remain open.",
    "visualScale": "Whole frond/rosette proxy; trunk-axis height excludes frond height."
+  }
+ },
+ {
+  "id": "rubroshorea-polysperma",
+  "species": [
+   {
+    "scientificName": "Rubroshorea polysperma",
+    "commonNames": [
+     "Tangile",
+     "Tanguile"
+    ]
+   }
+  ],
+  "skeleton": {
+   "family": "tropical-emergent",
+   "ranges": {
+    "heightMeters": [
+     27,
+     45
+    ],
+    "diameterMeters": [
+     0.7,
+     1.7
+    ],
+    "spreadFactor": [
+     0.52,
+     0.74
+    ],
+    "crownStart": [
+     0.58,
+     0.72
+    ],
+    "branchCount": [
+     12,
+     18
+    ],
+    "branchInclinationDegrees": [
+     12,
+     26
+    ],
+    "baseFlare": [
+     0.8,
+     1.5
+    ],
+    "trunkCurvature": [
+     0.008,
+     0.04
+    ],
+    "trunkInclinationDegrees": [
+     0,
+     4
+    ],
+    "branchCurvature": [
+     0.09,
+     0.24
+    ],
+    "trunkTaper": [
+     0.68,
+     0.84
+    ],
+    "branchTaper": [
+     0.68,
+     0.84
+    ],
+    "branchAsymmetry": [
+     0.14,
+     0.32
+    ],
+    "sizeVariation": [
+     0,
+     0
+    ]
+   }
+  },
+  "foliage": {
+   "family": "leathery-broadleaf",
+   "ranges": {
+    "coverage": [
+     1,
+     1
+    ],
+    "growth": [
+     1,
+     1
+    ],
+    "distribution": [
+     0.7,
+     0.9
+    ],
+    "sizeVariation": [
+     0.12,
+     0.24
+    ],
+    "angularVariation": [
+     0.2,
+     0.34
+    ],
+    "lengthMeters": [
+     1.35,
+     2.35
+    ],
+    "widthMeters": [
+     0.7,
+     1.2
+    ],
+    "clusterMeters": [
+     2,
+     3.4
+    ],
+    "density": [
+     11,
+     15
+    ],
+    "leafletCount": [
+     7,
+     9
+    ],
+    "droop": [
+     8,
+     18
+    ],
+    "orientation": [
+     6,
+     18
+    ],
+    "curvature": [
+     0.1,
+     0.22
+    ]
+   }
+  },
+  "bark": {
+   "family": "fine-vertical-fissures",
+   "ranges": {
+    "variation": [
+     0.08,
+     0.15
+    ],
+    "maturity": [
+     0.85,
+     1
+    ]
+   }
+  },
+  "material": {
+   "family": "tropical-glossy",
+   "ranges": {
+    "variation": [
+     0.1,
+     0.17
+    ]
+   }
+  },
+  "research": {
+   "status": "provisional-partial-photographic-calibration",
+   "botanical": [
+    "https://plantuse.plantnet.org/en/Shorea_polysperma_(PROSEA)",
+    "https://powo.science.kew.org/taxon/77298332-1"
+   ],
+   "photographs": [
+    "https://alegriasurigao.blogspot.com/"
+   ],
+   "notes": "Trunk photo shows massive dark brown bole; whole crown not visible. Upper hill dipterocarp dominant, clear bole up to 30 m; Shorea polysperma synonym. Full specimen and browser review remain open.",
+   "visualScale": "Crown-scale render proxy; artistic ranges, not measured distributions."
+  }
+ },
+ {
+  "id": "richetia-faguetiana",
+  "species": [
+   {
+    "scientificName": "Richetia faguetiana",
+    "commonNames": [
+     "Yellow meranti",
+     "Seraya kuning siput"
+    ]
+   }
+  ],
+  "skeleton": {
+   "family": "tropical-emergent",
+   "ranges": {
+    "heightMeters": [
+     40,
+     67
+    ],
+    "diameterMeters": [
+     0.85,
+     1.75
+    ],
+    "spreadFactor": [
+     0.44,
+     0.66
+    ],
+    "crownStart": [
+     0.69,
+     0.83
+    ],
+    "branchCount": [
+     9,
+     14
+    ],
+    "branchInclinationDegrees": [
+     12,
+     23
+    ],
+    "baseFlare": [
+     0.35,
+     0.8
+    ],
+    "trunkCurvature": [
+     0.008,
+     0.04
+    ],
+    "trunkInclinationDegrees": [
+     0,
+     4
+    ],
+    "branchCurvature": [
+     0.09,
+     0.24
+    ],
+    "trunkTaper": [
+     0.68,
+     0.84
+    ],
+    "branchTaper": [
+     0.68,
+     0.84
+    ],
+    "branchAsymmetry": [
+     0.14,
+     0.32
+    ],
+    "sizeVariation": [
+     0,
+     0
+    ]
+   }
+  },
+  "foliage": {
+   "family": "simple-broadleaf",
+   "ranges": {
+    "coverage": [
+     1,
+     1
+    ],
+    "growth": [
+     1,
+     1
+    ],
+    "distribution": [
+     0.7,
+     0.9
+    ],
+    "sizeVariation": [
+     0.12,
+     0.24
+    ],
+    "angularVariation": [
+     0.2,
+     0.34
+    ],
+    "lengthMeters": [
+     1.25,
+     2.1
+    ],
+    "widthMeters": [
+     0.65,
+     1.05
+    ],
+    "clusterMeters": [
+     2.2,
+     3.6
+    ],
+    "density": [
+     10,
+     15
+    ],
+    "leafletCount": [
+     7,
+     9
+    ],
+    "droop": [
+     8,
+     18
+    ],
+    "orientation": [
+     6,
+     18
+    ],
+    "curvature": [
+     0.1,
+     0.22
+    ]
+   }
+  },
+  "bark": {
+   "family": "fine-scaly",
+   "ranges": {
+    "variation": [
+     0.08,
+     0.15
+    ],
+    "maturity": [
+     0.85,
+     1
+    ]
+   }
+  },
+  "material": {
+   "family": "tropical-glossy",
+   "ranges": {
+    "variation": [
+     0.1,
+     0.17
+    ]
+   }
+  },
+  "research": {
+   "status": "provisional-partial-photographic-calibration",
+   "botanical": [
+    "https://plantuse.plantnet.org/en/Shorea_faguetiana_(PROSEA)",
+    "https://powo.science.kew.org/taxon/77298444-1"
+   ],
+   "photographs": [
+    "https://www.livescience.com/65171-the-world-s-tallest-tropical-tree-is-longer-than-a-football-field.html"
+   ],
+   "notes": "Menara photograph shows tall pale bole, high open spreading crown. Record height not used as typical. Formerly Shorea faguetiana; Kew accepts Richetia. Full specimen and browser review remain open.",
+   "visualScale": "Crown-scale render proxy; artistic ranges, not measured distributions."
+  }
+ },
+ {
+  "id": "parashorea-malaanonan",
+  "species": [
+   {
+    "scientificName": "Parashorea malaanonan",
+    "commonNames": [
+     "Bagtikan",
+     "White seraya"
+    ]
+   }
+  ],
+  "skeleton": {
+   "family": "tropical-emergent",
+   "ranges": {
+    "heightMeters": [
+     30,
+     52
+    ],
+    "diameterMeters": [
+     0.75,
+     1.65
+    ],
+    "spreadFactor": [
+     0.42,
+     0.63
+    ],
+    "crownStart": [
+     0.45,
+     0.62
+    ],
+    "branchCount": [
+     13,
+     19
+    ],
+    "branchInclinationDegrees": [
+     12,
+     26
+    ],
+    "baseFlare": [
+     1,
+     1.7
+    ],
+    "trunkCurvature": [
+     0.008,
+     0.04
+    ],
+    "trunkInclinationDegrees": [
+     0,
+     4
+    ],
+    "branchCurvature": [
+     0.09,
+     0.24
+    ],
+    "trunkTaper": [
+     0.68,
+     0.84
+    ],
+    "branchTaper": [
+     0.68,
+     0.84
+    ],
+    "branchAsymmetry": [
+     0.14,
+     0.32
+    ],
+    "sizeVariation": [
+     0,
+     0
+    ]
+   }
+  },
+  "foliage": {
+   "family": "leathery-broadleaf",
+   "ranges": {
+    "coverage": [
+     1,
+     1
+    ],
+    "growth": [
+     1,
+     1
+    ],
+    "distribution": [
+     0.7,
+     0.9
+    ],
+    "sizeVariation": [
+     0.12,
+     0.24
+    ],
+    "angularVariation": [
+     0.2,
+     0.34
+    ],
+    "lengthMeters": [
+     1.1,
+     2.1
+    ],
+    "widthMeters": [
+     0.6,
+     1.1
+    ],
+    "clusterMeters": [
+     1.9,
+     3.1
+    ],
+    "density": [
+     12,
+     17
+    ],
+    "leafletCount": [
+     7,
+     9
+    ],
+    "droop": [
+     8,
+     18
+    ],
+    "orientation": [
+     6,
+     18
+    ],
+    "curvature": [
+     0.1,
+     0.22
+    ]
+   }
+  },
+  "bark": {
+   "family": "dark-irregular-cracked",
+   "ranges": {
+    "variation": [
+     0.08,
+     0.15
+    ],
+    "maturity": [
+     0.85,
+     1
+    ]
+   }
+  },
+  "material": {
+   "family": "tropical-glossy",
+   "ranges": {
+    "variation": [
+     0.1,
+     0.17
+    ]
+   }
+  },
+  "research": {
+   "status": "provisional-partial-photographic-calibration",
+   "botanical": [
+    "https://prosea.prota4u.org/view.aspx?id=3690"
+   ],
+   "photographs": [
+    "https://discover.hubpages.com/animals/20-Most-Endangered-Species-in-the-Philippines"
+   ],
+   "notes": "Attributed photo shows elongated lobed crown above pale clear stem; botanical mature bark grey to nearly black. Identification of non-botanical photo not independently verified. Full specimen and browser review remain open.",
+   "visualScale": "Crown-scale render proxy; artistic ranges, not measured distributions."
+  }
+ },
+ {
+  "id": "casuarina-junghuhniana",
+  "species": [
+   {
+    "scientificName": "Casuarina junghuhniana",
+    "commonNames": [
+     "Mountain she-oak",
+     "Cemara gunung"
+    ]
+   }
+  ],
+  "skeleton": {
+   "family": "excurrent",
+   "ranges": {
+    "heightMeters": [
+     17,
+     32
+    ],
+    "diameterMeters": [
+     0.35,
+     0.85
+    ],
+    "spreadFactor": [
+     0.6,
+     0.95
+    ],
+    "crownStart": [
+     0.22,
+     0.43
+    ],
+    "branchCount": [
+     17,
+     23
+    ],
+    "branchInclinationDegrees": [
+     -5,
+     12
+    ],
+    "baseFlare": [
+     0.02,
+     0.15
+    ],
+    "trunkCurvature": [
+     0.008,
+     0.04
+    ],
+    "trunkInclinationDegrees": [
+     0,
+     4
+    ],
+    "branchCurvature": [
+     0.09,
+     0.24
+    ],
+    "trunkTaper": [
+     0.77,
+     0.9
+    ],
+    "branchTaper": [
+     0.68,
+     0.84
+    ],
+    "branchAsymmetry": [
+     0.14,
+     0.32
+    ],
+    "sizeVariation": [
+     0,
+     0
+    ]
+   }
+  },
+  "foliage": {
+   "family": "needle-sprays",
+   "ranges": {
+    "coverage": [
+     1,
+     1
+    ],
+    "growth": [
+     1,
+     1
+    ],
+    "distribution": [
+     0.7,
+     0.9
+    ],
+    "sizeVariation": [
+     0.12,
+     0.24
+    ],
+    "angularVariation": [
+     0.2,
+     0.34
+    ],
+    "lengthMeters": [
+     0.75,
+     1.35
+    ],
+    "widthMeters": [
+     0.035,
+     0.07
+    ],
+    "clusterMeters": [
+     1.25,
+     2.1
+    ],
+    "density": [
+     13,
+     18
+    ],
+    "leafletCount": [
+     14,
+     21
+    ],
+    "droop": [
+     10,
+     24
+    ],
+    "orientation": [
+     6,
+     18
+    ],
+    "curvature": [
+     0.1,
+     0.22
+    ]
+   }
+  },
+  "bark": {
+   "family": "grey-fibrous",
+   "ranges": {
+    "variation": [
+     0.08,
+     0.15
+    ],
+    "maturity": [
+     0.85,
+     1
+    ]
+   }
+  },
+  "material": {
+   "family": "dark-needles",
+   "ranges": {
+    "variation": [
+     0.1,
+     0.17
+    ]
+   }
+  },
+  "research": {
+   "status": "provisional-partial-photographic-calibration",
+   "botanical": [
+    "https://ecocrop.apps.fao.org/ecocrop/srv/en/cropView?id=4343"
+   ],
+   "photographs": [
+    "https://plantiary.com/plant/casuarina-junghuhniana_7028.html"
+   ],
+   "notes": "Photo shows tall narrow dense conical canopy, unlike coastal weeping she-oak. Jointed photosynthetic branchlets approximated by needles. Full specimen and browser review remain open.",
+   "visualScale": "Crown-scale render proxy; artistic ranges, not measured distributions."
+  }
+ },
+ {
+  "id": "pometia-pinnata",
+  "species": [
+   {
+    "scientificName": "Pometia pinnata",
+    "commonNames": [
+     "Taun",
+     "Matoa",
+     "Island lychee"
+    ]
+   }
+  ],
+  "skeleton": {
+   "family": "tropical-emergent",
+   "ranges": {
+    "heightMeters": [
+     18,
+     37
+    ],
+    "diameterMeters": [
+     0.45,
+     1.2
+    ],
+    "spreadFactor": [
+     0.65,
+     0.9
+    ],
+    "crownStart": [
+     0.42,
+     0.65
+    ],
+    "branchCount": [
+     12,
+     17
+    ],
+    "branchInclinationDegrees": [
+     12,
+     27
+    ],
+    "baseFlare": [
+     0.55,
+     1.25
+    ],
+    "trunkCurvature": [
+     0.008,
+     0.04
+    ],
+    "trunkInclinationDegrees": [
+     0,
+     4
+    ],
+    "branchCurvature": [
+     0.09,
+     0.24
+    ],
+    "trunkTaper": [
+     0.68,
+     0.84
+    ],
+    "branchTaper": [
+     0.68,
+     0.84
+    ],
+    "branchAsymmetry": [
+     0.14,
+     0.32
+    ],
+    "sizeVariation": [
+     0,
+     0
+    ]
+   }
+  },
+  "foliage": {
+   "family": "pinnate-compound",
+   "ranges": {
+    "coverage": [
+     1,
+     1
+    ],
+    "growth": [
+     1,
+     1
+    ],
+    "distribution": [
+     0.7,
+     0.9
+    ],
+    "sizeVariation": [
+     0.12,
+     0.24
+    ],
+    "angularVariation": [
+     0.2,
+     0.34
+    ],
+    "lengthMeters": [
+     1.5,
+     2.6
+    ],
+    "widthMeters": [
+     0.7,
+     1.2
+    ],
+    "clusterMeters": [
+     2,
+     3.4
+    ],
+    "density": [
+     10,
+     15
+    ],
+    "leafletCount": [
+     6,
+     9
+    ],
+    "droop": [
+     8,
+     18
+    ],
+    "orientation": [
+     6,
+     18
+    ],
+    "curvature": [
+     0.1,
+     0.22
+    ]
+   }
+  },
+  "bark": {
+   "family": "smooth-tropical",
+   "ranges": {
+    "variation": [
+     0.08,
+     0.15
+    ],
+    "maturity": [
+     0.85,
+     1
+    ]
+   }
+  },
+  "material": {
+   "family": "tropical-glossy",
+   "ranges": {
+    "variation": [
+     0.1,
+     0.17
+    ]
+   }
+  },
+  "research": {
+   "status": "provisional-partial-photographic-calibration",
+   "botanical": [
+    "https://www.pngplants.org/PNGtrees/TreeDescriptions/Pometia_pinnata_J_R_Forster_%26_G_Forster_.html"
+   ],
+   "photographs": [
+    "https://www.temarareo.org/PPN-Tawa.html"
+   ],
+   "notes": "Cultivated specimen photograph shows dense compound foliage and buttressed base; variable forest habit, PNG plots support upper canopy proportions. Full specimen and browser review remain open.",
+   "visualScale": "Crown-scale render proxy; artistic ranges, not measured distributions."
+  }
+ },
+ {
+  "id": "tetrameles-nudiflora",
+  "species": [
+   {
+    "scientificName": "Tetrameles nudiflora",
+    "commonNames": [
+     "Mengkundur",
+     "Binuang"
+    ]
+   }
+  ],
+  "skeleton": {
+   "family": "tropical-emergent",
+   "ranges": {
+    "heightMeters": [
+     27,
+     44
+    ],
+    "diameterMeters": [
+     0.85,
+     1.9
+    ],
+    "spreadFactor": [
+     0.65,
+     0.88
+    ],
+    "crownStart": [
+     0.65,
+     0.78
+    ],
+    "branchCount": [
+     9,
+     14
+    ],
+    "branchInclinationDegrees": [
+     10,
+     23
+    ],
+    "baseFlare": [
+     1.5,
+     2
+    ],
+    "trunkCurvature": [
+     0.008,
+     0.04
+    ],
+    "trunkInclinationDegrees": [
+     0,
+     4
+    ],
+    "branchCurvature": [
+     0.09,
+     0.24
+    ],
+    "trunkTaper": [
+     0.68,
+     0.84
+    ],
+    "branchTaper": [
+     0.68,
+     0.84
+    ],
+    "branchAsymmetry": [
+     0.14,
+     0.32
+    ],
+    "sizeVariation": [
+     0,
+     0
+    ]
+   }
+  },
+  "foliage": {
+   "family": "lobed-broadleaf",
+   "ranges": {
+    "coverage": [
+     1,
+     1
+    ],
+    "growth": [
+     1,
+     1
+    ],
+    "distribution": [
+     0.7,
+     0.9
+    ],
+    "sizeVariation": [
+     0.12,
+     0.24
+    ],
+    "angularVariation": [
+     0.2,
+     0.34
+    ],
+    "lengthMeters": [
+     1.8,
+     3
+    ],
+    "widthMeters": [
+     1.1,
+     1.9
+    ],
+    "clusterMeters": [
+     2.2,
+     3.6
+    ],
+    "density": [
+     10,
+     15
+    ],
+    "leafletCount": [
+     7,
+     9
+    ],
+    "droop": [
+     8,
+     18
+    ],
+    "orientation": [
+     6,
+     18
+    ],
+    "curvature": [
+     0.1,
+     0.22
+    ]
+   }
+  },
+  "bark": {
+   "family": "smooth-grey",
+   "ranges": {
+    "variation": [
+     0.08,
+     0.15
+    ],
+    "maturity": [
+     0.85,
+     1
+    ]
+   }
+  },
+  "material": {
+   "family": "tropical-glossy",
+   "ranges": {
+    "variation": [
+     0.1,
+     0.17
+    ]
+   }
+  },
+  "research": {
+   "status": "provisional-partial-photographic-calibration",
+   "botanical": [
+    "https://www.pngplants.org/PNGtrees/TreeDescriptions/Tetrameles_nudiflora_R_Br.html"
+   ],
+   "photographs": [
+    "https://www.gbif.co.id/spesies/tetrameles-nudiflora"
+   ],
+   "notes": "Photo shows huge pale buttress flanges rising well above ground and thick spreading crown limbs. Root proxy cannot reproduce full blade-like buttress height. Full specimen and browser review remain open.",
+   "visualScale": "Crown-scale render proxy; artistic ranges, not measured distributions."
   }
  }
 ];

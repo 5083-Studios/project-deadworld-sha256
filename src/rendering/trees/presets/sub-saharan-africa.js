@@ -6721,6 +6721,13 @@ export const subSaharanAfricanTreePresets = [
     "commonNames": [
      "Loop-root mangrove"
     ]
+   },
+   {
+    "scientificName": "Rhizophora apiculata",
+    "commonNames": [
+     "Tall-stilt mangrove",
+     "Bakau minyak"
+    ]
    }
   ],
   "skeleton": {
@@ -6866,10 +6873,11 @@ export const subSaharanAfricanTreePresets = [
   "research": {
    "status": "provisional-description-calibration",
    "botanical": [
-    "https://pza.sanbi.org/rhizophora-mucronata"
+    "https://pza.sanbi.org/rhizophora-mucronata",
+    "https://www.nparks.gov.sg/florafaunaweb/flora/3/2/3265"
    ],
    "photographs": [],
-   "notes": "Glossy thick leaves and spreading crown; stilt roots absent. Individual photograph and dimensions still need verification.",
+   "notes": "Glossy thick leaves and spreading crown; stilt roots absent. Individual photograph and dimensions still need verification. Rhizophora apiculata shares the existing render proxy: similar thick elliptic leaves and spreading crown. Stilt-root detail and adult height extremes need review; no geographic assignment.",
    "visualScale": "Crown-scale render proxy, not literal leaf measurements."
   }
  },
