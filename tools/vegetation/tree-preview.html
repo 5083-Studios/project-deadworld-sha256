@@ -55,6 +55,24 @@
 </aside><section>
 <canvas id="view" aria-label="Interactive 3D tree mesh"></canvas><div id="stats" aria-live="polite"></div><div id="status" role="alert"></div><div id="legend">Gold points: canonical foliage attachment positions (including those on branches omitted at low LOD). Fixed mode keeps metres the same size when dimensions change; auto-fit reframes the tree. The grid uses one-metre spacing and the cyan person is 1.75 m tall.</div>
 </section></main>
+<!-- Keep the entire preview-only module graph on the same cache revision.
+     Bump this revision when changing the tree generator or preset modules. -->
+<script type="importmap">
+{
+  "imports": {
+    "../../src/rendering/trees/skeleton.js": "../../src/rendering/trees/skeleton.js?tree-preview=20261213-woody-pads-1",
+    "../../src/rendering/trees/foliage.js": "../../src/rendering/trees/foliage.js?tree-preview=20261213-woody-pads-1",
+    "../../src/rendering/trees/phenology.js": "../../src/rendering/trees/phenology.js?tree-preview=20261213-woody-pads-1",
+    "../../src/rendering/trees/foliage-material.js": "../../src/rendering/trees/foliage-material.js?tree-preview=20261213-woody-pads-1",
+    "../../src/rendering/trees/foliage-clusters.js": "../../src/rendering/trees/foliage-clusters.js?tree-preview=20261213-woody-pads-1",
+    "../../src/rendering/trees/bark-material.js": "../../src/rendering/trees/bark-material.js?tree-preview=20261213-woody-pads-1",
+    "../../src/rendering/trees/bark-textures.js": "../../src/rendering/trees/bark-textures.js?tree-preview=20261213-woody-pads-1",
+    "../../src/rendering/trees/presets.js": "../../src/rendering/trees/presets.js?tree-preview=20261213-woody-pads-1",
+    "../../src/rendering/trees/presets/north-america.js": "../../src/rendering/trees/presets/north-america.js?tree-preview=20261213-woody-pads-1",
+    "../../src/rendering/trees/presets/south-america.js": "../../src/rendering/trees/presets/south-america.js?tree-preview=20261213-woody-pads-1"
+  }
+}
+</script>
 <script type="module">
 import {treeSkeletonFamilies,treeSkeletonDefaults,generateTreeSkeleton,buildTreeSkeletonLod} from "../../src/rendering/trees/skeleton.js";
 import {foliageFamilies,foliageDefaults,compatibleFoliage,generateTreeFoliage} from "../../src/rendering/trees/foliage.js";
@@ -366,7 +384,8 @@ function regenerate(){
   const height=Number($("height").value);
   $("diameter").max=Math.min(12,height);
   if(Number($("diameter").value)>height)$("diameter").value=height;
-  const opt={heightMeters:height,diameterMeters:Number($("diameter").value),spreadFactor:Number($("spread").value),branchCount:Number($("branches").value),baseFlare:Number($("flare").value),sizeVariation:Number($("sizeJitter").value),woodyPadFramework:$("woodyPads").checked?1:0};
+  const opt={heightMeters:height,diameterMeters:Number($("diameter").value),spreadFactor:Number($("spread").value),branchCount:Number($("branches").value),baseFlare:Number($("flare").value),sizeVariation:Number($("sizeJitter").value)};
+  if($("family").value==="segmented-succulent"&&$("woodyPads").checked)opt.woodyPadFramework=1;
   for(const [id,key,factor] of structuralFields)opt[key]=Number($(id).value)/factor;
   const seed=Number($("seed").value);
   if(!$("seed").value||!Number.isInteger(seed)||seed<0||seed>4294967295)throw Error("Enter an integer seed from 0 to 4294967295.");
@@ -426,7 +445,7 @@ function regenerate(){
   if(season)$("stats").textContent+="\nPhenology: coverage "+season.coverage.toFixed(2)+" | growth "+season.growth.toFixed(2)+" | senescence "+season.senescence.toFixed(2);
   if(impostor){pitch=.12;bake();}
   status.textContent="";draw();
- }catch(e){status.textContent=e.message;}
+ }catch(e){status.textContent=e.message.includes("Unknown skeleton option woodyPadFramework")?"Tree preview loaded an older skeleton module. Pull the latest branch, then hard-refresh (Ctrl+F5) or open a private window. "+e.message:e.message;}
 }
 // Diagnostic line geometry in local metres; no effect on actual mesh.
 function lineData(span){
