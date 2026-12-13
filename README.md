@@ -66,3 +66,7 @@ The accepted [architecture baseline](docs/architecture/README.md) defines produc
 ## Soil visual pilot
 
 See [global soil atlas pilot](docs/systems/soil-global-pilot.md) for the offline full-world atlas, build instructions and verification limitations. [Soil visual pilot](docs/systems/soil-visual-pilot.md) documents the original ten city test coordinates and the material catalog. The global atlas replaces the city-only coverage when installed; both files are included on the review branch.
+
+## Tree ecosystem preview (surface/tree-pilot)
+
+Serve the repository root over HTTP and open [the tree ecoregion viewer](tools/vegetation/tree-ecoregion-preview.html) at `http://localhost:8000/tools/vegetation/tree-ecoregion-preview.html`. Inspect seeded woodland patches and species distribution overhead, walk/orbit the actual low-LOD stand preview, and adjust density, composition, size classes and seasonal phenology. The Montréal profile is provisional; this is not integrated into gameplay. See [tree pilot specification](docs/systems/tree-skeleton-pilot.md#ecoregion-placement-pilot-and-standalone-stand-viewer--owner-approved).
