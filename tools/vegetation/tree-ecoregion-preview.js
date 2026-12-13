@@ -1,12 +1,12 @@
 import {createTreeEcoregionCatalog,validateTreeEcoregion,generateTreePatch,woodlandAt,treeSeason} from "../../src/world-data/tree-ecoregions.js";
-import {getTreePreset,generatePresetTree} from "../../src/rendering/trees/presets.js";
+import {getTreePreset,generatePresetTree,sampleTreePreset,treePresets} from "../../src/rendering/trees/presets.js";
 import {buildTreeSkeletonLod} from "../../src/rendering/trees/skeleton.js";
 import {buildOptimizedTreeFoliageLod,bakeFoliageCluster} from "../../src/rendering/trees/foliage-clusters.js";
 import {sampleFoliageMaterial} from "../../src/rendering/trees/foliage-material.js";
 const $=id=>document.getElementById(id),clone=o=>JSON.parse(JSON.stringify(o));
 const colors=["#c6d266","#77a762","#d9bb71","#3b8367","#b4b965","#598f9f","#d19b66","#a996c7"];
 const map=$("map"),ctx=map.getContext("2d"),canvas=$("scene"),gl=canvas.getContext("webgl2",{antialias:true});
-const MAX_3D=600,VIEW=100,VARIANTS=3;
+const MAX_3D=600,VIEW=100;
 let catalog,profile,trees=[],extent=200,seed=42,center=[0,0],eye=[0,0],yaw=0,pitch=0,orbit=false,zoom=1,program,uniforms,batches=[],drag=null,stats="",rebuildQueued=false;
 const clamp=(v,a,b)=>Math.max(a,Math.min(b,v));
 const error=e=>{$("error").textContent=e?.message??String(e);};
@@ -56,16 +56,30 @@ function drawMap(){
  ctx.strokeStyle="#fff";ctx.lineWidth=2;ctx.strokeRect((center[0]-VIEW/2-origin)*s,(center[1]-VIEW/2-origin)*s,VIEW*s,VIEW*s);
  ctx.fillStyle="#fff";ctx.beginPath();ctx.arc((eye[0]-origin)*s,(eye[1]-origin)*s,4,0,Math.PI*2);ctx.fill();
 }
+// Choose representative small/medium/large forms from existing preset ranges.
+// These are morphology classes, not biological age.
+const variantSeeds=new Map();
+function variantSeed(id,sizeClass){
+ if(!variantSeeds.has(id)){
+  const range=getTreePreset(id).skeleton.ranges.heightMeters,targets=[.15,.5,.85].map(q=>range[0]+q*(range[1]-range[0]));
+  const best=targets.map(()=>({error:Infinity,seed:0}));
+  for(let i=0;i<64;i++){const seed=(314159+i*9973)>>>0,h=sampleTreePreset(id,seed).skeletonOptions.heightMeters;
+   targets.forEach((target,k)=>{const error=Math.abs(h-target);if(error<best[k].error)best[k]={error,seed};});
+  }
+  variantSeeds.set(id,best.map(x=>x.seed));
+ }
+ return variantSeeds.get(id)[sizeClass];
+}
 function rebuild3D(){
  if(!gl||!program){$("status").textContent=stats+"\nWebGL 2 unavailable — overhead remains usable.";return;}
  release();const phase=Number($("phase").value);
  const local=generateTreePatch(profile,seed,{x:center[0]-VIEW/2,z:center[1]-VIEW/2,width:VIEW,depth:VIEW});
  const visible=[...local].sort((a,b)=>a.seed-b.seed).slice(0,MAX_3D),groups=new Map();
- for(const t of visible){const k=t.treeId+":"+(t.seed%VARIANTS);if(!groups.has(k))groups.set(k,[]);groups.get(k).push(t);}
+ for(const t of visible){const k=t.treeId+":"+t.sizeClass;if(!groups.has(k))groups.set(k,[]);groups.get(k).push(t);}
  const identity=matrix({rotation:0,x:0,z:0}),r=VIEW*.75,x=center[0],z=center[1];
  upload({positions:new Float32Array([x-r,0,z-r,x+r,0,z-r,x+r,0,z+r,x-r,0,z+r]),normals:new Float32Array([0,1,0,0,1,0,0,1,0,0,1,0]),uvs:new Float32Array(8),indices:new Uint32Array([0,2,1,0,3,2])},[...identity,.43,.49,.30]);
  for(const [key,items] of groups){
-  const variant=items[0].seed%VARIANTS,model=generatePresetTree(items[0].treeId,(314159+variant*9973)>>>0);
+  const variant=items[0].sizeClass,model=generatePresetTree(items[0].treeId,variantSeed(items[0].treeId,variant));
   const sk=buildTreeSkeletonLod(model.skeleton,"low"),fol=buildOptimizedTreeFoliageLod(model.foliage,"low"),trunks=[];
   for(const t of items)trunks.push(...matrix(t),...model.bark.fallback.map((v,i)=>v*model.bark.tint[i]));
   upload(sk,trunks);
@@ -120,10 +134,23 @@ function controls(){
    const l=document.createElement("label"),input=document.createElement("input");input.type="number";input.min=min;input.max=max;input.step=step;input.value=s[k];l.append(label,input);row.append(l);
    input.onchange=()=>{const p=clone(profile);p.species[i][k]=Number(input.value);if(k==="proportion"){const sum=p.species.reduce((n,x)=>n+x.proportion,0);if(sum>0)p.species.forEach(x=>x.proportion/=sum);}applyProfile(p);};
   }
+  for(let k=0;k<3;k++){
+   const l=document.createElement("label"),input=document.createElement("input");input.type="number";input.min=0;input.max=1;input.step=.05;input.value=s.sizeWeights[k];l.append(["Small","Medium","Large"][k]+" size weight",input);row.append(l);
+   input.onchange=()=>{const p=clone(profile),w=p.species[i].sizeWeights;w[k]=Number(input.value);const sum=w.reduce((a,b)=>a+b,0);if(sum>0)p.species[i].sizeWeights=w.map(x=>x/sum);applyProfile(p);};
+  }
+  const remove=document.createElement("button");remove.textContent="Remove species";remove.onclick=()=>{const p=clone(profile);p.species.splice(i,1);const sum=p.species.reduce((a,x)=>a+x.proportion,0);if(sum>0)p.species.forEach(x=>x.proportion/=sum);else if(p.species.length)p.species.forEach(x=>x.proportion=1/p.species.length);else p.treesPerHectare=0;applyProfile(p);};row.append(remove);
   const textarea=document.createElement("textarea");textarea.setAttribute("aria-label",name+" phenology keyframes");textarea.value=JSON.stringify(s.phenology,null,2);row.append(textarea);
   const button=document.createElement("button");button.textContent="Apply phenology";button.onclick=()=>{try{const p=clone(profile);p.species[i].phenology=JSON.parse(textarea.value);applyProfile(p);}catch(e){error(e);}};row.append(button);$("species").append(row);
   const legend=document.createElement("span"),swatch=document.createElement("i");swatch.style.background=colors[i%colors.length];legend.append(swatch,name);$("legend").append(legend);
  });
+ if(profile.ecoId!==0){
+  const sel=document.createElement("select");sel.setAttribute("aria-label","Add tree identity");sel.append(new Option("Choose tree to add",""));
+  for(const p of treePresets)if(!profile.species.some(s=>s.treeId===p.id))sel.append(new Option(p.species[0].commonNames[0],p.id));
+  const add=document.createElement("button");add.textContent="Add species";add.onclick=()=>{if(!sel.value)return;const p=clone(profile);
+   const weight=p.species.length?.1:1;p.species.forEach(s=>s.proportion*=1-weight);
+   p.species.push({treeId:sel.value,proportion:weight,clumping:0,clumpScaleMeters:25,minSeparationMeters:2,sizeWeights:[.25,.55,.2],phenologyVariationDays:0,phenology:[{phase:0,coverage:1,growth:1,senescence:0}]});applyProfile(p);};
+  $("species").append(sel,add);
+ }
  $("json").value=JSON.stringify(profile,null,2);
 }
 function applyProfile(p){try{profile=validateTreeEcoregion(p);controls();regenerate();}catch(e){error(e);controls();}}
