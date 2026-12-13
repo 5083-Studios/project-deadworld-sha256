@@ -175,8 +175,9 @@ export function createTreeRenderer(gl,program,{enabled=true,diagnostics=false}={
    if(!groups.size)return;
    init();
    // Stage at most one previously unseen variant per shared frame.
-   for(const [k,g] of groups)if(!models.has(k)){uploadInstances(uploadModel(k,g),g);break;}
-   if(gl.isContextLost?.()||gl.getError()!==gl.NO_ERROR)throw Error('Tree GPU upload unavailable');
+   let uploaded=false;
+   for(const [k,g] of groups)if(!models.has(k)){uploadInstances(uploadModel(k,g),g);uploaded=true;break;}
+   if((changed||uploaded)&&(gl.isContextLost?.()||gl.getError()!==gl.NO_ERROR))throw Error('Tree GPU upload unavailable');
    if(diagnostics&&[...groups.keys()].every(k=>models.has(k))&&loggedKey!==key+'/'+day){
     loggedKey=key+'/'+day;let trees=0,triangles=0,batches=0;
     for(const m of models.values())if(m.count){trees+=m.count;triangles+=m.count*m.triangles;batches++;}
