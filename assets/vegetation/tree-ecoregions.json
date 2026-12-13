@@ -39153,7 +39153,7 @@
       "species": [
         {
           "treeId": "thuja-plicata",
-          "proportion": 0.55,
+          "proportion": 0.6470588235294118,
           "clumping": 0.28,
           "clumpScaleMeters": 32,
           "minSeparationMeters": 3,
@@ -39174,7 +39174,7 @@
         },
         {
           "treeId": "pinus-contorta",
-          "proportion": 0.3,
+          "proportion": 0.3529411764705882,
           "clumping": 0.7,
           "clumpScaleMeters": 18,
           "minSeparationMeters": 2.8,
@@ -39192,30 +39192,9 @@
             0.55,
             0.15
           ]
-        },
-        {
-          "treeId": "picea-glauca",
-          "proportion": 0.15,
-          "clumping": 0.42,
-          "clumpScaleMeters": 32,
-          "minSeparationMeters": 2.8,
-          "phenologyVariationDays": 0,
-          "phenology": [
-            {
-              "phase": 0,
-              "coverage": 1,
-              "growth": 1,
-              "senescence": 0
-            }
-          ],
-          "sizeWeights": [
-            0.3,
-            0.55,
-            0.15
-          ]
         }
       ],
-      "notes": "North/Central America v1 — Coastal northern rainforest partial mix; Sitka spruce and western hemlock absent; white spruce only at northern mainland margin. Provisional habitat-based visual mixture; weights conditional on available identities, not measured abundance. Density is pre-thinning eligible-habitat candidates/ha; spacing, patch geometry, sizes and annual keyframes are estimated. References (regional habitat/range evidence, not individual site validation): https://research.fs.usda.gov/silvics/ponderosa-pine; https://research.fs.usda.gov/silvics/species-chapters"
+      "notes": "North/Central America v1 — Coastal northern rainforest partial mix; Sitka spruce and western hemlock absent; white spruce only at northern mainland margin. Provisional habitat-based visual mixture; weights conditional on available identities, not measured abundance. Density is pre-thinning eligible-habitat candidates/ha; spacing, patch geometry, sizes and annual keyframes are estimated. References (regional habitat/range evidence, not individual site validation): https://research.fs.usda.gov/silvics/ponderosa-pine; https://research.fs.usda.gov/silvics/species-chapters Haida Gwaii excludes interior white spruce; coastal redcedar and shore pine are the available subset. https://research.fs.usda.gov/silvics/sitka-spruce"
     },
     {
       "ecoId": 366,
@@ -47157,7 +47136,7 @@
       "species": [
         {
           "treeId": "parkinsonia-microphylla",
-          "proportion": 0.5,
+          "proportion": 0.5555555555555556,
           "clumping": 0.7,
           "clumpScaleMeters": 18,
           "minSeparationMeters": 3,
@@ -47208,7 +47187,7 @@
         },
         {
           "treeId": "prosopis-glandulosa",
-          "proportion": 0.4,
+          "proportion": 0.4444444444444445,
           "clumping": 0.7,
           "clumpScaleMeters": 18,
           "minSeparationMeters": 3,
@@ -47256,30 +47235,9 @@
             0.55,
             0.15
           ]
-        },
-        {
-          "treeId": "carnegiea-gigantea",
-          "proportion": 0.1,
-          "clumping": 0.42,
-          "clumpScaleMeters": 32,
-          "minSeparationMeters": 3,
-          "phenologyVariationDays": 0,
-          "phenology": [
-            {
-              "phase": 0,
-              "coverage": 1,
-              "growth": 1,
-              "senescence": 0
-            }
-          ],
-          "sizeWeights": [
-            0.3,
-            0.55,
-            0.15
-          ]
         }
       ],
-      "notes": "North/Central America v1 — Baja/Gulf desert partial palo verde and mesquite growth forms; saguaro only in mainland/northeastern range, not most Baja or islands. Provisional habitat-based visual mixture; weights conditional on available identities, not measured abundance. Density is pre-thinning eligible-habitat candidates/ha; spacing, patch geometry, sizes and annual keyframes are estimated. References (regional habitat/range evidence, not individual site validation): https://stage.oneearth.org/bioregions/baja-california-southern-deserts-na30/; https://stage.oneearth.org/ecoregions/sonoran-desert/; https://research.fs.usda.gov/silvics/species-chapters"
+      "notes": "North/Central America v1 — Baja/Gulf desert partial palo verde and mesquite growth forms; saguaro only in mainland/northeastern range, not most Baja or islands. Provisional habitat-based visual mixture; weights conditional on available identities, not measured abundance. Density is pre-thinning eligible-habitat candidates/ha; spacing, patch geometry, sizes and annual keyframes are estimated. References (regional habitat/range evidence, not individual site validation): https://stage.oneearth.org/bioregions/baja-california-southern-deserts-na30/; https://stage.oneearth.org/ecoregions/sonoran-desert/; https://research.fs.usda.gov/silvics/species-chapters Saguaro excluded from this peninsular baseline; native cardón and other local tree succulents are missing. https://www.oneearth.org/ecoregions/baja-california-desert/"
     },
     {
       "ecoId": 427,
@@ -47815,7 +47773,7 @@
       "species": [
         {
           "treeId": "parkinsonia-microphylla",
-          "proportion": 0.5,
+          "proportion": 0.5555555555555556,
           "clumping": 0.7,
           "clumpScaleMeters": 18,
           "minSeparationMeters": 3,
@@ -47866,7 +47824,7 @@
         },
         {
           "treeId": "prosopis-glandulosa",
-          "proportion": 0.4,
+          "proportion": 0.4444444444444445,
           "clumping": 0.7,
           "clumpScaleMeters": 18,
           "minSeparationMeters": 3,
@@ -47914,30 +47872,9 @@
             0.55,
             0.15
           ]
-        },
-        {
-          "treeId": "carnegiea-gigantea",
-          "proportion": 0.1,
-          "clumping": 0.42,
-          "clumpScaleMeters": 32,
-          "minSeparationMeters": 3,
-          "phenologyVariationDays": 0,
-          "phenology": [
-            {
-              "phase": 0,
-              "coverage": 1,
-              "growth": 1,
-              "senescence": 0
-            }
-          ],
-          "sizeWeights": [
-            0.3,
-            0.55,
-            0.15
-          ]
         }
       ],
-      "notes": "North/Central America v1 — Baja/Gulf desert partial palo verde and mesquite growth forms; saguaro only in mainland/northeastern range, not most Baja or islands. Provisional habitat-based visual mixture; weights conditional on available identities, not measured abundance. Density is pre-thinning eligible-habitat candidates/ha; spacing, patch geometry, sizes and annual keyframes are estimated. References (regional habitat/range evidence, not individual site validation): https://stage.oneearth.org/bioregions/baja-california-southern-deserts-na30/; https://stage.oneearth.org/ecoregions/sonoran-desert/; https://research.fs.usda.gov/silvics/species-chapters"
+      "notes": "North/Central America v1 — Baja/Gulf desert partial palo verde and mesquite growth forms; saguaro only in mainland/northeastern range, not most Baja or islands. Provisional habitat-based visual mixture; weights conditional on available identities, not measured abundance. Density is pre-thinning eligible-habitat candidates/ha; spacing, patch geometry, sizes and annual keyframes are estimated. References (regional habitat/range evidence, not individual site validation): https://stage.oneearth.org/bioregions/baja-california-southern-deserts-na30/; https://stage.oneearth.org/ecoregions/sonoran-desert/; https://research.fs.usda.gov/silvics/species-chapters Saguaro excluded from this peninsular baseline; cardón and local endemic arborescent succulents missing. https://stage.oneearth.org/ecoregions/gulf-of-california-xeric-scrub/"
     },
     {
       "ecoId": 432,
@@ -50424,7 +50361,7 @@
       "species": [
         {
           "treeId": "ceiba-pentandra",
-          "proportion": 0.35,
+          "proportion": 0.4117647058823529,
           "clumping": 0.28,
           "clumpScaleMeters": 32,
           "minSeparationMeters": 3,
@@ -50469,7 +50406,7 @@
         },
         {
           "treeId": "bursera-simaruba",
-          "proportion": 0.25,
+          "proportion": 0.29411764705882354,
           "clumping": 0.42,
           "clumpScaleMeters": 32,
           "minSeparationMeters": 2,
@@ -50514,7 +50451,7 @@
         },
         {
           "treeId": "cyathea-arborea",
-          "proportion": 0.25,
+          "proportion": 0.29411764705882354,
           "clumping": 0.7,
           "clumpScaleMeters": 18,
           "minSeparationMeters": 2,
@@ -50532,30 +50469,9 @@
             0.55,
             0.15
           ]
-        },
-        {
-          "treeId": "roystonea-regia",
-          "proportion": 0.15,
-          "clumping": 0.42,
-          "clumpScaleMeters": 32,
-          "minSeparationMeters": 2,
-          "phenologyVariationDays": 0,
-          "phenology": [
-            {
-              "phase": 0,
-              "coverage": 1,
-              "growth": 1,
-              "senescence": 0
-            }
-          ],
-          "sizeWeights": [
-            0.3,
-            0.55,
-            0.15
-          ]
         }
       ],
-      "notes": "North/Central America v1 — Antillean moist forest partial pantropical/native Caribbean growth forms; tree fern and palm local species may be proxies, especially outside native ranges. Provisional habitat-based visual mixture; weights conditional on available identities, not measured abundance. Density is pre-thinning eligible-habitat candidates/ha; spacing, patch geometry, sizes and annual keyframes are estimated. References (regional habitat/range evidence, not individual site validation): https://stage.oneearth.org/bioregions/caribbean-islands-nt26/; https://www.oneearth.org/ecoregion-list/"
+      "notes": "North/Central America v1 — Antillean moist forest partial pantropical/native Caribbean growth forms; tree fern and palm local species may be proxies, especially outside native ranges. Provisional habitat-based visual mixture; weights conditional on available identities, not measured abundance. Density is pre-thinning eligible-habitat candidates/ha; spacing, patch geometry, sizes and annual keyframes are estimated. References (regional habitat/range evidence, not individual site validation): https://stage.oneearth.org/bioregions/caribbean-islands-nt26/; https://www.oneearth.org/ecoregion-list/ Cuban royal palm removed where native range is not supported; local palm species remain missing. https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:222809-2"
     },
     {
       "ecoId": 475,
@@ -50573,7 +50489,7 @@
       "species": [
         {
           "treeId": "ceiba-pentandra",
-          "proportion": 0.35,
+          "proportion": 0.4117647058823529,
           "clumping": 0.28,
           "clumpScaleMeters": 32,
           "minSeparationMeters": 3,
@@ -50618,7 +50534,7 @@
         },
         {
           "treeId": "bursera-simaruba",
-          "proportion": 0.25,
+          "proportion": 0.29411764705882354,
           "clumping": 0.42,
           "clumpScaleMeters": 32,
           "minSeparationMeters": 2,
@@ -50663,7 +50579,7 @@
         },
         {
           "treeId": "cyathea-arborea",
-          "proportion": 0.25,
+          "proportion": 0.29411764705882354,
           "clumping": 0.7,
           "clumpScaleMeters": 18,
           "minSeparationMeters": 2,
@@ -50681,30 +50597,9 @@
             0.55,
             0.15
           ]
-        },
-        {
-          "treeId": "roystonea-regia",
-          "proportion": 0.15,
-          "clumping": 0.42,
-          "clumpScaleMeters": 32,
-          "minSeparationMeters": 2,
-          "phenologyVariationDays": 0,
-          "phenology": [
-            {
-              "phase": 0,
-              "coverage": 1,
-              "growth": 1,
-              "senescence": 0
-            }
-          ],
-          "sizeWeights": [
-            0.3,
-            0.55,
-            0.15
-          ]
         }
       ],
-      "notes": "North/Central America v1 — Antillean moist forest partial pantropical/native Caribbean growth forms; tree fern and palm local species may be proxies, especially outside native ranges. Provisional habitat-based visual mixture; weights conditional on available identities, not measured abundance. Density is pre-thinning eligible-habitat candidates/ha; spacing, patch geometry, sizes and annual keyframes are estimated. References (regional habitat/range evidence, not individual site validation): https://stage.oneearth.org/bioregions/caribbean-islands-nt26/; https://www.oneearth.org/ecoregion-list/"
+      "notes": "North/Central America v1 — Antillean moist forest partial pantropical/native Caribbean growth forms; tree fern and palm local species may be proxies, especially outside native ranges. Provisional habitat-based visual mixture; weights conditional on available identities, not measured abundance. Density is pre-thinning eligible-habitat candidates/ha; spacing, patch geometry, sizes and annual keyframes are estimated. References (regional habitat/range evidence, not individual site validation): https://stage.oneearth.org/bioregions/caribbean-islands-nt26/; https://www.oneearth.org/ecoregion-list/ Cuban royal palm removed where native range is not supported; local palm species remain missing. https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:222809-2"
     },
     {
       "ecoId": 487,
@@ -51166,7 +51061,7 @@
       "species": [
         {
           "treeId": "ceiba-pentandra",
-          "proportion": 0.35,
+          "proportion": 0.4117647058823529,
           "clumping": 0.28,
           "clumpScaleMeters": 32,
           "minSeparationMeters": 3,
@@ -51211,7 +51106,7 @@
         },
         {
           "treeId": "bursera-simaruba",
-          "proportion": 0.25,
+          "proportion": 0.29411764705882354,
           "clumping": 0.42,
           "clumpScaleMeters": 32,
           "minSeparationMeters": 2,
@@ -51256,7 +51151,7 @@
         },
         {
           "treeId": "cyathea-arborea",
-          "proportion": 0.25,
+          "proportion": 0.29411764705882354,
           "clumping": 0.7,
           "clumpScaleMeters": 18,
           "minSeparationMeters": 2,
@@ -51274,30 +51169,9 @@
             0.55,
             0.15
           ]
-        },
-        {
-          "treeId": "roystonea-regia",
-          "proportion": 0.15,
-          "clumping": 0.42,
-          "clumpScaleMeters": 32,
-          "minSeparationMeters": 2,
-          "phenologyVariationDays": 0,
-          "phenology": [
-            {
-              "phase": 0,
-              "coverage": 1,
-              "growth": 1,
-              "senescence": 0
-            }
-          ],
-          "sizeWeights": [
-            0.3,
-            0.55,
-            0.15
-          ]
         }
       ],
-      "notes": "North/Central America v1 — Antillean moist forest partial pantropical/native Caribbean growth forms; tree fern and palm local species may be proxies, especially outside native ranges. Provisional habitat-based visual mixture; weights conditional on available identities, not measured abundance. Density is pre-thinning eligible-habitat candidates/ha; spacing, patch geometry, sizes and annual keyframes are estimated. References (regional habitat/range evidence, not individual site validation): https://stage.oneearth.org/bioregions/caribbean-islands-nt26/; https://www.oneearth.org/ecoregion-list/"
+      "notes": "North/Central America v1 — Antillean moist forest partial pantropical/native Caribbean growth forms; tree fern and palm local species may be proxies, especially outside native ranges. Provisional habitat-based visual mixture; weights conditional on available identities, not measured abundance. Density is pre-thinning eligible-habitat candidates/ha; spacing, patch geometry, sizes and annual keyframes are estimated. References (regional habitat/range evidence, not individual site validation): https://stage.oneearth.org/bioregions/caribbean-islands-nt26/; https://www.oneearth.org/ecoregion-list/ Cuban royal palm removed where native range is not supported; local palm species remain missing. https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:222809-2"
     },
     {
       "ecoId": 501,
@@ -52009,7 +51883,7 @@
       "species": [
         {
           "treeId": "ceiba-pentandra",
-          "proportion": 0.35,
+          "proportion": 0.4117647058823529,
           "clumping": 0.28,
           "clumpScaleMeters": 32,
           "minSeparationMeters": 3,
@@ -52054,7 +51928,7 @@
         },
         {
           "treeId": "bursera-simaruba",
-          "proportion": 0.25,
+          "proportion": 0.29411764705882354,
           "clumping": 0.42,
           "clumpScaleMeters": 32,
           "minSeparationMeters": 2,
@@ -52099,7 +51973,7 @@
         },
         {
           "treeId": "cyathea-arborea",
-          "proportion": 0.25,
+          "proportion": 0.29411764705882354,
           "clumping": 0.7,
           "clumpScaleMeters": 18,
           "minSeparationMeters": 2,
@@ -52117,30 +51991,9 @@
             0.55,
             0.15
           ]
-        },
-        {
-          "treeId": "roystonea-regia",
-          "proportion": 0.15,
-          "clumping": 0.42,
-          "clumpScaleMeters": 32,
-          "minSeparationMeters": 2,
-          "phenologyVariationDays": 0,
-          "phenology": [
-            {
-              "phase": 0,
-              "coverage": 1,
-              "growth": 1,
-              "senescence": 0
-            }
-          ],
-          "sizeWeights": [
-            0.3,
-            0.55,
-            0.15
-          ]
         }
       ],
-      "notes": "North/Central America v1 — Antillean moist forest partial pantropical/native Caribbean growth forms; tree fern and palm local species may be proxies, especially outside native ranges. Provisional habitat-based visual mixture; weights conditional on available identities, not measured abundance. Density is pre-thinning eligible-habitat candidates/ha; spacing, patch geometry, sizes and annual keyframes are estimated. References (regional habitat/range evidence, not individual site validation): https://stage.oneearth.org/bioregions/caribbean-islands-nt26/; https://www.oneearth.org/ecoregion-list/"
+      "notes": "North/Central America v1 — Antillean moist forest partial pantropical/native Caribbean growth forms; tree fern and palm local species may be proxies, especially outside native ranges. Provisional habitat-based visual mixture; weights conditional on available identities, not measured abundance. Density is pre-thinning eligible-habitat candidates/ha; spacing, patch geometry, sizes and annual keyframes are estimated. References (regional habitat/range evidence, not individual site validation): https://stage.oneearth.org/bioregions/caribbean-islands-nt26/; https://www.oneearth.org/ecoregion-list/ Cuban royal palm removed where native range is not supported; local palm species remain missing. https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:222809-2"
     },
     {
       "ecoId": 519,
@@ -53692,7 +53545,7 @@
       "species": [
         {
           "treeId": "bursera-simaruba",
-          "proportion": 0.6,
+          "proportion": 0.7058823529411765,
           "clumping": 0.42,
           "clumpScaleMeters": 32,
           "minSeparationMeters": 2.5,
@@ -53743,7 +53596,7 @@
         },
         {
           "treeId": "ceiba-pentandra",
-          "proportion": 0.25,
+          "proportion": 0.29411764705882354,
           "clumping": 0.28,
           "clumpScaleMeters": 32,
           "minSeparationMeters": 3,
@@ -53791,30 +53644,9 @@
             0.48,
             0.14
           ]
-        },
-        {
-          "treeId": "roystonea-regia",
-          "proportion": 0.15,
-          "clumping": 0.42,
-          "clumpScaleMeters": 32,
-          "minSeparationMeters": 2.5,
-          "phenologyVariationDays": 0,
-          "phenology": [
-            {
-              "phase": 0,
-              "coverage": 1,
-              "growth": 1,
-              "senescence": 0
-            }
-          ],
-          "sizeWeights": [
-            0.3,
-            0.55,
-            0.15
-          ]
         }
       ],
-      "notes": "North/Central America v1 — Caribbean dry woodland; palm limited to mesic sites; island endemics missing. Provisional habitat-based visual mixture; weights conditional on available identities, not measured abundance. Density is pre-thinning eligible-habitat candidates/ha; spacing, patch geometry, sizes and annual keyframes are estimated. References (regional habitat/range evidence, not individual site validation): https://stage.oneearth.org/bioregions/caribbean-islands-nt26/; https://www.oneearth.org/ecoregion-list/"
+      "notes": "North/Central America v1 — Caribbean dry woodland; palm limited to mesic sites; island endemics missing. Provisional habitat-based visual mixture; weights conditional on available identities, not measured abundance. Density is pre-thinning eligible-habitat candidates/ha; spacing, patch geometry, sizes and annual keyframes are estimated. References (regional habitat/range evidence, not individual site validation): https://stage.oneearth.org/bioregions/caribbean-islands-nt26/; https://www.oneearth.org/ecoregion-list/ Cuban royal palm removed where native range is not supported; local palm species remain missing. https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:222809-2"
     },
     {
       "ecoId": 537,
@@ -53832,7 +53664,7 @@
       "species": [
         {
           "treeId": "bursera-simaruba",
-          "proportion": 0.6,
+          "proportion": 0.7058823529411765,
           "clumping": 0.42,
           "clumpScaleMeters": 32,
           "minSeparationMeters": 2.5,
@@ -53883,7 +53715,7 @@
         },
         {
           "treeId": "ceiba-pentandra",
-          "proportion": 0.25,
+          "proportion": 0.29411764705882354,
           "clumping": 0.28,
           "clumpScaleMeters": 32,
           "minSeparationMeters": 3,
@@ -53931,30 +53763,9 @@
             0.48,
             0.14
           ]
-        },
-        {
-          "treeId": "roystonea-regia",
-          "proportion": 0.15,
-          "clumping": 0.42,
-          "clumpScaleMeters": 32,
-          "minSeparationMeters": 2.5,
-          "phenologyVariationDays": 0,
-          "phenology": [
-            {
-              "phase": 0,
-              "coverage": 1,
-              "growth": 1,
-              "senescence": 0
-            }
-          ],
-          "sizeWeights": [
-            0.3,
-            0.55,
-            0.15
-          ]
         }
       ],
-      "notes": "North/Central America v1 — Caribbean dry woodland; palm limited to mesic sites; island endemics missing. Provisional habitat-based visual mixture; weights conditional on available identities, not measured abundance. Density is pre-thinning eligible-habitat candidates/ha; spacing, patch geometry, sizes and annual keyframes are estimated. References (regional habitat/range evidence, not individual site validation): https://stage.oneearth.org/bioregions/caribbean-islands-nt26/; https://www.oneearth.org/ecoregion-list/"
+      "notes": "North/Central America v1 — Caribbean dry woodland; palm limited to mesic sites; island endemics missing. Provisional habitat-based visual mixture; weights conditional on available identities, not measured abundance. Density is pre-thinning eligible-habitat candidates/ha; spacing, patch geometry, sizes and annual keyframes are estimated. References (regional habitat/range evidence, not individual site validation): https://stage.oneearth.org/bioregions/caribbean-islands-nt26/; https://www.oneearth.org/ecoregion-list/ Cuban royal palm removed where native range is not supported; local palm species remain missing. https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:222809-2"
     },
     {
       "ecoId": 541,
@@ -54193,7 +54004,7 @@
       "species": [
         {
           "treeId": "bursera-simaruba",
-          "proportion": 0.6,
+          "proportion": 0.7058823529411765,
           "clumping": 0.42,
           "clumpScaleMeters": 32,
           "minSeparationMeters": 2.5,
@@ -54244,7 +54055,7 @@
         },
         {
           "treeId": "ceiba-pentandra",
-          "proportion": 0.25,
+          "proportion": 0.29411764705882354,
           "clumping": 0.28,
           "clumpScaleMeters": 32,
           "minSeparationMeters": 3,
@@ -54292,30 +54103,9 @@
             0.48,
             0.14
           ]
-        },
-        {
-          "treeId": "roystonea-regia",
-          "proportion": 0.15,
-          "clumping": 0.42,
-          "clumpScaleMeters": 32,
-          "minSeparationMeters": 2.5,
-          "phenologyVariationDays": 0,
-          "phenology": [
-            {
-              "phase": 0,
-              "coverage": 1,
-              "growth": 1,
-              "senescence": 0
-            }
-          ],
-          "sizeWeights": [
-            0.3,
-            0.55,
-            0.15
-          ]
         }
       ],
-      "notes": "North/Central America v1 — Caribbean dry woodland; palm limited to mesic sites; island endemics missing. Provisional habitat-based visual mixture; weights conditional on available identities, not measured abundance. Density is pre-thinning eligible-habitat candidates/ha; spacing, patch geometry, sizes and annual keyframes are estimated. References (regional habitat/range evidence, not individual site validation): https://stage.oneearth.org/bioregions/caribbean-islands-nt26/; https://www.oneearth.org/ecoregion-list/"
+      "notes": "North/Central America v1 — Caribbean dry woodland; palm limited to mesic sites; island endemics missing. Provisional habitat-based visual mixture; weights conditional on available identities, not measured abundance. Density is pre-thinning eligible-habitat candidates/ha; spacing, patch geometry, sizes and annual keyframes are estimated. References (regional habitat/range evidence, not individual site validation): https://stage.oneearth.org/bioregions/caribbean-islands-nt26/; https://www.oneearth.org/ecoregion-list/ Cuban royal palm removed where native range is not supported; local palm species remain missing. https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:222809-2"
     },
     {
       "ecoId": 544,
@@ -56283,12 +56073,12 @@
       "ecoId": 581,
       "name": "Everglades flooded grasslands",
       "woodland": {
-        "patchesPerKm2": 25,
-        "radiusMinMeters": 65,
-        "radiusMaxMeters": 155,
-        "outsideDensityFraction": 0.32
+        "patchesPerKm2": 8,
+        "radiusMinMeters": 20,
+        "radiusMaxMeters": 65,
+        "outsideDensityFraction": 0
       },
-      "treesPerHectare": 140,
+      "treesPerHectare": 320,
       "clumping": 0.45,
       "clumpScaleMeters": 25,
       "minSeparationMeters": 2,
@@ -56408,7 +56198,7 @@
           ]
         }
       ],
-      "notes": "North/Central America v1 — Everglades cypress domes, hammocks and coastal mangroves; open sawgrass matrix dominates. Provisional habitat-based visual mixture; weights conditional on available identities, not measured abundance. Density is pre-thinning eligible-habitat candidates/ha; spacing, patch geometry, sizes and annual keyframes are estimated. References (regional habitat/range evidence, not individual site validation): https://research.fs.usda.gov/silvics/species-chapters; https://www.ontario.ca/page/ecosystems-ontario-part-1-ecozones-and-ecoregions"
+      "notes": "North/Central America v1 — Everglades cypress domes, hammocks and coastal mangroves; open sawgrass matrix dominates. Provisional habitat-based visual mixture; weights conditional on available identities, not measured abundance. Density is pre-thinning eligible-habitat candidates/ha; spacing, patch geometry, sizes and annual keyframes are estimated. References (regional habitat/range evidence, not individual site validation): https://research.fs.usda.gov/silvics/species-chapters; https://www.ontario.ca/page/ecosystems-ontario-part-1-ecozones-and-ecoregions Sawgrass matrix explicitly treeless outside tree-island patches; pond cypress represented by Taxodium distichum and coastal mangroves restricted only statistically, not by actual shoreline. https://stage.oneearth.org/ecoregions/everglades-flooded-grasslands/"
     },
     {
       "ecoId": 599,
