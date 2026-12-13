@@ -6103,5 +6103,5301 @@ export const eastAsianTreePresets = [
    "notes": "Solitary trunk and drooping fan segment tips; full layered crown. Individual mature photograph inspection outstanding.",
    "visualScale": "Effective crown-scale foliage shoot proxy except terminal fronds; artistic ranges, not measured distributions."
   }
+ },
+ {
+  "id": "populus-euphratica",
+  "species": [
+   {
+    "scientificName": "Populus euphratica",
+    "commonNames": [
+     "Euphrates poplar"
+    ]
+   }
+  ],
+  "skeleton": {
+   "family": "tortuous",
+   "ranges": {
+    "heightMeters": [
+     6,
+     14
+    ],
+    "diameterMeters": [
+     0.3,
+     0.85
+    ],
+    "spreadFactor": [
+     0.83,
+     1.3
+    ],
+    "crownStart": [
+     0.26,
+     0.48
+    ],
+    "branchCount": [
+     7,
+     12
+    ],
+    "branchInclinationDegrees": [
+     20,
+     45
+    ],
+    "baseFlare": [
+     0.05,
+     0.25
+    ],
+    "trunkCurvature": [
+     0.06,
+     0.2
+    ],
+    "trunkInclinationDegrees": [
+     1,
+     8
+    ],
+    "branchCurvature": [
+     0.18,
+     0.42
+    ],
+    "trunkTaper": [
+     0.63,
+     0.82
+    ],
+    "branchTaper": [
+     0.74,
+     0.88
+    ],
+    "branchAsymmetry": [
+     0.32,
+     0.56
+    ],
+    "sizeVariation": [
+     0,
+     0
+    ]
+   }
+  },
+  "foliage": {
+   "family": "simple-broadleaf",
+   "ranges": {
+    "coverage": [
+     1,
+     1
+    ],
+    "growth": [
+     1,
+     1
+    ],
+    "distribution": [
+     0.55,
+     0.78
+    ],
+    "sizeVariation": [
+     0.12,
+     0.24
+    ],
+    "angularVariation": [
+     0.14,
+     0.29
+    ],
+    "lengthMeters": [
+     0.65,
+     1.2
+    ],
+    "widthMeters": [
+     0.45,
+     0.8
+    ],
+    "clusterMeters": [
+     0.85,
+     1.6
+    ],
+    "density": [
+     8,
+     13
+    ],
+    "leafletCount": [
+     6,
+     9
+    ],
+    "droop": [
+     8,
+     22
+    ],
+    "orientation": [
+     7,
+     18
+    ],
+    "curvature": [
+     0.08,
+     0.22
+    ]
+   }
+  },
+  "bark": {
+   "family": "deep-vertical-fissures",
+   "ranges": {
+    "variation": [
+     0.08,
+     0.17
+    ],
+    "maturity": [
+     0.85,
+     1
+    ]
+   }
+  },
+  "material": {
+   "family": "dry-deciduous",
+   "ranges": {
+    "variation": [
+     0.08,
+     0.17
+    ]
+   }
+  },
+  "research": {
+   "status": "provisional-photo-and-description-calibration",
+   "botanical": [
+    "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200005667"
+   ],
+   "photographs": [
+    "https://k.sina.cn/article_7054681012_p1a47de3b400100q5b9.html?from=travel"
+   ],
+   "notes": "Bent forked bole, deeply furrowed base, open crown; variable leaves approximated by broad blade. Thumbnail inspected; full specimen survey outstanding.",
+   "visualScale": "Effective crown-scale foliage shoot proxy except terminal fronds; artistic ranges, not measured distributions."
+  }
+ },
+ {
+  "id": "ulmus-pumila",
+  "species": [
+   {
+    "scientificName": "Ulmus pumila",
+    "commonNames": [
+     "Siberian elm"
+    ]
+   }
+  ],
+  "skeleton": {
+   "family": "decurrent",
+   "ranges": {
+    "heightMeters": [
+     8,
+     16
+    ],
+    "diameterMeters": [
+     0.25,
+     0.6
+    ],
+    "spreadFactor": [
+     0.8,
+     1.2
+    ],
+    "crownStart": [
+     0.24,
+     0.46
+    ],
+    "branchCount": [
+     9,
+     15
+    ],
+    "branchInclinationDegrees": [
+     20,
+     44
+    ],
+    "baseFlare": [
+     0.05,
+     0.25
+    ],
+    "trunkCurvature": [
+     0.005,
+     0.045
+    ],
+    "trunkInclinationDegrees": [
+     0,
+     3
+    ],
+    "branchCurvature": [
+     0.05,
+     0.17
+    ],
+    "trunkTaper": [
+     0.63,
+     0.82
+    ],
+    "branchTaper": [
+     0.74,
+     0.88
+    ],
+    "branchAsymmetry": [
+     0.13,
+     0.31
+    ],
+    "sizeVariation": [
+     0,
+     0
+    ]
+   }
+  },
+  "foliage": {
+   "family": "simple-broadleaf",
+   "ranges": {
+    "coverage": [
+     1,
+     1
+    ],
+    "growth": [
+     1,
+     1
+    ],
+    "distribution": [
+     0.73,
+     0.92
+    ],
+    "sizeVariation": [
+     0.12,
+     0.24
+    ],
+    "angularVariation": [
+     0.14,
+     0.29
+    ],
+    "lengthMeters": [
+     0.6,
+     1.15
+    ],
+    "widthMeters": [
+     0.34,
+     0.6
+    ],
+    "clusterMeters": [
+     0.9,
+     1.6
+    ],
+    "density": [
+     9,
+     15
+    ],
+    "leafletCount": [
+     6,
+     9
+    ],
+    "droop": [
+     8,
+     22
+    ],
+    "orientation": [
+     7,
+     18
+    ],
+    "curvature": [
+     0.08,
+     0.22
+    ]
+   }
+  },
+  "bark": {
+   "family": "interlocking-ridges",
+   "ranges": {
+    "variation": [
+     0.08,
+     0.17
+    ],
+    "maturity": [
+     0.85,
+     1
+    ]
+   }
+  },
+  "material": {
+   "family": "dry-deciduous",
+   "ranges": {
+    "variation": [
+     0.08,
+     0.17
+    ]
+   }
+  },
+  "research": {
+   "status": "provisional-description-calibration",
+   "botanical": [
+    "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200006332"
+   ],
+   "photographs": [],
+   "notes": "Open round crown, slender spreading arms and grey longitudinal ridges. Individual mature photograph inspection outstanding.",
+   "visualScale": "Effective crown-scale foliage shoot proxy except terminal fronds; artistic ranges, not measured distributions."
+  }
+ },
+ {
+  "id": "picea-schrenkiana",
+  "species": [
+   {
+    "scientificName": "Picea schrenkiana",
+    "commonNames": [
+     "Schrenk's spruce"
+    ]
+   }
+  ],
+  "skeleton": {
+   "family": "excurrent",
+   "ranges": {
+    "heightMeters": [
+     22,
+     39
+    ],
+    "diameterMeters": [
+     0.5,
+     1.1
+    ],
+    "spreadFactor": [
+     0.19,
+     0.32
+    ],
+    "crownStart": [
+     0.18,
+     0.38
+    ],
+    "branchCount": [
+     19,
+     27
+    ],
+    "branchInclinationDegrees": [
+     3,
+     17
+    ],
+    "baseFlare": [
+     0.05,
+     0.25
+    ],
+    "trunkCurvature": [
+     0.005,
+     0.045
+    ],
+    "trunkInclinationDegrees": [
+     0,
+     3
+    ],
+    "branchCurvature": [
+     0.05,
+     0.17
+    ],
+    "trunkTaper": [
+     0.78,
+     0.91
+    ],
+    "branchTaper": [
+     0.74,
+     0.88
+    ],
+    "branchAsymmetry": [
+     0.13,
+     0.31
+    ],
+    "sizeVariation": [
+     0,
+     0
+    ]
+   }
+  },
+  "foliage": {
+   "family": "needle-sprays",
+   "ranges": {
+    "coverage": [
+     1,
+     1
+    ],
+    "growth": [
+     1,
+     1
+    ],
+    "distribution": [
+     0.73,
+     0.92
+    ],
+    "sizeVariation": [
+     0.12,
+     0.24
+    ],
+    "angularVariation": [
+     0.14,
+     0.29
+    ],
+    "lengthMeters": [
+     0.8,
+     1.45
+    ],
+    "widthMeters": [
+     0.065,
+     0.12
+    ],
+    "clusterMeters": [
+     1.25,
+     2
+    ],
+    "density": [
+     13,
+     19
+    ],
+    "leafletCount": [
+     8,
+     13
+    ],
+    "droop": [
+     8,
+     22
+    ],
+    "orientation": [
+     7,
+     18
+    ],
+    "curvature": [
+     0.08,
+     0.22
+    ]
+   }
+  },
+  "bark": {
+   "family": "fine-scaly",
+   "ranges": {
+    "variation": [
+     0.08,
+     0.17
+    ],
+    "maturity": [
+     0.85,
+     1
+    ]
+   }
+  },
+  "material": {
+   "family": "dark-needles",
+   "ranges": {
+    "variation": [
+     0.08,
+     0.17
+    ]
+   }
+  },
+  "research": {
+   "status": "provisional-description-calibration",
+   "botanical": [
+    "https://www.treesandshrubsonline.org/articles/picea/picea-schrenkiana/"
+   ],
+   "photographs": [],
+   "notes": "Slender spire of Tian Shan forest, relatively narrow branch spread. Individual mature photograph inspection outstanding.",
+   "visualScale": "Effective crown-scale foliage shoot proxy except terminal fronds; artistic ranges, not measured distributions."
+  }
+ },
+ {
+  "id": "pinus-yunnanensis",
+  "species": [
+   {
+    "scientificName": "Pinus yunnanensis",
+    "commonNames": [
+     "Yunnan pine"
+    ]
+   }
+  ],
+  "skeleton": {
+   "family": "tiered",
+   "ranges": {
+    "heightMeters": [
+     14,
+     29
+    ],
+    "diameterMeters": [
+     0.35,
+     0.8
+    ],
+    "spreadFactor": [
+     0.44,
+     0.72
+    ],
+    "crownStart": [
+     0.36,
+     0.57
+    ],
+    "branchCount": [
+     12,
+     19
+    ],
+    "branchInclinationDegrees": [
+     6,
+     24
+    ],
+    "baseFlare": [
+     0.05,
+     0.25
+    ],
+    "trunkCurvature": [
+     0.005,
+     0.045
+    ],
+    "trunkInclinationDegrees": [
+     0,
+     3
+    ],
+    "branchCurvature": [
+     0.05,
+     0.17
+    ],
+    "trunkTaper": [
+     0.63,
+     0.82
+    ],
+    "branchTaper": [
+     0.74,
+     0.88
+    ],
+    "branchAsymmetry": [
+     0.13,
+     0.31
+    ],
+    "sizeVariation": [
+     0,
+     0
+    ]
+   }
+  },
+  "foliage": {
+   "family": "needle-clusters",
+   "ranges": {
+    "coverage": [
+     1,
+     1
+    ],
+    "growth": [
+     1,
+     1
+    ],
+    "distribution": [
+     0.73,
+     0.92
+    ],
+    "sizeVariation": [
+     0.12,
+     0.24
+    ],
+    "angularVariation": [
+     0.14,
+     0.29
+    ],
+    "lengthMeters": [
+     1.25,
+     2.2
+    ],
+    "widthMeters": [
+     0.11,
+     0.21
+    ],
+    "clusterMeters": [
+     1.4,
+     2.5
+    ],
+    "density": [
+     11,
+     16
+    ],
+    "leafletCount": [
+     8,
+     13
+    ],
+    "droop": [
+     8,
+     22
+    ],
+    "orientation": [
+     7,
+     18
+    ],
+    "curvature": [
+     0.08,
+     0.22
+    ]
+   }
+  },
+  "bark": {
+   "family": "large-scaly-plates",
+   "ranges": {
+    "variation": [
+     0.08,
+     0.17
+    ],
+    "maturity": [
+     0.85,
+     1
+    ]
+   }
+  },
+  "material": {
+   "family": "dark-needles",
+   "ranges": {
+    "variation": [
+     0.08,
+     0.17
+    ]
+   }
+  },
+  "research": {
+   "status": "provisional-description-calibration",
+   "botanical": [
+    "https://www.treesandshrubsonline.org/articles/pinus/pinus-yunnanensis/"
+   ],
+   "photographs": [],
+   "notes": "Long needles, irregular open upper tiers; characteristic disturbed Yunnan forest. Individual mature photograph inspection outstanding.",
+   "visualScale": "Effective crown-scale foliage shoot proxy except terminal fronds; artistic ranges, not measured distributions."
+  }
+ },
+ {
+  "id": "larix-potaninii",
+  "species": [
+   {
+    "scientificName": "Larix potaninii",
+    "commonNames": [
+     "Chinese larch"
+    ]
+   }
+  ],
+  "skeleton": {
+   "family": "tiered",
+   "ranges": {
+    "heightMeters": [
+     20,
+     36
+    ],
+    "diameterMeters": [
+     0.5,
+     1.15
+    ],
+    "spreadFactor": [
+     0.35,
+     0.55
+    ],
+    "crownStart": [
+     0.29,
+     0.49
+    ],
+    "branchCount": [
+     15,
+     23
+    ],
+    "branchInclinationDegrees": [
+     -5,
+     14
+    ],
+    "baseFlare": [
+     0.05,
+     0.25
+    ],
+    "trunkCurvature": [
+     0.005,
+     0.045
+    ],
+    "trunkInclinationDegrees": [
+     0,
+     3
+    ],
+    "branchCurvature": [
+     0.05,
+     0.17
+    ],
+    "trunkTaper": [
+     0.63,
+     0.82
+    ],
+    "branchTaper": [
+     0.74,
+     0.88
+    ],
+    "branchAsymmetry": [
+     0.13,
+     0.31
+    ],
+    "sizeVariation": [
+     0,
+     0
+    ]
+   }
+  },
+  "foliage": {
+   "family": "needle-clusters",
+   "ranges": {
+    "coverage": [
+     1,
+     1
+    ],
+    "growth": [
+     1,
+     1
+    ],
+    "distribution": [
+     0.73,
+     0.92
+    ],
+    "sizeVariation": [
+     0.12,
+     0.24
+    ],
+    "angularVariation": [
+     0.14,
+     0.29
+    ],
+    "lengthMeters": [
+     0.75,
+     1.45
+    ],
+    "widthMeters": [
+     0.06,
+     0.13
+    ],
+    "clusterMeters": [
+     1.1,
+     2
+    ],
+    "density": [
+     10,
+     15
+    ],
+    "leafletCount": [
+     8,
+     13
+    ],
+    "droop": [
+     8,
+     22
+    ],
+    "orientation": [
+     7,
+     18
+    ],
+    "curvature": [
+     0.08,
+     0.22
+    ]
+   }
+  },
+  "bark": {
+   "family": "reddish-fibrous",
+   "ranges": {
+    "variation": [
+     0.08,
+     0.17
+    ],
+    "maturity": [
+     0.85,
+     1
+    ]
+   }
+  },
+  "material": {
+   "family": "deciduous-needles",
+   "ranges": {
+    "variation": [
+     0.08,
+     0.17
+    ]
+   }
+  },
+  "research": {
+   "status": "provisional-description-calibration",
+   "botanical": [
+    "https://www.treesandshrubsonline.org/articles/larix/larix-potaninii/"
+   ],
+   "photographs": [],
+   "notes": "Light deciduous needle crown, long spreading branches on mountain slopes. Individual mature photograph inspection outstanding.",
+   "visualScale": "Effective crown-scale foliage shoot proxy except terminal fronds; artistic ranges, not measured distributions."
+  }
+ },
+ {
+  "id": "tsuga-chinensis",
+  "species": [
+   {
+    "scientificName": "Tsuga chinensis",
+    "commonNames": [
+     "Chinese hemlock"
+    ]
+   }
+  ],
+  "skeleton": {
+   "family": "tiered",
+   "ranges": {
+    "heightMeters": [
+     19,
+     34
+    ],
+    "diameterMeters": [
+     0.5,
+     1.2
+    ],
+    "spreadFactor": [
+     0.42,
+     0.68
+    ],
+    "crownStart": [
+     0.27,
+     0.47
+    ],
+    "branchCount": [
+     14,
+     22
+    ],
+    "branchInclinationDegrees": [
+     -15,
+     5
+    ],
+    "baseFlare": [
+     0.05,
+     0.25
+    ],
+    "trunkCurvature": [
+     0.005,
+     0.045
+    ],
+    "trunkInclinationDegrees": [
+     0,
+     3
+    ],
+    "branchCurvature": [
+     0.05,
+     0.17
+    ],
+    "trunkTaper": [
+     0.63,
+     0.82
+    ],
+    "branchTaper": [
+     0.74,
+     0.88
+    ],
+    "branchAsymmetry": [
+     0.13,
+     0.31
+    ],
+    "sizeVariation": [
+     0,
+     0
+    ]
+   }
+  },
+  "foliage": {
+   "family": "needle-sprays",
+   "ranges": {
+    "coverage": [
+     1,
+     1
+    ],
+    "growth": [
+     1,
+     1
+    ],
+    "distribution": [
+     0.73,
+     0.92
+    ],
+    "sizeVariation": [
+     0.12,
+     0.24
+    ],
+    "angularVariation": [
+     0.14,
+     0.29
+    ],
+    "lengthMeters": [
+     0.9,
+     1.6
+    ],
+    "widthMeters": [
+     0.09,
+     0.16
+    ],
+    "clusterMeters": [
+     1.25,
+     2.1
+    ],
+    "density": [
+     12,
+     18
+    ],
+    "leafletCount": [
+     8,
+     13
+    ],
+    "droop": [
+     8,
+     22
+    ],
+    "orientation": [
+     7,
+     18
+    ],
+    "curvature": [
+     0.08,
+     0.22
+    ]
+   }
+  },
+  "bark": {
+   "family": "fine-scaly",
+   "ranges": {
+    "variation": [
+     0.08,
+     0.17
+    ],
+    "maturity": [
+     0.85,
+     1
+    ]
+   }
+  },
+  "material": {
+   "family": "dark-needles",
+   "ranges": {
+    "variation": [
+     0.08,
+     0.17
+    ]
+   }
+  },
+  "research": {
+   "status": "provisional-description-calibration",
+   "botanical": [
+    "https://www.treesandshrubsonline.org/articles/tsuga/tsuga-chinensis/"
+   ],
+   "photographs": [],
+   "notes": "Broad irregular layered crown with pendent outer branches. Individual mature photograph inspection outstanding.",
+   "visualScale": "Effective crown-scale foliage shoot proxy except terminal fronds; artistic ranges, not measured distributions."
+  }
+ },
+ {
+  "id": "abies-delavayi",
+  "species": [
+   {
+    "scientificName": "Abies delavayi",
+    "commonNames": [
+     "Delavay fir"
+    ]
+   }
+  ],
+  "skeleton": {
+   "family": "excurrent",
+   "ranges": {
+    "heightMeters": [
+     20,
+     38
+    ],
+    "diameterMeters": [
+     0.55,
+     1.25
+    ],
+    "spreadFactor": [
+     0.26,
+     0.44
+    ],
+    "crownStart": [
+     0.19,
+     0.37
+    ],
+    "branchCount": [
+     18,
+     25
+    ],
+    "branchInclinationDegrees": [
+     3,
+     18
+    ],
+    "baseFlare": [
+     0.05,
+     0.25
+    ],
+    "trunkCurvature": [
+     0.005,
+     0.045
+    ],
+    "trunkInclinationDegrees": [
+     0,
+     3
+    ],
+    "branchCurvature": [
+     0.05,
+     0.17
+    ],
+    "trunkTaper": [
+     0.78,
+     0.91
+    ],
+    "branchTaper": [
+     0.74,
+     0.88
+    ],
+    "branchAsymmetry": [
+     0.13,
+     0.31
+    ],
+    "sizeVariation": [
+     0,
+     0
+    ]
+   }
+  },
+  "foliage": {
+   "family": "needle-sprays",
+   "ranges": {
+    "coverage": [
+     1,
+     1
+    ],
+    "growth": [
+     1,
+     1
+    ],
+    "distribution": [
+     0.73,
+     0.92
+    ],
+    "sizeVariation": [
+     0.12,
+     0.24
+    ],
+    "angularVariation": [
+     0.14,
+     0.29
+    ],
+    "lengthMeters": [
+     0.85,
+     1.5
+    ],
+    "widthMeters": [
+     0.08,
+     0.15
+    ],
+    "clusterMeters": [
+     1.2,
+     2.2
+    ],
+    "density": [
+     13,
+     19
+    ],
+    "leafletCount": [
+     8,
+     13
+    ],
+    "droop": [
+     8,
+     22
+    ],
+    "orientation": [
+     7,
+     18
+    ],
+    "curvature": [
+     0.08,
+     0.22
+    ]
+   }
+  },
+  "bark": {
+   "family": "grey-fibrous",
+   "ranges": {
+    "variation": [
+     0.08,
+     0.17
+    ],
+    "maturity": [
+     0.85,
+     1
+    ]
+   }
+  },
+  "material": {
+   "family": "dark-needles",
+   "ranges": {
+    "variation": [
+     0.08,
+     0.17
+    ]
+   }
+  },
+  "research": {
+   "status": "provisional-description-calibration",
+   "botanical": [
+    "https://www.treesandshrubsonline.org/articles/abies/abies-delavayi/"
+   ],
+   "photographs": [],
+   "notes": "High montane fir with dark needle upper surface and pale underside. Individual mature photograph inspection outstanding.",
+   "visualScale": "Effective crown-scale foliage shoot proxy except terminal fronds; artistic ranges, not measured distributions."
+  }
+ },
+ {
+  "id": "abies-mariesii",
+  "species": [
+   {
+    "scientificName": "Abies mariesii",
+    "commonNames": [
+     "Maries' fir"
+    ]
+   }
+  ],
+  "skeleton": {
+   "family": "tiered",
+   "ranges": {
+    "heightMeters": [
+     12,
+     26
+    ],
+    "diameterMeters": [
+     0.35,
+     0.9
+    ],
+    "spreadFactor": [
+     0.48,
+     0.72
+    ],
+    "crownStart": [
+     0.12,
+     0.29
+    ],
+    "branchCount": [
+     16,
+     23
+    ],
+    "branchInclinationDegrees": [
+     -8,
+     10
+    ],
+    "baseFlare": [
+     0.05,
+     0.25
+    ],
+    "trunkCurvature": [
+     0.005,
+     0.045
+    ],
+    "trunkInclinationDegrees": [
+     0,
+     3
+    ],
+    "branchCurvature": [
+     0.05,
+     0.17
+    ],
+    "trunkTaper": [
+     0.63,
+     0.82
+    ],
+    "branchTaper": [
+     0.74,
+     0.88
+    ],
+    "branchAsymmetry": [
+     0.13,
+     0.31
+    ],
+    "sizeVariation": [
+     0,
+     0
+    ]
+   }
+  },
+  "foliage": {
+   "family": "needle-sprays",
+   "ranges": {
+    "coverage": [
+     1,
+     1
+    ],
+    "growth": [
+     1,
+     1
+    ],
+    "distribution": [
+     0.73,
+     0.92
+    ],
+    "sizeVariation": [
+     0.12,
+     0.24
+    ],
+    "angularVariation": [
+     0.14,
+     0.29
+    ],
+    "lengthMeters": [
+     0.8,
+     1.35
+    ],
+    "widthMeters": [
+     0.08,
+     0.15
+    ],
+    "clusterMeters": [
+     1.1,
+     1.8
+    ],
+    "density": [
+     13,
+     18
+    ],
+    "leafletCount": [
+     8,
+     13
+    ],
+    "droop": [
+     8,
+     22
+    ],
+    "orientation": [
+     7,
+     18
+    ],
+    "curvature": [
+     0.08,
+     0.22
+    ]
+   }
+  },
+  "bark": {
+   "family": "smooth-grey",
+   "ranges": {
+    "variation": [
+     0.08,
+     0.17
+    ],
+    "maturity": [
+     0.85,
+     1
+    ]
+   }
+  },
+  "material": {
+   "family": "dark-needles",
+   "ranges": {
+    "variation": [
+     0.08,
+     0.17
+    ]
+   }
+  },
+  "research": {
+   "status": "provisional-description-calibration",
+   "botanical": [
+    "https://www.conifers.org/pi/Abies_mariesii.php"
+   ],
+   "photographs": [],
+   "notes": "Broad pyramidal snow-country fir with spreading, later downward-curving arms. Individual mature photograph inspection outstanding.",
+   "visualScale": "Effective crown-scale foliage shoot proxy except terminal fronds; artistic ranges, not measured distributions."
+  }
+ },
+ {
+  "id": "juniperus-tibetica",
+  "species": [
+   {
+    "scientificName": "Juniperus tibetica",
+    "commonNames": [
+     "Tibetan juniper"
+    ]
+   }
+  ],
+  "skeleton": {
+   "family": "tortuous",
+   "ranges": {
+    "heightMeters": [
+     4,
+     13
+    ],
+    "diameterMeters": [
+     0.2,
+     0.7
+    ],
+    "spreadFactor": [
+     0.68,
+     1.15
+    ],
+    "crownStart": [
+     0.16,
+     0.37
+    ],
+    "branchCount": [
+     8,
+     13
+    ],
+    "branchInclinationDegrees": [
+     24,
+     47
+    ],
+    "baseFlare": [
+     0.05,
+     0.25
+    ],
+    "trunkCurvature": [
+     0.06,
+     0.2
+    ],
+    "trunkInclinationDegrees": [
+     1,
+     8
+    ],
+    "branchCurvature": [
+     0.18,
+     0.42
+    ],
+    "trunkTaper": [
+     0.63,
+     0.82
+    ],
+    "branchTaper": [
+     0.74,
+     0.88
+    ],
+    "branchAsymmetry": [
+     0.32,
+     0.56
+    ],
+    "sizeVariation": [
+     0,
+     0
+    ]
+   }
+  },
+  "foliage": {
+   "family": "scale-sprays",
+   "ranges": {
+    "coverage": [
+     1,
+     1
+    ],
+    "growth": [
+     1,
+     1
+    ],
+    "distribution": [
+     0.73,
+     0.92
+    ],
+    "sizeVariation": [
+     0.12,
+     0.24
+    ],
+    "angularVariation": [
+     0.14,
+     0.29
+    ],
+    "lengthMeters": [
+     0.6,
+     1.1
+    ],
+    "widthMeters": [
+     0.2,
+     0.4
+    ],
+    "clusterMeters": [
+     0.7,
+     1.4
+    ],
+    "density": [
+     9,
+     14
+    ],
+    "leafletCount": [
+     8,
+     13
+    ],
+    "droop": [
+     8,
+     22
+    ],
+    "orientation": [
+     7,
+     18
+    ],
+    "curvature": [
+     0.08,
+     0.22
+    ]
+   }
+  },
+  "bark": {
+   "family": "reddish-fibrous",
+   "ranges": {
+    "variation": [
+     0.08,
+     0.17
+    ],
+    "maturity": [
+     0.85,
+     1
+    ]
+   }
+  },
+  "material": {
+   "family": "scale-foliage",
+   "ranges": {
+    "variation": [
+     0.08,
+     0.17
+    ]
+   }
+  },
+  "research": {
+   "status": "provisional-description-calibration",
+   "botanical": [
+    "https://conifers.org/~conifers/cu/Juniperus_tibetica.php"
+   ],
+   "photographs": [],
+   "notes": "High-altitude irregular tree with exfoliating bark and compact scale foliage. Individual mature photograph inspection outstanding.",
+   "visualScale": "Effective crown-scale foliage shoot proxy except terminal fronds; artistic ranges, not measured distributions."
+  }
+ },
+ {
+  "id": "pinus-parviflora",
+  "species": [
+   {
+    "scientificName": "Pinus parviflora",
+    "commonNames": [
+     "Japanese white pine"
+    ]
+   }
+  ],
+  "skeleton": {
+   "family": "umbrella",
+   "ranges": {
+    "heightMeters": [
+     9,
+     22
+    ],
+    "diameterMeters": [
+     0.3,
+     0.85
+    ],
+    "spreadFactor": [
+     0.64,
+     1.02
+    ],
+    "crownStart": [
+     0.31,
+     0.52
+    ],
+    "branchCount": [
+     10,
+     16
+    ],
+    "branchInclinationDegrees": [
+     12,
+     32
+    ],
+    "baseFlare": [
+     0.05,
+     0.25
+    ],
+    "trunkCurvature": [
+     0.06,
+     0.2
+    ],
+    "trunkInclinationDegrees": [
+     1,
+     8
+    ],
+    "branchCurvature": [
+     0.18,
+     0.42
+    ],
+    "trunkTaper": [
+     0.63,
+     0.82
+    ],
+    "branchTaper": [
+     0.74,
+     0.88
+    ],
+    "branchAsymmetry": [
+     0.32,
+     0.56
+    ],
+    "sizeVariation": [
+     0,
+     0
+    ]
+   }
+  },
+  "foliage": {
+   "family": "needle-clusters",
+   "ranges": {
+    "coverage": [
+     1,
+     1
+    ],
+    "growth": [
+     1,
+     1
+    ],
+    "distribution": [
+     0.73,
+     0.92
+    ],
+    "sizeVariation": [
+     0.12,
+     0.24
+    ],
+    "angularVariation": [
+     0.14,
+     0.29
+    ],
+    "lengthMeters": [
+     0.65,
+     1.2
+    ],
+    "widthMeters": [
+     0.07,
+     0.14
+    ],
+    "clusterMeters": [
+     0.9,
+     1.7
+    ],
+    "density": [
+     10,
+     16
+    ],
+    "leafletCount": [
+     8,
+     13
+    ],
+    "droop": [
+     8,
+     22
+    ],
+    "orientation": [
+     7,
+     18
+    ],
+    "curvature": [
+     0.08,
+     0.22
+    ]
+   }
+  },
+  "bark": {
+   "family": "fine-scaly",
+   "ranges": {
+    "variation": [
+     0.08,
+     0.17
+    ],
+    "maturity": [
+     0.85,
+     1
+    ]
+   }
+  },
+  "material": {
+   "family": "blue-needles",
+   "ranges": {
+    "variation": [
+     0.08,
+     0.17
+    ]
+   }
+  },
+  "research": {
+   "status": "provisional-description-calibration",
+   "botanical": [
+    "https://www.conifers.org/pi/Pinus_parviflora.php"
+   ],
+   "photographs": [],
+   "notes": "Short stiff blue-green five-needle tufts and irregular flattened mature crown. Individual mature photograph inspection outstanding.",
+   "visualScale": "Effective crown-scale foliage shoot proxy except terminal fronds; artistic ranges, not measured distributions."
+  }
+ },
+ {
+  "id": "platycladus-orientalis",
+  "species": [
+   {
+    "scientificName": "Platycladus orientalis",
+    "commonNames": [
+     "Oriental arborvitae"
+    ]
+   }
+  ],
+  "skeleton": {
+   "family": "columnar",
+   "ranges": {
+    "heightMeters": [
+     6,
+     16
+    ],
+    "diameterMeters": [
+     0.22,
+     0.65
+    ],
+    "spreadFactor": [
+     0.27,
+     0.46
+    ],
+    "crownStart": [
+     0.13,
+     0.36
+    ],
+    "branchCount": [
+     12,
+     19
+    ],
+    "branchInclinationDegrees": [
+     30,
+     55
+    ],
+    "baseFlare": [
+     0.05,
+     0.25
+    ],
+    "trunkCurvature": [
+     0.005,
+     0.045
+    ],
+    "trunkInclinationDegrees": [
+     0,
+     3
+    ],
+    "branchCurvature": [
+     0.05,
+     0.17
+    ],
+    "trunkTaper": [
+     0.63,
+     0.82
+    ],
+    "branchTaper": [
+     0.74,
+     0.88
+    ],
+    "branchAsymmetry": [
+     0.13,
+     0.31
+    ],
+    "sizeVariation": [
+     0,
+     0
+    ]
+   }
+  },
+  "foliage": {
+   "family": "scale-sprays",
+   "ranges": {
+    "coverage": [
+     1,
+     1
+    ],
+    "growth": [
+     1,
+     1
+    ],
+    "distribution": [
+     0.73,
+     0.92
+    ],
+    "sizeVariation": [
+     0.12,
+     0.24
+    ],
+    "angularVariation": [
+     0.14,
+     0.29
+    ],
+    "lengthMeters": [
+     0.55,
+     1
+    ],
+    "widthMeters": [
+     0.26,
+     0.48
+    ],
+    "clusterMeters": [
+     0.7,
+     1.4
+    ],
+    "density": [
+     10,
+     15
+    ],
+    "leafletCount": [
+     8,
+     13
+    ],
+    "droop": [
+     8,
+     22
+    ],
+    "orientation": [
+     7,
+     18
+    ],
+    "curvature": [
+     0.08,
+     0.22
+    ]
+   }
+  },
+  "bark": {
+   "family": "reddish-fibrous",
+   "ranges": {
+    "variation": [
+     0.08,
+     0.17
+    ],
+    "maturity": [
+     0.85,
+     1
+    ]
+   }
+  },
+  "material": {
+   "family": "scale-foliage",
+   "ranges": {
+    "variation": [
+     0.08,
+     0.17
+    ]
+   }
+  },
+  "research": {
+   "status": "provisional-description-calibration",
+   "botanical": [
+    "https://www.treesandshrubsonline.org/articles/platycladus/platycladus-orientalis/"
+   ],
+   "photographs": [],
+   "notes": "Ascending flattened fans on narrow ovoid crown; native range obscured by cultivation. Individual mature photograph inspection outstanding.",
+   "visualScale": "Effective crown-scale foliage shoot proxy except terminal fronds; artistic ranges, not measured distributions."
+  }
+ },
+ {
+  "id": "betula-platyphylla",
+  "species": [
+   {
+    "scientificName": "Betula platyphylla",
+    "commonNames": [
+     "Asian white birch"
+    ]
+   }
+  ],
+  "skeleton": {
+   "family": "decurrent",
+   "ranges": {
+    "heightMeters": [
+     13,
+     24
+    ],
+    "diameterMeters": [
+     0.23,
+     0.6
+    ],
+    "spreadFactor": [
+     0.48,
+     0.76
+    ],
+    "crownStart": [
+     0.39,
+     0.58
+    ],
+    "branchCount": [
+     10,
+     16
+    ],
+    "branchInclinationDegrees": [
+     25,
+     43
+    ],
+    "baseFlare": [
+     0.05,
+     0.25
+    ],
+    "trunkCurvature": [
+     0.005,
+     0.045
+    ],
+    "trunkInclinationDegrees": [
+     0,
+     3
+    ],
+    "branchCurvature": [
+     0.05,
+     0.17
+    ],
+    "trunkTaper": [
+     0.63,
+     0.82
+    ],
+    "branchTaper": [
+     0.74,
+     0.88
+    ],
+    "branchAsymmetry": [
+     0.13,
+     0.31
+    ],
+    "sizeVariation": [
+     0,
+     0
+    ]
+   }
+  },
+  "foliage": {
+   "family": "simple-broadleaf",
+   "ranges": {
+    "coverage": [
+     1,
+     1
+    ],
+    "growth": [
+     1,
+     1
+    ],
+    "distribution": [
+     0.73,
+     0.92
+    ],
+    "sizeVariation": [
+     0.12,
+     0.24
+    ],
+    "angularVariation": [
+     0.14,
+     0.29
+    ],
+    "lengthMeters": [
+     0.7,
+     1.25
+    ],
+    "widthMeters": [
+     0.46,
+     0.82
+    ],
+    "clusterMeters": [
+     1,
+     1.7
+    ],
+    "density": [
+     10,
+     16
+    ],
+    "leafletCount": [
+     6,
+     9
+    ],
+    "droop": [
+     8,
+     22
+    ],
+    "orientation": [
+     7,
+     18
+    ],
+    "curvature": [
+     0.08,
+     0.22
+    ]
+   }
+  },
+  "bark": {
+   "family": "white-papery",
+   "ranges": {
+    "variation": [
+     0.08,
+     0.17
+    ],
+    "maturity": [
+     0.85,
+     1
+    ]
+   }
+  },
+  "material": {
+   "family": "temperate-deciduous",
+   "ranges": {
+    "variation": [
+     0.08,
+     0.17
+    ]
+   }
+  },
+  "research": {
+   "status": "provisional-description-calibration",
+   "botanical": [
+    "https://www.treesandshrubsonline.org/articles/betula/betula-platyphylla/"
+   ],
+   "photographs": [],
+   "notes": "Very white stem extending almost to base; finer relatively upright crown than mountain birch. Individual mature photograph inspection outstanding.",
+   "visualScale": "Effective crown-scale foliage shoot proxy except terminal fronds; artistic ranges, not measured distributions."
+  }
+ },
+ {
+  "id": "fraxinus-mandshurica",
+  "species": [
+   {
+    "scientificName": "Fraxinus mandshurica",
+    "commonNames": [
+     "Manchurian ash"
+    ]
+   }
+  ],
+  "skeleton": {
+   "family": "decurrent",
+   "ranges": {
+    "heightMeters": [
+     18,
+     30
+    ],
+    "diameterMeters": [
+     0.45,
+     1
+    ],
+    "spreadFactor": [
+     0.57,
+     0.85
+    ],
+    "crownStart": [
+     0.35,
+     0.56
+    ],
+    "branchCount": [
+     10,
+     16
+    ],
+    "branchInclinationDegrees": [
+     24,
+     42
+    ],
+    "baseFlare": [
+     0.05,
+     0.25
+    ],
+    "trunkCurvature": [
+     0.005,
+     0.045
+    ],
+    "trunkInclinationDegrees": [
+     0,
+     3
+    ],
+    "branchCurvature": [
+     0.05,
+     0.17
+    ],
+    "trunkTaper": [
+     0.63,
+     0.82
+    ],
+    "branchTaper": [
+     0.74,
+     0.88
+    ],
+    "branchAsymmetry": [
+     0.13,
+     0.31
+    ],
+    "sizeVariation": [
+     0,
+     0
+    ]
+   }
+  },
+  "foliage": {
+   "family": "pinnate-compound",
+   "ranges": {
+    "coverage": [
+     1,
+     1
+    ],
+    "growth": [
+     1,
+     1
+    ],
+    "distribution": [
+     0.73,
+     0.92
+    ],
+    "sizeVariation": [
+     0.12,
+     0.24
+    ],
+    "angularVariation": [
+     0.14,
+     0.29
+    ],
+    "lengthMeters": [
+     1.2,
+     2.1
+    ],
+    "widthMeters": [
+     0.58,
+     1.05
+    ],
+    "clusterMeters": [
+     1.4,
+     2.3
+    ],
+    "density": [
+     8,
+     12
+    ],
+    "leafletCount": [
+     6,
+     10
+    ],
+    "droop": [
+     8,
+     22
+    ],
+    "orientation": [
+     7,
+     18
+    ],
+    "curvature": [
+     0.08,
+     0.22
+    ]
+   }
+  },
+  "bark": {
+   "family": "interlocking-ridges",
+   "ranges": {
+    "variation": [
+     0.08,
+     0.17
+    ],
+    "maturity": [
+     0.85,
+     1
+    ]
+   }
+  },
+  "material": {
+   "family": "temperate-deciduous",
+   "ranges": {
+    "variation": [
+     0.08,
+     0.17
+    ]
+   }
+  },
+  "research": {
+   "status": "provisional-description-calibration",
+   "botanical": [
+    "https://www.treesandshrubsonline.org/articles/fraxinus/fraxinus-mandshurica/"
+   ],
+   "photographs": [],
+   "notes": "Tall straight bole and compound pinnate leaves, airy oval canopy. Individual mature photograph inspection outstanding.",
+   "visualScale": "Effective crown-scale foliage shoot proxy except terminal fronds; artistic ranges, not measured distributions."
+  }
+ },
+ {
+  "id": "tilia-amurensis",
+  "species": [
+   {
+    "scientificName": "Tilia amurensis",
+    "commonNames": [
+     "Amur linden"
+    ]
+   }
+  ],
+  "skeleton": {
+   "family": "decurrent",
+   "ranges": {
+    "heightMeters": [
+     13,
+     24
+    ],
+    "diameterMeters": [
+     0.35,
+     0.8
+    ],
+    "spreadFactor": [
+     0.72,
+     1.06
+    ],
+    "crownStart": [
+     0.28,
+     0.49
+    ],
+    "branchCount": [
+     10,
+     17
+    ],
+    "branchInclinationDegrees": [
+     25,
+     46
+    ],
+    "baseFlare": [
+     0.05,
+     0.25
+    ],
+    "trunkCurvature": [
+     0.005,
+     0.045
+    ],
+    "trunkInclinationDegrees": [
+     0,
+     3
+    ],
+    "branchCurvature": [
+     0.05,
+     0.17
+    ],
+    "trunkTaper": [
+     0.63,
+     0.82
+    ],
+    "branchTaper": [
+     0.74,
+     0.88
+    ],
+    "branchAsymmetry": [
+     0.13,
+     0.31
+    ],
+    "sizeVariation": [
+     0,
+     0
+    ]
+   }
+  },
+  "foliage": {
+   "family": "simple-broadleaf",
+   "ranges": {
+    "coverage": [
+     1,
+     1
+    ],
+    "growth": [
+     1,
+     1
+    ],
+    "distribution": [
+     0.73,
+     0.92
+    ],
+    "sizeVariation": [
+     0.12,
+     0.24
+    ],
+    "angularVariation": [
+     0.14,
+     0.29
+    ],
+    "lengthMeters": [
+     0.9,
+     1.65
+    ],
+    "widthMeters": [
+     0.68,
+     1.15
+    ],
+    "clusterMeters": [
+     1.2,
+     2.1
+    ],
+    "density": [
+     12,
+     18
+    ],
+    "leafletCount": [
+     6,
+     9
+    ],
+    "droop": [
+     8,
+     22
+    ],
+    "orientation": [
+     7,
+     18
+    ],
+    "curvature": [
+     0.08,
+     0.22
+    ]
+   }
+  },
+  "bark": {
+   "family": "fine-vertical-fissures",
+   "ranges": {
+    "variation": [
+     0.08,
+     0.17
+    ],
+    "maturity": [
+     0.85,
+     1
+    ]
+   }
+  },
+  "material": {
+   "family": "temperate-deciduous",
+   "ranges": {
+    "variation": [
+     0.08,
+     0.17
+    ]
+   }
+  },
+  "research": {
+   "status": "provisional-description-calibration",
+   "botanical": [
+    "https://www.treesandshrubsonline.org/articles/tilia/tilia-amurensis/"
+   ],
+   "photographs": [],
+   "notes": "Rounded dense crown and broad heart-shaped leaves, blade shape proxy. Individual mature photograph inspection outstanding.",
+   "visualScale": "Effective crown-scale foliage shoot proxy except terminal fronds; artistic ranges, not measured distributions."
+  }
+ },
+ {
+  "id": "phellodendron-amurense",
+  "species": [
+   {
+    "scientificName": "Phellodendron amurense",
+    "commonNames": [
+     "Amur cork tree"
+    ]
+   }
+  ],
+  "skeleton": {
+   "family": "decurrent",
+   "ranges": {
+    "heightMeters": [
+     10,
+     20
+    ],
+    "diameterMeters": [
+     0.35,
+     0.8
+    ],
+    "spreadFactor": [
+     0.85,
+     1.25
+    ],
+    "crownStart": [
+     0.23,
+     0.42
+    ],
+    "branchCount": [
+     9,
+     14
+    ],
+    "branchInclinationDegrees": [
+     18,
+     37
+    ],
+    "baseFlare": [
+     0.05,
+     0.25
+    ],
+    "trunkCurvature": [
+     0.005,
+     0.045
+    ],
+    "trunkInclinationDegrees": [
+     0,
+     3
+    ],
+    "branchCurvature": [
+     0.05,
+     0.17
+    ],
+    "trunkTaper": [
+     0.63,
+     0.82
+    ],
+    "branchTaper": [
+     0.74,
+     0.88
+    ],
+    "branchAsymmetry": [
+     0.13,
+     0.31
+    ],
+    "sizeVariation": [
+     0,
+     0
+    ]
+   }
+  },
+  "foliage": {
+   "family": "pinnate-compound",
+   "ranges": {
+    "coverage": [
+     1,
+     1
+    ],
+    "growth": [
+     1,
+     1
+    ],
+    "distribution": [
+     0.73,
+     0.92
+    ],
+    "sizeVariation": [
+     0.12,
+     0.24
+    ],
+    "angularVariation": [
+     0.14,
+     0.29
+    ],
+    "lengthMeters": [
+     1.1,
+     1.9
+    ],
+    "widthMeters": [
+     0.65,
+     1.15
+    ],
+    "clusterMeters": [
+     1.3,
+     2.1
+    ],
+    "density": [
+     8,
+     12
+    ],
+    "leafletCount": [
+     6,
+     10
+    ],
+    "droop": [
+     8,
+     22
+    ],
+    "orientation": [
+     7,
+     18
+    ],
+    "curvature": [
+     0.08,
+     0.22
+    ]
+   }
+  },
+  "bark": {
+   "family": "thick-corky",
+   "ranges": {
+    "variation": [
+     0.08,
+     0.17
+    ],
+    "maturity": [
+     0.85,
+     1
+    ]
+   }
+  },
+  "material": {
+   "family": "temperate-deciduous",
+   "ranges": {
+    "variation": [
+     0.08,
+     0.17
+    ]
+   }
+  },
+  "research": {
+   "status": "provisional-description-calibration",
+   "botanical": [
+    "https://www.treesandshrubsonline.org/articles/phellodendron/phellodendron-amurense/"
+   ],
+   "photographs": [],
+   "notes": "Broad spreading crown, opposite pinnate leaves, conspicuous corky bark. Individual mature photograph inspection outstanding.",
+   "visualScale": "Effective crown-scale foliage shoot proxy except terminal fronds; artistic ranges, not measured distributions."
+  }
+ },
+ {
+  "id": "quercus-variabilis",
+  "species": [
+   {
+    "scientificName": "Quercus variabilis",
+    "commonNames": [
+     "Chinese cork oak"
+    ]
+   }
+  ],
+  "skeleton": {
+   "family": "decurrent",
+   "ranges": {
+    "heightMeters": [
+     13,
+     24
+    ],
+    "diameterMeters": [
+     0.45,
+     1.05
+    ],
+    "spreadFactor": [
+     0.67,
+     1.02
+    ],
+    "crownStart": [
+     0.28,
+     0.49
+    ],
+    "branchCount": [
+     10,
+     16
+    ],
+    "branchInclinationDegrees": [
+     24,
+     44
+    ],
+    "baseFlare": [
+     0.05,
+     0.25
+    ],
+    "trunkCurvature": [
+     0.005,
+     0.045
+    ],
+    "trunkInclinationDegrees": [
+     0,
+     3
+    ],
+    "branchCurvature": [
+     0.05,
+     0.17
+    ],
+    "trunkTaper": [
+     0.63,
+     0.82
+    ],
+    "branchTaper": [
+     0.74,
+     0.88
+    ],
+    "branchAsymmetry": [
+     0.13,
+     0.31
+    ],
+    "sizeVariation": [
+     0,
+     0
+    ]
+   }
+  },
+  "foliage": {
+   "family": "narrow-lanceolate",
+   "ranges": {
+    "coverage": [
+     1,
+     1
+    ],
+    "growth": [
+     1,
+     1
+    ],
+    "distribution": [
+     0.73,
+     0.92
+    ],
+    "sizeVariation": [
+     0.12,
+     0.24
+    ],
+    "angularVariation": [
+     0.14,
+     0.29
+    ],
+    "lengthMeters": [
+     1.05,
+     1.85
+    ],
+    "widthMeters": [
+     0.3,
+     0.54
+    ],
+    "clusterMeters": [
+     1.4,
+     2.3
+    ],
+    "density": [
+     12,
+     17
+    ],
+    "leafletCount": [
+     6,
+     9
+    ],
+    "droop": [
+     8,
+     22
+    ],
+    "orientation": [
+     7,
+     18
+    ],
+    "curvature": [
+     0.08,
+     0.22
+    ]
+   }
+  },
+  "bark": {
+   "family": "thick-corky",
+   "ranges": {
+    "variation": [
+     0.08,
+     0.17
+    ],
+    "maturity": [
+     0.85,
+     1
+    ]
+   }
+  },
+  "material": {
+   "family": "temperate-deciduous",
+   "ranges": {
+    "variation": [
+     0.08,
+     0.17
+    ]
+   }
+  },
+  "research": {
+   "status": "provisional-photo-and-description-calibration",
+   "botanical": [
+    "https://www.treesandshrubsonline.org/articles/quercus/quercus-variabilis/"
+   ],
+   "photographs": [
+    "https://www.cn3x.com.cn/article/202112/28/c282439.html"
+   ],
+   "notes": "Thick ridged cork bark and long sawtooth foliage; mature trunk and crown photos. Thumbnail inspected; full specimen survey outstanding.",
+   "visualScale": "Effective crown-scale foliage shoot proxy except terminal fronds; artistic ranges, not measured distributions."
+  }
+ },
+ {
+  "id": "quercus-serrata",
+  "species": [
+   {
+    "scientificName": "Quercus serrata",
+    "commonNames": [
+     "Konara oak"
+    ]
+   }
+  ],
+  "skeleton": {
+   "family": "decurrent",
+   "ranges": {
+    "heightMeters": [
+     11,
+     22
+    ],
+    "diameterMeters": [
+     0.32,
+     0.75
+    ],
+    "spreadFactor": [
+     0.72,
+     1.05
+    ],
+    "crownStart": [
+     0.27,
+     0.48
+    ],
+    "branchCount": [
+     10,
+     16
+    ],
+    "branchInclinationDegrees": [
+     24,
+     45
+    ],
+    "baseFlare": [
+     0.05,
+     0.25
+    ],
+    "trunkCurvature": [
+     0.005,
+     0.045
+    ],
+    "trunkInclinationDegrees": [
+     0,
+     3
+    ],
+    "branchCurvature": [
+     0.05,
+     0.17
+    ],
+    "trunkTaper": [
+     0.63,
+     0.82
+    ],
+    "branchTaper": [
+     0.74,
+     0.88
+    ],
+    "branchAsymmetry": [
+     0.13,
+     0.31
+    ],
+    "sizeVariation": [
+     0,
+     0
+    ]
+   }
+  },
+  "foliage": {
+   "family": "simple-broadleaf",
+   "ranges": {
+    "coverage": [
+     1,
+     1
+    ],
+    "growth": [
+     1,
+     1
+    ],
+    "distribution": [
+     0.73,
+     0.92
+    ],
+    "sizeVariation": [
+     0.12,
+     0.24
+    ],
+    "angularVariation": [
+     0.14,
+     0.29
+    ],
+    "lengthMeters": [
+     0.85,
+     1.5
+    ],
+    "widthMeters": [
+     0.45,
+     0.78
+    ],
+    "clusterMeters": [
+     1.2,
+     2
+    ],
+    "density": [
+     11,
+     17
+    ],
+    "leafletCount": [
+     6,
+     9
+    ],
+    "droop": [
+     8,
+     22
+    ],
+    "orientation": [
+     7,
+     18
+    ],
+    "curvature": [
+     0.08,
+     0.22
+    ]
+   }
+  },
+  "bark": {
+   "family": "fine-vertical-fissures",
+   "ranges": {
+    "variation": [
+     0.08,
+     0.17
+    ],
+    "maturity": [
+     0.85,
+     1
+    ]
+   }
+  },
+  "material": {
+   "family": "temperate-deciduous",
+   "ranges": {
+    "variation": [
+     0.08,
+     0.17
+    ]
+   }
+  },
+  "research": {
+   "status": "provisional-description-calibration",
+   "botanical": [
+    "https://www.worldfloraonline.org/taxon/wfo-0000293164"
+   ],
+   "photographs": [],
+   "notes": "Oval toothed blades and broad crown; finer bark than sawtooth oak. Individual mature photograph inspection outstanding.",
+   "visualScale": "Effective crown-scale foliage shoot proxy except terminal fronds; artistic ranges, not measured distributions."
+  }
+ },
+ {
+  "id": "quercus-glauca",
+  "species": [
+   {
+    "scientificName": "Quercus glauca",
+    "commonNames": [
+     "Ring-cupped oak"
+    ]
+   }
+  ],
+  "skeleton": {
+   "family": "decurrent",
+   "ranges": {
+    "heightMeters": [
+     10,
+     20
+    ],
+    "diameterMeters": [
+     0.3,
+     0.8
+    ],
+    "spreadFactor": [
+     0.66,
+     1
+    ],
+    "crownStart": [
+     0.24,
+     0.44
+    ],
+    "branchCount": [
+     10,
+     17
+    ],
+    "branchInclinationDegrees": [
+     26,
+     45
+    ],
+    "baseFlare": [
+     0.05,
+     0.25
+    ],
+    "trunkCurvature": [
+     0.005,
+     0.045
+    ],
+    "trunkInclinationDegrees": [
+     0,
+     3
+    ],
+    "branchCurvature": [
+     0.05,
+     0.17
+    ],
+    "trunkTaper": [
+     0.63,
+     0.82
+    ],
+    "branchTaper": [
+     0.74,
+     0.88
+    ],
+    "branchAsymmetry": [
+     0.13,
+     0.31
+    ],
+    "sizeVariation": [
+     0,
+     0
+    ]
+   }
+  },
+  "foliage": {
+   "family": "leathery-broadleaf",
+   "ranges": {
+    "coverage": [
+     1,
+     1
+    ],
+    "growth": [
+     1,
+     1
+    ],
+    "distribution": [
+     0.73,
+     0.92
+    ],
+    "sizeVariation": [
+     0.12,
+     0.24
+    ],
+    "angularVariation": [
+     0.14,
+     0.29
+    ],
+    "lengthMeters": [
+     0.85,
+     1.5
+    ],
+    "widthMeters": [
+     0.46,
+     0.82
+    ],
+    "clusterMeters": [
+     1.15,
+     2
+    ],
+    "density": [
+     13,
+     19
+    ],
+    "leafletCount": [
+     6,
+     9
+    ],
+    "droop": [
+     8,
+     22
+    ],
+    "orientation": [
+     7,
+     18
+    ],
+    "curvature": [
+     0.08,
+     0.22
+    ]
+   }
+  },
+  "bark": {
+   "family": "smooth-grey",
+   "ranges": {
+    "variation": [
+     0.08,
+     0.17
+    ],
+    "maturity": [
+     0.85,
+     1
+    ]
+   }
+  },
+  "material": {
+   "family": "sclerophyll",
+   "ranges": {
+    "variation": [
+     0.08,
+     0.17
+    ]
+   }
+  },
+  "research": {
+   "status": "provisional-description-calibration",
+   "botanical": [
+    "https://www.treesandshrubsonline.org/articles/quercus/quercus-glauca/"
+   ],
+   "photographs": [],
+   "notes": "Evergreen pointed leaves, dark dense canopy; pale undersides unmodelled. Individual mature photograph inspection outstanding.",
+   "visualScale": "Effective crown-scale foliage shoot proxy except terminal fronds; artistic ranges, not measured distributions."
+  }
+ },
+ {
+  "id": "acer-palmatum",
+  "species": [
+   {
+    "scientificName": "Acer palmatum",
+    "commonNames": [
+     "Japanese maple"
+    ]
+   }
+  ],
+  "skeleton": {
+   "family": "tortuous",
+   "ranges": {
+    "heightMeters": [
+     5,
+     11
+    ],
+    "diameterMeters": [
+     0.12,
+     0.42
+    ],
+    "spreadFactor": [
+     0.85,
+     1.35
+    ],
+    "crownStart": [
+     0.22,
+     0.4
+    ],
+    "branchCount": [
+     8,
+     13
+    ],
+    "branchInclinationDegrees": [
+     20,
+     44
+    ],
+    "baseFlare": [
+     0.05,
+     0.25
+    ],
+    "trunkCurvature": [
+     0.06,
+     0.2
+    ],
+    "trunkInclinationDegrees": [
+     1,
+     8
+    ],
+    "branchCurvature": [
+     0.18,
+     0.42
+    ],
+    "trunkTaper": [
+     0.63,
+     0.82
+    ],
+    "branchTaper": [
+     0.74,
+     0.88
+    ],
+    "branchAsymmetry": [
+     0.32,
+     0.56
+    ],
+    "sizeVariation": [
+     0,
+     0
+    ]
+   }
+  },
+  "foliage": {
+   "family": "lobed-broadleaf",
+   "ranges": {
+    "coverage": [
+     1,
+     1
+    ],
+    "growth": [
+     1,
+     1
+    ],
+    "distribution": [
+     0.73,
+     0.92
+    ],
+    "sizeVariation": [
+     0.12,
+     0.24
+    ],
+    "angularVariation": [
+     0.14,
+     0.29
+    ],
+    "lengthMeters": [
+     0.55,
+     1.05
+    ],
+    "widthMeters": [
+     0.48,
+     0.91
+    ],
+    "clusterMeters": [
+     0.75,
+     1.4
+    ],
+    "density": [
+     10,
+     16
+    ],
+    "leafletCount": [
+     6,
+     9
+    ],
+    "droop": [
+     8,
+     22
+    ],
+    "orientation": [
+     7,
+     18
+    ],
+    "curvature": [
+     0.08,
+     0.22
+    ]
+   }
+  },
+  "bark": {
+   "family": "smooth-grey",
+   "ranges": {
+    "variation": [
+     0.08,
+     0.17
+    ],
+    "maturity": [
+     0.85,
+     1
+    ]
+   }
+  },
+  "material": {
+   "family": "red-deciduous",
+   "ranges": {
+    "variation": [
+     0.08,
+     0.17
+    ]
+   }
+  },
+  "research": {
+   "status": "provisional-description-calibration",
+   "botanical": [
+    "https://www.treesandshrubsonline.org/articles/acer/acer-palmatum/"
+   ],
+   "photographs": [],
+   "notes": "Fine branching low spreading crown and deeply divided leaves; lobe geometry approximate. Individual mature photograph inspection outstanding.",
+   "visualScale": "Effective crown-scale foliage shoot proxy except terminal fronds; artistic ranges, not measured distributions."
+  }
+ },
+ {
+  "id": "acer-pictum",
+  "species": [
+   {
+    "scientificName": "Acer pictum",
+    "commonNames": [
+     "Painted maple"
+    ]
+   }
+  ],
+  "skeleton": {
+   "family": "decurrent",
+   "ranges": {
+    "heightMeters": [
+     11,
+     22
+    ],
+    "diameterMeters": [
+     0.3,
+     0.75
+    ],
+    "spreadFactor": [
+     0.69,
+     1
+    ],
+    "crownStart": [
+     0.29,
+     0.48
+    ],
+    "branchCount": [
+     10,
+     16
+    ],
+    "branchInclinationDegrees": [
+     27,
+     46
+    ],
+    "baseFlare": [
+     0.05,
+     0.25
+    ],
+    "trunkCurvature": [
+     0.005,
+     0.045
+    ],
+    "trunkInclinationDegrees": [
+     0,
+     3
+    ],
+    "branchCurvature": [
+     0.05,
+     0.17
+    ],
+    "trunkTaper": [
+     0.63,
+     0.82
+    ],
+    "branchTaper": [
+     0.74,
+     0.88
+    ],
+    "branchAsymmetry": [
+     0.13,
+     0.31
+    ],
+    "sizeVariation": [
+     0,
+     0
+    ]
+   }
+  },
+  "foliage": {
+   "family": "lobed-broadleaf",
+   "ranges": {
+    "coverage": [
+     1,
+     1
+    ],
+    "growth": [
+     1,
+     1
+    ],
+    "distribution": [
+     0.73,
+     0.92
+    ],
+    "sizeVariation": [
+     0.12,
+     0.24
+    ],
+    "angularVariation": [
+     0.14,
+     0.29
+    ],
+    "lengthMeters": [
+     0.95,
+     1.65
+    ],
+    "widthMeters": [
+     0.78,
+     1.35
+    ],
+    "clusterMeters": [
+     1.25,
+     2.1
+    ],
+    "density": [
+     11,
+     16
+    ],
+    "leafletCount": [
+     6,
+     9
+    ],
+    "droop": [
+     8,
+     22
+    ],
+    "orientation": [
+     7,
+     18
+    ],
+    "curvature": [
+     0.08,
+     0.22
+    ]
+   }
+  },
+  "bark": {
+   "family": "fine-vertical-fissures",
+   "ranges": {
+    "variation": [
+     0.08,
+     0.17
+    ],
+    "maturity": [
+     0.85,
+     1
+    ]
+   }
+  },
+  "material": {
+   "family": "red-deciduous",
+   "ranges": {
+    "variation": [
+     0.08,
+     0.17
+    ]
+   }
+  },
+  "research": {
+   "status": "provisional-description-calibration",
+   "botanical": [
+    "https://www.treesandshrubsonline.org/articles/acer/acer-pictum/"
+   ],
+   "photographs": [],
+   "notes": "Larger canopy maple with broad lobed foliage; Acer mono is a synonym, not a second taxon. Individual mature photograph inspection outstanding.",
+   "visualScale": "Effective crown-scale foliage shoot proxy except terminal fronds; artistic ranges, not measured distributions."
+  }
+ },
+ {
+  "id": "styrax-japonicus",
+  "species": [
+   {
+    "scientificName": "Styrax japonicus",
+    "commonNames": [
+     "Japanese snowbell"
+    ]
+   }
+  ],
+  "skeleton": {
+   "family": "decurrent",
+   "ranges": {
+    "heightMeters": [
+     5,
+     11
+    ],
+    "diameterMeters": [
+     0.12,
+     0.35
+    ],
+    "spreadFactor": [
+     0.77,
+     1.18
+    ],
+    "crownStart": [
+     0.22,
+     0.43
+    ],
+    "branchCount": [
+     8,
+     14
+    ],
+    "branchInclinationDegrees": [
+     15,
+     36
+    ],
+    "baseFlare": [
+     0.05,
+     0.25
+    ],
+    "trunkCurvature": [
+     0.005,
+     0.045
+    ],
+    "trunkInclinationDegrees": [
+     0,
+     3
+    ],
+    "branchCurvature": [
+     0.05,
+     0.17
+    ],
+    "trunkTaper": [
+     0.63,
+     0.82
+    ],
+    "branchTaper": [
+     0.74,
+     0.88
+    ],
+    "branchAsymmetry": [
+     0.13,
+     0.31
+    ],
+    "sizeVariation": [
+     0,
+     0
+    ]
+   }
+  },
+  "foliage": {
+   "family": "simple-broadleaf",
+   "ranges": {
+    "coverage": [
+     1,
+     1
+    ],
+    "growth": [
+     1,
+     1
+    ],
+    "distribution": [
+     0.73,
+     0.92
+    ],
+    "sizeVariation": [
+     0.12,
+     0.24
+    ],
+    "angularVariation": [
+     0.14,
+     0.29
+    ],
+    "lengthMeters": [
+     0.55,
+     1.05
+    ],
+    "widthMeters": [
+     0.34,
+     0.62
+    ],
+    "clusterMeters": [
+     0.75,
+     1.35
+    ],
+    "density": [
+     10,
+     16
+    ],
+    "leafletCount": [
+     6,
+     9
+    ],
+    "droop": [
+     8,
+     22
+    ],
+    "orientation": [
+     7,
+     18
+    ],
+    "curvature": [
+     0.08,
+     0.22
+    ]
+   }
+  },
+  "bark": {
+   "family": "smooth-grey",
+   "ranges": {
+    "variation": [
+     0.08,
+     0.17
+    ],
+    "maturity": [
+     0.85,
+     1
+    ]
+   }
+  },
+  "material": {
+   "family": "temperate-deciduous",
+   "ranges": {
+    "variation": [
+     0.08,
+     0.17
+    ]
+   }
+  },
+  "research": {
+   "status": "provisional-description-calibration",
+   "botanical": [
+    "https://www.treesandshrubsonline.org/articles/styrax/styrax-japonicus/"
+   ],
+   "photographs": [],
+   "notes": "Small tree with horizontal branches and small pointed leaves; flowers not modelled. Individual mature photograph inspection outstanding.",
+   "visualScale": "Effective crown-scale foliage shoot proxy except terminal fronds; artistic ranges, not measured distributions."
+  }
+ },
+ {
+  "id": "castanopsis-chinensis",
+  "species": [
+   {
+    "scientificName": "Castanopsis chinensis",
+    "commonNames": [
+     "Chinese chinquapin"
+    ]
+   }
+  ],
+  "skeleton": {
+   "family": "decurrent",
+   "ranges": {
+    "heightMeters": [
+     12,
+     23
+    ],
+    "diameterMeters": [
+     0.35,
+     0.9
+    ],
+    "spreadFactor": [
+     0.66,
+     0.96
+    ],
+    "crownStart": [
+     0.33,
+     0.53
+    ],
+    "branchCount": [
+     12,
+     18
+    ],
+    "branchInclinationDegrees": [
+     25,
+     44
+    ],
+    "baseFlare": [
+     0.05,
+     0.25
+    ],
+    "trunkCurvature": [
+     0.005,
+     0.045
+    ],
+    "trunkInclinationDegrees": [
+     0,
+     3
+    ],
+    "branchCurvature": [
+     0.05,
+     0.17
+    ],
+    "trunkTaper": [
+     0.63,
+     0.82
+    ],
+    "branchTaper": [
+     0.74,
+     0.88
+    ],
+    "branchAsymmetry": [
+     0.13,
+     0.31
+    ],
+    "sizeVariation": [
+     0,
+     0
+    ]
+   }
+  },
+  "foliage": {
+   "family": "leathery-broadleaf",
+   "ranges": {
+    "coverage": [
+     1,
+     1
+    ],
+    "growth": [
+     1,
+     1
+    ],
+    "distribution": [
+     0.73,
+     0.92
+    ],
+    "sizeVariation": [
+     0.12,
+     0.24
+    ],
+    "angularVariation": [
+     0.14,
+     0.29
+    ],
+    "lengthMeters": [
+     1,
+     1.75
+    ],
+    "widthMeters": [
+     0.5,
+     0.87
+    ],
+    "clusterMeters": [
+     1.35,
+     2.3
+    ],
+    "density": [
+     13,
+     19
+    ],
+    "leafletCount": [
+     6,
+     9
+    ],
+    "droop": [
+     8,
+     22
+    ],
+    "orientation": [
+     7,
+     18
+    ],
+    "curvature": [
+     0.08,
+     0.22
+    ]
+   }
+  },
+  "bark": {
+   "family": "fine-vertical-fissures",
+   "ranges": {
+    "variation": [
+     0.08,
+     0.17
+    ],
+    "maturity": [
+     0.85,
+     1
+    ]
+   }
+  },
+  "material": {
+   "family": "sclerophyll",
+   "ranges": {
+    "variation": [
+     0.08,
+     0.17
+    ]
+   }
+  },
+  "research": {
+   "status": "provisional-description-calibration",
+   "botanical": [
+    "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200006231"
+   ],
+   "photographs": [],
+   "notes": "Dense upper crown of southern Chinese evergreen forest, thick pointed foliage. Individual mature photograph inspection outstanding.",
+   "visualScale": "Effective crown-scale foliage shoot proxy except terminal fronds; artistic ranges, not measured distributions."
+  }
+ },
+ {
+  "id": "schima-superba",
+  "species": [
+   {
+    "scientificName": "Schima superba",
+    "commonNames": [
+     "Schima"
+    ]
+   }
+  ],
+  "skeleton": {
+   "family": "decurrent",
+   "ranges": {
+    "heightMeters": [
+     9,
+     19
+    ],
+    "diameterMeters": [
+     0.27,
+     0.65
+    ],
+    "spreadFactor": [
+     0.6,
+     0.89
+    ],
+    "crownStart": [
+     0.29,
+     0.5
+    ],
+    "branchCount": [
+     11,
+     17
+    ],
+    "branchInclinationDegrees": [
+     26,
+     45
+    ],
+    "baseFlare": [
+     0.05,
+     0.25
+    ],
+    "trunkCurvature": [
+     0.005,
+     0.045
+    ],
+    "trunkInclinationDegrees": [
+     0,
+     3
+    ],
+    "branchCurvature": [
+     0.05,
+     0.17
+    ],
+    "trunkTaper": [
+     0.63,
+     0.82
+    ],
+    "branchTaper": [
+     0.74,
+     0.88
+    ],
+    "branchAsymmetry": [
+     0.13,
+     0.31
+    ],
+    "sizeVariation": [
+     0,
+     0
+    ]
+   }
+  },
+  "foliage": {
+   "family": "leathery-broadleaf",
+   "ranges": {
+    "coverage": [
+     1,
+     1
+    ],
+    "growth": [
+     1,
+     1
+    ],
+    "distribution": [
+     0.73,
+     0.92
+    ],
+    "sizeVariation": [
+     0.12,
+     0.24
+    ],
+    "angularVariation": [
+     0.14,
+     0.29
+    ],
+    "lengthMeters": [
+     0.9,
+     1.6
+    ],
+    "widthMeters": [
+     0.38,
+     0.75
+    ],
+    "clusterMeters": [
+     1.1,
+     2
+    ],
+    "density": [
+     12,
+     18
+    ],
+    "leafletCount": [
+     6,
+     9
+    ],
+    "droop": [
+     8,
+     22
+    ],
+    "orientation": [
+     7,
+     18
+    ],
+    "curvature": [
+     0.08,
+     0.22
+    ]
+   }
+  },
+  "bark": {
+   "family": "fine-vertical-fissures",
+   "ranges": {
+    "variation": [
+     0.08,
+     0.17
+    ],
+    "maturity": [
+     0.85,
+     1
+    ]
+   }
+  },
+  "material": {
+   "family": "tropical-glossy",
+   "ranges": {
+    "variation": [
+     0.08,
+     0.17
+    ]
+   }
+  },
+  "research": {
+   "status": "provisional-description-calibration",
+   "botanical": [
+    "https://www.efloras.org/florataxon.aspx?flora_id=2&taxon_id=200014158"
+   ],
+   "photographs": [],
+   "notes": "Rounded evergreen crown with shiny elliptic leaves; common southern China forest tree. Individual mature photograph inspection outstanding.",
+   "visualScale": "Effective crown-scale foliage shoot proxy except terminal fronds; artistic ranges, not measured distributions."
+  }
+ },
+ {
+  "id": "syzygium-rehderianum",
+  "species": [
+   {
+    "scientificName": "Syzygium rehderianum",
+    "commonNames": [
+     "Red-branch syzygium"
+    ]
+   }
+  ],
+  "skeleton": {
+   "family": "decurrent",
+   "ranges": {
+    "heightMeters": [
+     5,
+     12
+    ],
+    "diameterMeters": [
+     0.075,
+     0.19
+    ],
+    "spreadFactor": [
+     0.65,
+     0.95
+    ],
+    "crownStart": [
+     0.23,
+     0.44
+    ],
+    "branchCount": [
+     8,
+     14
+    ],
+    "branchInclinationDegrees": [
+     24,
+     44
+    ],
+    "baseFlare": [
+     0.05,
+     0.25
+    ],
+    "trunkCurvature": [
+     0.005,
+     0.045
+    ],
+    "trunkInclinationDegrees": [
+     0,
+     3
+    ],
+    "branchCurvature": [
+     0.05,
+     0.17
+    ],
+    "trunkTaper": [
+     0.63,
+     0.82
+    ],
+    "branchTaper": [
+     0.74,
+     0.88
+    ],
+    "branchAsymmetry": [
+     0.13,
+     0.31
+    ],
+    "sizeVariation": [
+     0,
+     0
+    ]
+   }
+  },
+  "foliage": {
+   "family": "leathery-broadleaf",
+   "ranges": {
+    "coverage": [
+     1,
+     1
+    ],
+    "growth": [
+     1,
+     1
+    ],
+    "distribution": [
+     0.73,
+     0.92
+    ],
+    "sizeVariation": [
+     0.12,
+     0.24
+    ],
+    "angularVariation": [
+     0.14,
+     0.29
+    ],
+    "lengthMeters": [
+     0.55,
+     1
+    ],
+    "widthMeters": [
+     0.31,
+     0.58
+    ],
+    "clusterMeters": [
+     0.7,
+     1.35
+    ],
+    "density": [
+     12,
+     18
+    ],
+    "leafletCount": [
+     6,
+     9
+    ],
+    "droop": [
+     8,
+     22
+    ],
+    "orientation": [
+     7,
+     18
+    ],
+    "curvature": [
+     0.08,
+     0.22
+    ]
+   }
+  },
+  "bark": {
+   "family": "smooth-grey",
+   "ranges": {
+    "variation": [
+     0.08,
+     0.17
+    ],
+    "maturity": [
+     0.85,
+     1
+    ]
+   }
+  },
+  "material": {
+   "family": "sclerophyll",
+   "ranges": {
+    "variation": [
+     0.08,
+     0.17
+    ]
+   }
+  },
+  "research": {
+   "status": "provisional-description-calibration",
+   "botanical": [
+    "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200014868"
+   ],
+   "photographs": [],
+   "notes": "Smaller understory/canopy tree, narrow leathery leaves and slender trunk. Individual mature photograph inspection outstanding.",
+   "visualScale": "Effective crown-scale foliage shoot proxy except terminal fronds; artistic ranges, not measured distributions."
+  }
+ },
+ {
+  "id": "machilus-thunbergii",
+  "species": [
+   {
+    "scientificName": "Machilus thunbergii",
+    "commonNames": [
+     "Japanese machilus"
+    ]
+   }
+  ],
+  "skeleton": {
+   "family": "decurrent",
+   "ranges": {
+    "heightMeters": [
+     12,
+     23
+    ],
+    "diameterMeters": [
+     0.4,
+     1
+    ],
+    "spreadFactor": [
+     0.78,
+     1.12
+    ],
+    "crownStart": [
+     0.25,
+     0.45
+    ],
+    "branchCount": [
+     11,
+     17
+    ],
+    "branchInclinationDegrees": [
+     21,
+     42
+    ],
+    "baseFlare": [
+     0.05,
+     0.25
+    ],
+    "trunkCurvature": [
+     0.005,
+     0.045
+    ],
+    "trunkInclinationDegrees": [
+     0,
+     3
+    ],
+    "branchCurvature": [
+     0.05,
+     0.17
+    ],
+    "trunkTaper": [
+     0.63,
+     0.82
+    ],
+    "branchTaper": [
+     0.74,
+     0.88
+    ],
+    "branchAsymmetry": [
+     0.13,
+     0.31
+    ],
+    "sizeVariation": [
+     0,
+     0
+    ]
+   }
+  },
+  "foliage": {
+   "family": "leathery-broadleaf",
+   "ranges": {
+    "coverage": [
+     1,
+     1
+    ],
+    "growth": [
+     1,
+     1
+    ],
+    "distribution": [
+     0.73,
+     0.92
+    ],
+    "sizeVariation": [
+     0.12,
+     0.24
+    ],
+    "angularVariation": [
+     0.14,
+     0.29
+    ],
+    "lengthMeters": [
+     0.9,
+     1.65
+    ],
+    "widthMeters": [
+     0.52,
+     0.95
+    ],
+    "clusterMeters": [
+     1.25,
+     2.1
+    ],
+    "density": [
+     13,
+     19
+    ],
+    "leafletCount": [
+     6,
+     9
+    ],
+    "droop": [
+     8,
+     22
+    ],
+    "orientation": [
+     7,
+     18
+    ],
+    "curvature": [
+     0.08,
+     0.22
+    ]
+   }
+  },
+  "bark": {
+   "family": "smooth-grey",
+   "ranges": {
+    "variation": [
+     0.08,
+     0.17
+    ],
+    "maturity": [
+     0.85,
+     1
+    ]
+   }
+  },
+  "material": {
+   "family": "tropical-glossy",
+   "ranges": {
+    "variation": [
+     0.08,
+     0.17
+    ]
+   }
+  },
+  "research": {
+   "status": "provisional-description-calibration",
+   "botanical": [
+    "https://www.efloras.org/florataxon.aspx?flora_id=2&taxon_id=200008975"
+   ],
+   "photographs": [],
+   "notes": "Broad dense crown with lustrous obovate blades, yellow-brown bark proxy. Individual mature photograph inspection outstanding.",
+   "visualScale": "Effective crown-scale foliage shoot proxy except terminal fronds; artistic ranges, not measured distributions."
+  }
+ },
+ {
+  "id": "kleinhovia-hospita",
+  "species": [
+   {
+    "scientificName": "Kleinhovia hospita",
+    "commonNames": [
+     "Guest tree"
+    ]
+   }
+  ],
+  "skeleton": {
+   "family": "decurrent",
+   "ranges": {
+    "heightMeters": [
+     6,
+     12
+    ],
+    "diameterMeters": [
+     0.18,
+     0.45
+    ],
+    "spreadFactor": [
+     0.82,
+     1.24
+    ],
+    "crownStart": [
+     0.19,
+     0.38
+    ],
+    "branchCount": [
+     8,
+     14
+    ],
+    "branchInclinationDegrees": [
+     25,
+     43
+    ],
+    "baseFlare": [
+     0.05,
+     0.25
+    ],
+    "trunkCurvature": [
+     0.005,
+     0.045
+    ],
+    "trunkInclinationDegrees": [
+     0,
+     3
+    ],
+    "branchCurvature": [
+     0.05,
+     0.17
+    ],
+    "trunkTaper": [
+     0.63,
+     0.82
+    ],
+    "branchTaper": [
+     0.74,
+     0.88
+    ],
+    "branchAsymmetry": [
+     0.13,
+     0.31
+    ],
+    "sizeVariation": [
+     0,
+     0
+    ]
+   }
+  },
+  "foliage": {
+   "family": "simple-broadleaf",
+   "ranges": {
+    "coverage": [
+     1,
+     1
+    ],
+    "growth": [
+     1,
+     1
+    ],
+    "distribution": [
+     0.73,
+     0.92
+    ],
+    "sizeVariation": [
+     0.12,
+     0.24
+    ],
+    "angularVariation": [
+     0.14,
+     0.29
+    ],
+    "lengthMeters": [
+     0.8,
+     1.5
+    ],
+    "widthMeters": [
+     0.73,
+     1.25
+    ],
+    "clusterMeters": [
+     1.05,
+     1.8
+    ],
+    "density": [
+     11,
+     16
+    ],
+    "leafletCount": [
+     6,
+     9
+    ],
+    "droop": [
+     8,
+     22
+    ],
+    "orientation": [
+     7,
+     18
+    ],
+    "curvature": [
+     0.08,
+     0.22
+    ]
+   }
+  },
+  "bark": {
+   "family": "mottled-exfoliating",
+   "ranges": {
+    "variation": [
+     0.08,
+     0.17
+    ],
+    "maturity": [
+     0.85,
+     1
+    ]
+   }
+  },
+  "material": {
+   "family": "tropical-glossy",
+   "ranges": {
+    "variation": [
+     0.08,
+     0.17
+    ]
+   }
+  },
+  "research": {
+   "status": "provisional-description-calibration",
+   "botanical": [
+    "https://www.efloras.org/florataxon.aspx?flora_id=2&taxon_id=200013817"
+   ],
+   "photographs": [],
+   "notes": "Low forking rounded crown and broad cordate blades; Hainan monsoon forest dominant. Individual mature photograph inspection outstanding.",
+   "visualScale": "Effective crown-scale foliage shoot proxy except terminal fronds; artistic ranges, not measured distributions."
+  }
+ },
+ {
+  "id": "spondias-pinnata",
+  "species": [
+   {
+    "scientificName": "Spondias pinnata",
+    "commonNames": [
+     "Wild hog plum"
+    ]
+   }
+  ],
+  "skeleton": {
+   "family": "decurrent",
+   "ranges": {
+    "heightMeters": [
+     10,
+     20
+    ],
+    "diameterMeters": [
+     0.3,
+     0.8
+    ],
+    "spreadFactor": [
+     0.7,
+     1.04
+    ],
+    "crownStart": [
+     0.3,
+     0.5
+    ],
+    "branchCount": [
+     9,
+     15
+    ],
+    "branchInclinationDegrees": [
+     22,
+     42
+    ],
+    "baseFlare": [
+     0.05,
+     0.25
+    ],
+    "trunkCurvature": [
+     0.005,
+     0.045
+    ],
+    "trunkInclinationDegrees": [
+     0,
+     3
+    ],
+    "branchCurvature": [
+     0.05,
+     0.17
+    ],
+    "trunkTaper": [
+     0.63,
+     0.82
+    ],
+    "branchTaper": [
+     0.74,
+     0.88
+    ],
+    "branchAsymmetry": [
+     0.13,
+     0.31
+    ],
+    "sizeVariation": [
+     0,
+     0
+    ]
+   }
+  },
+  "foliage": {
+   "family": "pinnate-compound",
+   "ranges": {
+    "coverage": [
+     1,
+     1
+    ],
+    "growth": [
+     1,
+     1
+    ],
+    "distribution": [
+     0.73,
+     0.92
+    ],
+    "sizeVariation": [
+     0.12,
+     0.24
+    ],
+    "angularVariation": [
+     0.14,
+     0.29
+    ],
+    "lengthMeters": [
+     1.2,
+     2.1
+    ],
+    "widthMeters": [
+     0.65,
+     1.05
+    ],
+    "clusterMeters": [
+     1.3,
+     2.2
+    ],
+    "density": [
+     8,
+     12
+    ],
+    "leafletCount": [
+     6,
+     10
+    ],
+    "droop": [
+     8,
+     22
+    ],
+    "orientation": [
+     7,
+     18
+    ],
+    "curvature": [
+     0.08,
+     0.22
+    ]
+   }
+  },
+  "bark": {
+   "family": "smooth-grey",
+   "ranges": {
+    "variation": [
+     0.08,
+     0.17
+    ],
+    "maturity": [
+     0.85,
+     1
+    ]
+   }
+  },
+  "material": {
+   "family": "tropical-glossy",
+   "ranges": {
+    "variation": [
+     0.08,
+     0.17
+    ]
+   }
+  },
+  "research": {
+   "status": "provisional-description-calibration",
+   "botanical": [
+    "https://www.forru.org/species/spondias-pinnata"
+   ],
+   "photographs": [],
+   "notes": "Open spreading canopy, papery pinnate leaves, pale grey trunk; Hainan monsoon form. Individual mature photograph inspection outstanding.",
+   "visualScale": "Effective crown-scale foliage shoot proxy except terminal fronds; artistic ranges, not measured distributions."
+  }
+ },
+ {
+  "id": "ficus-microcarpa",
+  "species": [
+   {
+    "scientificName": "Ficus microcarpa",
+    "commonNames": [
+     "Chinese banyan"
+    ]
+   }
+  ],
+  "skeleton": {
+   "family": "umbrella",
+   "ranges": {
+    "heightMeters": [
+     10,
+     22
+    ],
+    "diameterMeters": [
+     0.7,
+     2
+    ],
+    "spreadFactor": [
+     1,
+     1.55
+    ],
+    "crownStart": [
+     0.22,
+     0.41
+    ],
+    "branchCount": [
+     12,
+     18
+    ],
+    "branchInclinationDegrees": [
+     13,
+     31
+    ],
+    "baseFlare": [
+     0.4,
+     0.85
+    ],
+    "trunkCurvature": [
+     0.06,
+     0.2
+    ],
+    "trunkInclinationDegrees": [
+     1,
+     8
+    ],
+    "branchCurvature": [
+     0.18,
+     0.42
+    ],
+    "trunkTaper": [
+     0.63,
+     0.82
+    ],
+    "branchTaper": [
+     0.74,
+     0.88
+    ],
+    "branchAsymmetry": [
+     0.32,
+     0.56
+    ],
+    "sizeVariation": [
+     0,
+     0
+    ]
+   }
+  },
+  "foliage": {
+   "family": "leathery-broadleaf",
+   "ranges": {
+    "coverage": [
+     1,
+     1
+    ],
+    "growth": [
+     1,
+     1
+    ],
+    "distribution": [
+     0.73,
+     0.92
+    ],
+    "sizeVariation": [
+     0.12,
+     0.24
+    ],
+    "angularVariation": [
+     0.14,
+     0.29
+    ],
+    "lengthMeters": [
+     1.1,
+     2
+    ],
+    "widthMeters": [
+     0.7,
+     1.15
+    ],
+    "clusterMeters": [
+     1.5,
+     2.5
+    ],
+    "density": [
+     14,
+     20
+    ],
+    "leafletCount": [
+     6,
+     9
+    ],
+    "droop": [
+     8,
+     22
+    ],
+    "orientation": [
+     7,
+     18
+    ],
+    "curvature": [
+     0.08,
+     0.22
+    ]
+   }
+  },
+  "bark": {
+   "family": "smooth-grey",
+   "ranges": {
+    "variation": [
+     0.08,
+     0.17
+    ],
+    "maturity": [
+     0.85,
+     1
+    ]
+   }
+  },
+  "material": {
+   "family": "tropical-glossy",
+   "ranges": {
+    "variation": [
+     0.08,
+     0.17
+    ]
+   }
+  },
+  "research": {
+   "status": "provisional-photo-and-description-calibration",
+   "botanical": [
+    "https://plantuse.plantnet.org/en/Ficus_microcarpa_%28PROSEA%29"
+   ],
+   "photographs": [
+    "https://ameblo.jp/mon8gegio/entry-12944282809.html"
+   ],
+   "notes": "Dense broad low crown and massive trunk; aerial prop roots absent in existing family. Thumbnail inspected; full specimen survey outstanding.",
+   "visualScale": "Effective crown-scale foliage shoot proxy except terminal fronds; artistic ranges, not measured distributions."
+  }
+ },
+ {
+  "id": "glyptostrobus-pensilis",
+  "species": [
+   {
+    "scientificName": "Glyptostrobus pensilis",
+    "commonNames": [
+     "Chinese swamp cypress"
+    ]
+   }
+  ],
+  "skeleton": {
+   "family": "excurrent",
+   "ranges": {
+    "heightMeters": [
+     13,
+     25
+    ],
+    "diameterMeters": [
+     0.4,
+     0.9
+    ],
+    "spreadFactor": [
+     0.3,
+     0.48
+    ],
+    "crownStart": [
+     0.25,
+     0.46
+    ],
+    "branchCount": [
+     15,
+     23
+    ],
+    "branchInclinationDegrees": [
+     5,
+     20
+    ],
+    "baseFlare": [
+     0.05,
+     0.25
+    ],
+    "trunkCurvature": [
+     0.005,
+     0.045
+    ],
+    "trunkInclinationDegrees": [
+     0,
+     3
+    ],
+    "branchCurvature": [
+     0.05,
+     0.17
+    ],
+    "trunkTaper": [
+     0.78,
+     0.91
+    ],
+    "branchTaper": [
+     0.74,
+     0.88
+    ],
+    "branchAsymmetry": [
+     0.13,
+     0.31
+    ],
+    "sizeVariation": [
+     0,
+     0
+    ]
+   }
+  },
+  "foliage": {
+   "family": "needle-sprays",
+   "ranges": {
+    "coverage": [
+     1,
+     1
+    ],
+    "growth": [
+     1,
+     1
+    ],
+    "distribution": [
+     0.73,
+     0.92
+    ],
+    "sizeVariation": [
+     0.12,
+     0.24
+    ],
+    "angularVariation": [
+     0.14,
+     0.29
+    ],
+    "lengthMeters": [
+     0.75,
+     1.35
+    ],
+    "widthMeters": [
+     0.07,
+     0.14
+    ],
+    "clusterMeters": [
+     1.1,
+     1.9
+    ],
+    "density": [
+     11,
+     16
+    ],
+    "leafletCount": [
+     8,
+     13
+    ],
+    "droop": [
+     8,
+     22
+    ],
+    "orientation": [
+     7,
+     18
+    ],
+    "curvature": [
+     0.08,
+     0.22
+    ]
+   }
+  },
+  "bark": {
+   "family": "reddish-fibrous",
+   "ranges": {
+    "variation": [
+     0.08,
+     0.17
+    ],
+    "maturity": [
+     0.85,
+     1
+    ]
+   }
+  },
+  "material": {
+   "family": "deciduous-needles",
+   "ranges": {
+    "variation": [
+     0.08,
+     0.17
+    ]
+   }
+  },
+  "research": {
+   "status": "provisional-description-calibration",
+   "botanical": [
+    "https://www.treesandshrubsonline.org/articles/glyptostrobus/glyptostrobus-pensilis/"
+   ],
+   "photographs": [],
+   "notes": "Tapered swamp conifer with fine foliage; pneumatophores not modelled. Individual mature photograph inspection outstanding.",
+   "visualScale": "Effective crown-scale foliage shoot proxy except terminal fronds; artistic ranges, not measured distributions."
+  }
+ },
+ {
+  "id": "davidia-involucrata",
+  "species": [
+   {
+    "scientificName": "Davidia involucrata",
+    "commonNames": [
+     "Dove tree"
+    ]
+   }
+  ],
+  "skeleton": {
+   "family": "decurrent",
+   "ranges": {
+    "heightMeters": [
+     10,
+     20
+    ],
+    "diameterMeters": [
+     0.3,
+     0.75
+    ],
+    "spreadFactor": [
+     0.68,
+     1.02
+    ],
+    "crownStart": [
+     0.28,
+     0.49
+    ],
+    "branchCount": [
+     10,
+     16
+    ],
+    "branchInclinationDegrees": [
+     25,
+     45
+    ],
+    "baseFlare": [
+     0.05,
+     0.25
+    ],
+    "trunkCurvature": [
+     0.005,
+     0.045
+    ],
+    "trunkInclinationDegrees": [
+     0,
+     3
+    ],
+    "branchCurvature": [
+     0.05,
+     0.17
+    ],
+    "trunkTaper": [
+     0.63,
+     0.82
+    ],
+    "branchTaper": [
+     0.74,
+     0.88
+    ],
+    "branchAsymmetry": [
+     0.13,
+     0.31
+    ],
+    "sizeVariation": [
+     0,
+     0
+    ]
+   }
+  },
+  "foliage": {
+   "family": "simple-broadleaf",
+   "ranges": {
+    "coverage": [
+     1,
+     1
+    ],
+    "growth": [
+     1,
+     1
+    ],
+    "distribution": [
+     0.73,
+     0.92
+    ],
+    "sizeVariation": [
+     0.12,
+     0.24
+    ],
+    "angularVariation": [
+     0.14,
+     0.29
+    ],
+    "lengthMeters": [
+     0.95,
+     1.7
+    ],
+    "widthMeters": [
+     0.75,
+     1.3
+    ],
+    "clusterMeters": [
+     1.3,
+     2.1
+    ],
+    "density": [
+     11,
+     17
+    ],
+    "leafletCount": [
+     6,
+     9
+    ],
+    "droop": [
+     8,
+     22
+    ],
+    "orientation": [
+     7,
+     18
+    ],
+    "curvature": [
+     0.08,
+     0.22
+    ]
+   }
+  },
+  "bark": {
+   "family": "fine-vertical-fissures",
+   "ranges": {
+    "variation": [
+     0.08,
+     0.17
+    ],
+    "maturity": [
+     0.85,
+     1
+    ]
+   }
+  },
+  "material": {
+   "family": "temperate-deciduous",
+   "ranges": {
+    "variation": [
+     0.08,
+     0.17
+    ]
+   }
+  },
+  "research": {
+   "status": "provisional-description-calibration",
+   "botanical": [
+    "https://www.treesandshrubsonline.org/articles/davidia/davidia-involucrata/"
+   ],
+   "photographs": [],
+   "notes": "Broad cordate foliage and rounded crown; distinctive white floral bracts not modelled. Individual mature photograph inspection outstanding.",
+   "visualScale": "Effective crown-scale foliage shoot proxy except terminal fronds; artistic ranges, not measured distributions."
+  }
+ },
+ {
+  "id": "sphaeropteris-lepifera",
+  "species": [
+   {
+    "scientificName": "Sphaeropteris lepifera",
+    "commonNames": [
+     "Taiwan tree fern"
+    ]
+   }
+  ],
+  "skeleton": {
+   "family": "palm",
+   "ranges": {
+    "heightMeters": [
+     3,
+     8
+    ],
+    "diameterMeters": [
+     0.16,
+     0.28
+    ],
+    "spreadFactor": [
+     0.2,
+     0.2
+    ],
+    "crownStart": [
+     1,
+     1
+    ],
+    "branchCount": [
+     0,
+     0
+    ],
+    "branchInclinationDegrees": [
+     0,
+     0
+    ],
+    "baseFlare": [
+     0,
+     0.05
+    ],
+    "trunkCurvature": [
+     0.005,
+     0.035
+    ],
+    "trunkInclinationDegrees": [
+     0,
+     3
+    ],
+    "branchCurvature": [
+     0.05,
+     0.17
+    ],
+    "trunkTaper": [
+     0.06,
+     0.15
+    ],
+    "branchTaper": [
+     0.74,
+     0.88
+    ],
+    "branchAsymmetry": [
+     0.13,
+     0.31
+    ],
+    "sizeVariation": [
+     0,
+     0
+    ]
+   }
+  },
+  "foliage": {
+   "family": "fern-fronds",
+   "ranges": {
+    "coverage": [
+     1,
+     1
+    ],
+    "growth": [
+     1,
+     1
+    ],
+    "distribution": [
+     1,
+     1
+    ],
+    "sizeVariation": [
+     0.08,
+     0.16
+    ],
+    "angularVariation": [
+     0.14,
+     0.29
+    ],
+    "lengthMeters": [
+     1.5,
+     2.6
+    ],
+    "widthMeters": [
+     0.7,
+     1.2
+    ],
+    "clusterMeters": [
+     1,
+     1.5
+    ],
+    "density": [
+     15,
+     23
+    ],
+    "leafletCount": [
+     14,
+     20
+    ],
+    "droop": [
+     22,
+     37
+    ],
+    "orientation": [
+     18,
+     30
+    ],
+    "curvature": [
+     0.3,
+     0.46
+    ],
+    "crownLayering": [
+     0.85,
+     1
+    ]
+   }
+  },
+  "bark": {
+   "family": "rough-fibrous-palm",
+   "ranges": {
+    "variation": [
+     0.08,
+     0.17
+    ],
+    "maturity": [
+     0.85,
+     1
+    ]
+   }
+  },
+  "material": {
+   "family": "fern",
+   "ranges": {
+    "variation": [
+     0.08,
+     0.17
+    ]
+   }
+  },
+  "research": {
+   "status": "provisional-photo-and-description-calibration",
+   "botanical": [
+    "https://tai2.ntu.edu.tw/species/114%20001%2003%200"
+   ],
+   "photographs": [
+    "https://www.7stareco.org.tw/eco/detail-plant.php?id=1845"
+   ],
+   "notes": "Slender leaf-scarred stem, umbrella of arching tripinnate fronds; root and scar textures approximated. Thumbnail inspected; full specimen survey outstanding.",
+   "visualScale": "Effective crown-scale foliage shoot proxy except terminal fronds; artistic ranges, not measured distributions."
+  }
+ },
+ {
+  "id": "cycas-revoluta",
+  "species": [
+   {
+    "scientificName": "Cycas revoluta",
+    "commonNames": [
+     "Sago cycad"
+    ]
+   }
+  ],
+  "skeleton": {
+   "family": "palm",
+   "ranges": {
+    "heightMeters": [
+     0.65,
+     3
+    ],
+    "diameterMeters": [
+     0.22,
+     0.46
+    ],
+    "spreadFactor": [
+     0.2,
+     0.2
+    ],
+    "crownStart": [
+     1,
+     1
+    ],
+    "branchCount": [
+     0,
+     0
+    ],
+    "branchInclinationDegrees": [
+     0,
+     0
+    ],
+    "baseFlare": [
+     0,
+     0.05
+    ],
+    "trunkCurvature": [
+     0.005,
+     0.035
+    ],
+    "trunkInclinationDegrees": [
+     0,
+     3
+    ],
+    "branchCurvature": [
+     0.05,
+     0.17
+    ],
+    "trunkTaper": [
+     0.06,
+     0.15
+    ],
+    "branchTaper": [
+     0.74,
+     0.88
+    ],
+    "branchAsymmetry": [
+     0.13,
+     0.31
+    ],
+    "sizeVariation": [
+     0,
+     0
+    ]
+   }
+  },
+  "foliage": {
+   "family": "pinnate-fronds",
+   "ranges": {
+    "coverage": [
+     1,
+     1
+    ],
+    "growth": [
+     1,
+     1
+    ],
+    "distribution": [
+     1,
+     1
+    ],
+    "sizeVariation": [
+     0.08,
+     0.16
+    ],
+    "angularVariation": [
+     0.14,
+     0.29
+    ],
+    "lengthMeters": [
+     0.8,
+     1.5
+    ],
+    "widthMeters": [
+     0.28,
+     0.49
+    ],
+    "clusterMeters": [
+     0.7,
+     1
+    ],
+    "density": [
+     23,
+     32
+    ],
+    "leafletCount": [
+     24,
+     32
+    ],
+    "droop": [
+     8,
+     17
+    ],
+    "orientation": [
+     18,
+     30
+    ],
+    "curvature": [
+     0.08,
+     0.18
+    ],
+    "crownLayering": [
+     0.85,
+     1
+    ]
+   }
+  },
+  "bark": {
+   "family": "rough-fibrous-palm",
+   "ranges": {
+    "variation": [
+     0.08,
+     0.17
+    ],
+    "maturity": [
+     0.85,
+     1
+    ]
+   }
+  },
+  "material": {
+   "family": "sclerophyll",
+   "ranges": {
+    "variation": [
+     0.08,
+     0.17
+    ]
+   }
+  },
+  "research": {
+   "status": "provisional-description-calibration",
+   "botanical": [
+    "https://www.worldfloraonline.org/taxon/wfo-0000631639"
+   ],
+   "photographs": [],
+   "notes": "Short stout shaggy caudex, dense symmetrical crown of stiff narrow pinnae; single-stem proxy only. Individual mature photograph inspection outstanding.",
+   "visualScale": "Effective crown-scale foliage shoot proxy except terminal fronds; artistic ranges, not measured distributions."
+  }
+ },
+ {
+  "id": "schima-mertensiana",
+  "species": [
+   {
+    "scientificName": "Schima mertensiana",
+    "commonNames": [
+     "Bonin schima"
+    ]
+   }
+  ],
+  "skeleton": {
+   "family": "decurrent",
+   "ranges": {
+    "heightMeters": [
+     5,
+     13
+    ],
+    "diameterMeters": [
+     0.15,
+     0.45
+    ],
+    "spreadFactor": [
+     0.78,
+     1.15
+    ],
+    "crownStart": [
+     0.2,
+     0.42
+    ],
+    "branchCount": [
+     8,
+     14
+    ],
+    "branchInclinationDegrees": [
+     25,
+     45
+    ],
+    "baseFlare": [
+     0.05,
+     0.25
+    ],
+    "trunkCurvature": [
+     0.005,
+     0.045
+    ],
+    "trunkInclinationDegrees": [
+     0,
+     3
+    ],
+    "branchCurvature": [
+     0.05,
+     0.17
+    ],
+    "trunkTaper": [
+     0.63,
+     0.82
+    ],
+    "branchTaper": [
+     0.74,
+     0.88
+    ],
+    "branchAsymmetry": [
+     0.13,
+     0.31
+    ],
+    "sizeVariation": [
+     0,
+     0
+    ]
+   }
+  },
+  "foliage": {
+   "family": "leathery-broadleaf",
+   "ranges": {
+    "coverage": [
+     1,
+     1
+    ],
+    "growth": [
+     1,
+     1
+    ],
+    "distribution": [
+     0.73,
+     0.92
+    ],
+    "sizeVariation": [
+     0.12,
+     0.24
+    ],
+    "angularVariation": [
+     0.14,
+     0.29
+    ],
+    "lengthMeters": [
+     0.65,
+     1.15
+    ],
+    "widthMeters": [
+     0.37,
+     0.7
+    ],
+    "clusterMeters": [
+     0.85,
+     1.5
+    ],
+    "density": [
+     11,
+     17
+    ],
+    "leafletCount": [
+     6,
+     9
+    ],
+    "droop": [
+     8,
+     22
+    ],
+    "orientation": [
+     7,
+     18
+    ],
+    "curvature": [
+     0.08,
+     0.22
+    ]
+   }
+  },
+  "bark": {
+   "family": "smooth-grey",
+   "ranges": {
+    "variation": [
+     0.08,
+     0.17
+    ],
+    "maturity": [
+     0.85,
+     1
+    ]
+   }
+  },
+  "material": {
+   "family": "sclerophyll",
+   "ranges": {
+    "variation": [
+     0.08,
+     0.17
+    ]
+   }
+  },
+  "research": {
+   "status": "provisional-regional-proxy",
+   "botanical": [
+    "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A830442-1"
+   ],
+   "photographs": [],
+   "notes": "Ogasawara endemic; provisional generic small evergreen crown estimate, mature dimensional calibration outstanding. Individual mature photograph inspection outstanding.",
+   "visualScale": "Effective crown-scale foliage shoot proxy except terminal fronds; artistic ranges, not measured distributions."
+  }
  }
 ];

@@ -191,3 +191,12 @@ for(const seed of [0,1,42,57,123456,4294967295]){
  assert.ok(sampleTreePreset("haloxylon-ammodendron",seed).skeletonOptions.heightMeters<=3.5);
  for(const id of ["trachycarpus-fortunei","livistona-chinensis"]){const t=generatePresetTree(id,seed);assert.equal(t.config.skeletonFamily,"palm");assert.ok(t.foliage.instances.length>=24);}
 }
+
+// Second East Asian increment: western mountains, riparian and evergreen forest forms.
+for(const id of ["populus-euphratica","ulmus-pumila","picea-schrenkiana","pinus-yunnanensis","larix-potaninii","tsuga-chinensis","abies-delavayi","abies-mariesii","juniperus-tibetica","pinus-parviflora","platycladus-orientalis","betula-platyphylla","fraxinus-mandshurica","tilia-amurensis","phellodendron-amurense","quercus-variabilis","quercus-serrata","quercus-glauca","acer-palmatum","acer-pictum","styrax-japonicus","castanopsis-chinensis","schima-superba","syzygium-rehderianum","machilus-thunbergii","kleinhovia-hospita","spondias-pinnata","ficus-microcarpa","glyptostrobus-pensilis","davidia-involucrata","sphaeropteris-lepifera","cycas-revoluta","schima-mertensiana"])assert.ok(treePresets.some(p=>p.id===id),id);
+for(const seed of [0,1,42,57,123456,4294967295]){
+ const a=sampleTreePreset("populus-euphratica",seed);assert.ok(a.skeletonOptions.heightMeters<=14&&a.skeletonFamily==="tortuous");
+ assert.equal(sampleTreePreset("quercus-variabilis",seed).barkMaterial,"thick-corky");
+ assert.equal(sampleTreePreset("sphaeropteris-lepifera",seed).foliageFamily,"fern-fronds");
+ const c=generatePresetTree("cycas-revoluta",seed);assert.ok(c.skeleton.heightMeters<=3&&c.foliage.instances.length>=23);
+}
