@@ -1,8 +1,8 @@
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
 import {createTreeEcoregionCatalog} from '../src/world-data/tree-ecoregions.js';
-import {treeGeographicCandidates,treeGeographicWindow,MAX_VISIBLE_TREES} from '../src/rendering/tree-geographic.js';
-import {treePilotCandidates} from '../src/rendering/tree-renderer.js';
+import {treeGeographicCandidates,treeGeographicWindow,treeGeographicPool,treeTrunkDistance,MAX_VISIBLE_TREES} from '../src/rendering/tree-geographic.js';
+import {treePilotCandidates,treePilotGeographic} from '../src/rendering/tree-renderer.js';
 import {DEFAULT_TREE_GRAPHICS} from '../src/rendering/tree-graphics.js';
 const catalog=createTreeEcoregionCatalog(JSON.parse(readFileSync(new URL('../assets/vegetation/tree-ecoregions.json',import.meta.url))));
 const pure=id=>({regionIdsInWindow:(w,s,e,n)=>{assert.ok(w>=-180&&e<=180&&w<e&&e-w<=1&&s<n&&n-s<=1);return [id];},
@@ -40,3 +40,18 @@ const two={...seam,regionIdsInWindow:()=>[17,446],regionMask:(id,w,s,e,n)=>(lat,
 const both=treeGeographicCandidates(catalog,two,frame(1,0),settings);
 assert.ok(both.some(t=>t.ecoId===17)&&both.some(t=>t.ecoId===446));
 for(const t of both)assert.ok(catalog.profileFor(t.ecoId).species.some(s=>s.treeId===t.treeId));
+
+// Rebuild the actual snapped placement pool on both sides of a cache boundary.
+// Stable interior density and canonical identities must survive forward/back.
+const frameAt=x=>frame(...treePilotGeographic(x,6));
+const before=frameAt(11.9),after=frameAt(12.1);
+assert.notEqual(treeGeographicWindow(before,settings).key,treeGeographicWindow(after,settings).key);
+for(const thinningPercent of [0,95]){
+ const s={...settings,densityPercent:60,thinningPercent};
+ const a=treeGeographicCandidates(catalog,pure(334),before,s),b=treeGeographicCandidates(catalog,pure(334),after,s);
+ const inside=t=>treeTrunkDistance(t,before)<s.distanceMeters*.70&&treeTrunkDistance(t,after)<s.distanceMeters*.70;
+ const ids=list=>list.filter(inside).map(t=>[t.id,t.seed,t.treeId,t.lat,t.lon]).sort((a,b)=>a[0].localeCompare(b[0]));
+ assert.ok(ids(a).length>0);assert.deepEqual(ids(a),ids(b));
+ assert.deepEqual(a,treeGeographicCandidates(catalog,pure(334),before,s));
+}
+console.log('Actual geographic pool crossing: stable interior in both thinning modes');
