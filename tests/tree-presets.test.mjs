@@ -231,3 +231,12 @@ for(const id of ["malus-sieversii","juglans-regia","juniperus-semiglobosa","halo
 assert.equal(sampleTreePreset("populus-pruinosa",42).foliageMaterial,"silver-pubescent");
 assert.equal(sampleTreePreset("betula-dahurica",42).barkMaterial,"dark-irregular-cracked");
 assert.ok(sampleTreePreset("haloxylon-persicum",42).skeletonOptions.heightMeters<=4.5);
+
+// Indian subcontinent identity extension; the global sweep exercises every row.
+for(const id of ["cedrus-deodara","pinus-wallichiana","pinus-roxburghii","abies-pindrow","picea-smithiana","pinus-gerardiana","abies-spectabilis","tsuga-dumosa","cupressus-torulosa","betula-utilis","quercus-semecarpifolia","rhododendron-arboreum","shorea-robusta","tectona-grandis","dalbergia-sissoo","azadirachta-indica","ficus-benghalensis","ficus-religiosa","butea-monosperma","terminalia-arjuna","heritiera-fomes","excoecaria-agallocha","mesua-ferrea","dipterocarpus-zeylanicus","dipterocarpus-indicus","pterocarpus-dalbergioides","diospyros-ebenum","vachellia-nilotica","phoenix-sylvestris"]){
+ const p=treePresets.find(p=>p.id===id);assert.ok(p,id);
+ const t=generatePresetTree(id,42);assert.ok(t.foliage.instances.length>0,id);
+ assert.equal(generatePresetTree(id,42,{coverage:0,growth:1,senescence:0}).foliage.instances.length,0,id);
+}
+assert.equal(sampleTreePreset('phoenix-sylvestris',42).skeletonFamily,'palm');
+assert.ok(sampleTreePreset('pinus-roxburghii',42).skeletonOptions.crownStart>.5);
