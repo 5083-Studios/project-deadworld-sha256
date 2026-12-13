@@ -1,4 +1,5 @@
 import { debugOptionDefinition } from '../startup.js';
+import { timeOptionGroup } from '../simulation/clock-cycle.js';
 import { createSchema } from './sandbox-schema.js';
 import { atmosphereOptionGroup } from '../simulation/atmosphere-options.js';
 import { inputOptionGroup } from '../input/forward-swing.js';
@@ -32,6 +33,7 @@ import { inputOptionGroup } from '../input/forward-swing.js';
 */
 export const sandboxSchema = createSchema([
   {id:'debug',label:'Debug',options:[{...debugOptionDefinition,label:'Debug mode'}]},
+  timeOptionGroup,
   atmosphereOptionGroup,
   inputOptionGroup
 ]);

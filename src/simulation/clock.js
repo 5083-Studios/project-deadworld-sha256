@@ -1,7 +1,9 @@
-export function createEarthTime(epoch, canDebug) {
+import { createDayNightCycle } from './clock-cycle.js';
+
+export function createEarthTime(epoch, canDebug, getConfiguration, reference) {
   const dayMs = 86400000;
   const minuteMs = 60000;
-  const rate = 144;
+  const advance = createDayNightCycle(reference,getConfiguration);
   let base = epoch, origin = null, currentLongitude = 0, editing = false;
   const field = document.getElementById('day-number');
   const feedback = document.getElementById('day-feedback');
@@ -24,7 +26,11 @@ export function createEarthTime(epoch, canDebug) {
     return true;
   }
   function now(timestamp = performance.now()) {
-    return new Date(origin === null || paused || suspended ? base : base + Math.max(0, timestamp - origin) * rate);
+    if(origin !== null && !paused && !suspended && timestamp > origin) {
+      base = advance(base,timestamp-origin);
+      origin = timestamp;
+    }
+    return new Date(base);
   }
   // Lifecycle suspension is independent of the player's debug pause.
   function suspend(timestamp = performance.now()) {

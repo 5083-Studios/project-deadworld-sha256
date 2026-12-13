@@ -70,7 +70,9 @@ function createActiveWorld(gate,epoch,decl,initialLatitude,initialLongitude,xrOp
     return null;
   }
 
-  const earthTime = createEarthTime(epoch,gate.isDebugEnabled);
+  const earthTime = createEarthTime(epoch,gate.isDebugEnabled,gate.getConfiguration,{
+    latitudeDegrees:initialLatitude/rad,longitudeDegrees:initialLongitude/rad
+  });
   let yaw = 2*Math.PI-Math.acos(Math.sin(decl)/Math.cos(latitude));
   let pitch = -0.06, speed = 0, lastTime = null, session = null, space = null;
   let xrYaw = yaw, signedHeading = yaw, displayTick = -Infinity;

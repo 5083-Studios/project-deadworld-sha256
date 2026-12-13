@@ -1,5 +1,6 @@
 import assert from 'node:assert/strict';
 import { createStartupGate, debugOptionDefinition } from '../src/startup.js';
+import { createDayNightCycle } from '../src/simulation/clock-cycle.js';
 import { createEarthTime } from '../src/simulation/clock.js';
 
 const frozen = value => Object.freeze(value);
@@ -57,6 +58,7 @@ globalThis.document = {getElementById(id){
   return elements.get(id);
 }};
 const epoch = Date.UTC(1989,0,1,21), origin = performance.now();
+const advance = createDayNightCycle();
 const offGate = createStartupGate();
 const offClock = createEarthTime(epoch,offGate.isDebugEnabled);
 assert.equal(offClock.now(origin+60000).getTime(),epoch);
@@ -67,7 +69,7 @@ assert.equal(offClock.setSolarTime('12:00',0),false);
 assert.equal(offGate.startGame(off).ok,true);
 assert.equal(offClock.begin(origin+60000),true);
 assert.equal(offClock.now(origin+60000).getTime(),epoch);
-assert.equal(offClock.now(origin+61000).getTime(),epoch+144000);
+assert.equal(offClock.now(origin+61000).getTime(),Math.trunc(advance(epoch,1000)));
 assert.equal(offClock.begin(origin+62000),false);
 assert.equal(offClock.togglePause(),false);
 assert.equal(offClock.setDay(2,0),false);
@@ -115,7 +117,7 @@ assert.equal(selectedClock.begin(origin+60000,NaN),false);
 assert.equal(selectedClock.isPaused(),true);
 assert.equal(selectedClock.begin(origin+60000,selected.epochMs),true);
 assert.equal(selectedClock.now(origin+60000).toISOString(),'2024-02-29T03:15:00.000Z');
-assert.equal(selectedClock.now(origin+61000).getTime(),selected.epochMs+144000);
+assert.equal(selectedClock.now(origin+61000).getTime(),Math.trunc(advance(selected.epochMs,1000)));
 assert.equal(startGate.startGame(off,undefined,{date:'2024-01-01',time:'00:00'}).reason,'already-started');
 assert.equal(selectedClock.begin(origin+62000,epoch),false);
 const legacyGate = createStartupGate({defaultStartEpoch:epoch+12345});
@@ -133,9 +135,9 @@ for(const longitude of [-73.5673, 179.5, -179.5, 0]) {
   assert.equal(clock.local(new Date(expected),longitude).clock,time+':00');
   assert.equal(clock.begin(1000,expected),true);
   assert.equal(clock.suspend(2000),true);
-  assert.equal(clock.now(5000).getTime(),expected+144000);
+  assert.equal(clock.now(5000).getTime(),Math.trunc(advance(expected,1000)));
   assert.equal(clock.resume(5000),true);
-  assert.equal(clock.now(6000).getTime(),expected+288000);
+  assert.equal(clock.now(6000).getTime(),Math.trunc(advance(expected,2000)));
 }
 const pausedClock=createEarthTime(epoch,()=>true);
 pausedClock.begin();pausedClock.togglePause();pausedClock.suspend();pausedClock.resume();
