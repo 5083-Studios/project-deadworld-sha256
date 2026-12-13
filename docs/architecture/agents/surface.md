@@ -18,6 +18,6 @@ Follow [AGENTS.md](../../../AGENTS.md) and the [developer registry](../developer
 ## Starting contracts
 
 - [World data](../world-data.md), [ADR-002](../adr/002-offline-data.md), [foundations](../foundations.md), [lifecycle](../lifecycle.md).
-- [Live vegetation task index](../../systems/vegetation.md) and [terrain geometry](../../systems/terrain-mesh-integration.md) for affected tasks; [ADR-011](../adr/011-terrain-elevation-grounding.md) is Proposed only. Inspect affected modules; retrieve historical records or unrelated regional presets only when necessary.
+- [Live vegetation task index](../../systems/vegetation.md) and [terrain geometry](../../systems/terrain-mesh-integration.md) for affected tasks; [ADR-011](../adr/011-terrain-elevation-grounding.md) defines accepted grounding semantics; implementation requires separate authorization. Inspect affected modules; retrieve historical records or unrelated regional presets only when necessary.
 
 Retrieve only task-relevant sections, direct interfaces, code and tests; follow the [context and verification standard](../development.md).

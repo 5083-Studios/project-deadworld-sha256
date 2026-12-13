@@ -1,6 +1,6 @@
 # ADR-011: Terrain elevation and grounding contracts
 
-Status: Proposed — 2026-12-13. Owner approved drafting and coordination only. ADR acceptance, new physical authority, implementation and production integration require separate explicit authorization. Related: [#50](https://github.com/5083-Studios/project-deadworld/issues/50), [#51](https://github.com/5083-Studios/project-deadworld/pull/51), deferred [#52](https://github.com/5083-Studios/project-deadworld/issues/52), R-04/R-11/R-12, F-02/F-06/F-07/F-08/F-10, [ADR-002](002-offline-data.md), [ADR-008](008-geometry-rendering.md).
+Status: Accepted — 2026-12-13, explicitly approved by the project owner. Owner reports Surface agrees with the proposal in #50; its new reply was not visible in the repository issue readback at acceptance. Acceptance establishes the architectural semantics and ownership boundaries below, not authorization to implement, assign general physics authority or integrate production changes. Those require separate explicit scoped authorization. Related: [#50](https://github.com/5083-Studios/project-deadworld/issues/50), [#51](https://github.com/5083-Studios/project-deadworld/pull/51), deferred [#52](https://github.com/5083-Studios/project-deadworld/issues/52), R-04/R-11/R-12, F-02/F-06/F-07/F-08/F-10, [ADR-002](002-offline-data.md), [ADR-008](008-geometry-rendering.md).
 
 ## Context and problem
 
@@ -11,9 +11,9 @@ Main at `d7d0bdd` uses a 32 km camera-recentered reconstructed field, fixed terr
 - Consumer-local interpolation: minimal immediate change but duplicated math, inconsistent grounding and context dependencies; reject long-term.
 - Live visual mesh as physical authority: aligns graphics but camera/LOD/staging/GPU-dependent physics and unstable saves/networking; reject.
 - Only geographic/physical elevation for all drawing: stable but cannot match coarse/stitch triangles, curvature or temporary layouts; reject as sole grounding operation.
-- Separate geographic, future physical and published visual semantics with shared pure mathematics: recommended. Adds bounded snapshot bookkeeping and tests, supports local reasoning and stable future gameplay.
+- Separate geographic, future physical and published visual semantics with shared pure mathematics: selected. Adds bounded snapshot bookkeeping and tests, supports local reasoning and stable future gameplay.
 
-## Proposed decision
+## Decision
 
 Surface owns geographic sampling and terrain-specific grounding queries; Runtime coordinates publication and lifetime. Three semantics, not three required services:
 
@@ -42,7 +42,7 @@ Canonical latitude/longitude degrees (±90 latitude, normalized longitude and an
 3. Input/Character review eye-height and ground-relative calibration; Structures reviews foundation/footprint needs. Existing movement, character state, saves, Canvas fallback and visual datum unchanged initially. No physical/collision implementation until concrete separate approval; general physics authority unassigned. No new entity ID/save/network schema.
 4. Future #52: solid-tree placement/eligibility independent of graphics density, range, thinning, LOD and model readiness. Renderer is not collision source. Review softness, activation, invisible-obstacle policy and safe failure before approval.
 
-## Proposed validation
+## Validation requirements
 
 - Independently interpolate actual mesh vertices; compare signed errors for nonplanar cells, both triangles, step 1/2/4/8, stitched edges/corners, rotated axes, curvature, Float32, zero/negative height, inclusive boundaries and geographic seams/poles as applicable. Reproduce #50 staged discrepancy; agree numerical tolerance before implementation acceptance.
 - Active vs pending layouts, old compatible layout, publication, cancellation, field recenter/replacement, teleport, unavailable and failed data; no stale results, geometry mutation or per-eye variation. Preserve geographic lookup, eye calibration and fallback.
@@ -52,4 +52,4 @@ Canonical latitude/longitude degrees (±90 latitude, normalized longitude and an
 
 ## Consequences and unresolved questions
 
-Explicit semantics avoid gameplay/render coupling, support stable future authority and local reasoning. Additional CPU bookkeeping and placement updates at layout publication require measured bounds. Physical vs visual discrepancies, near-field comfort, missing physical data, surface modifications, collision authority/activation, exact public API, datum and numeric tolerance require further review. Obtain domain feedback in #50 and separate owner acceptance. No production code change or budget exception authorized.
+Explicit semantics avoid gameplay/render coupling, support stable future authority and local reasoning. Additional CPU bookkeeping and placement updates at layout publication require measured bounds. Physical vs visual discrepancies, near-field comfort, missing physical data, surface modifications, collision authority/activation, exact public API, datum and numeric tolerance require further review. Record outstanding domain feedback and implementation-specific contract details in #50 before requesting scoped implementation authorization. No production code change or budget exception authorized.

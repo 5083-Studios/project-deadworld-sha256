@@ -8,7 +8,7 @@ Surface owns ecological recipes, geographic placement, phenology, geometry, visu
 
 - Post-Play `loadLocalVegetation({signal})` in [vegetation-local.js](../../src/world-data/vegetation-local.js) returns frozen atlas, grass catalog and optional treeCatalog. Atlas/grass failure rejects; tree catalog failure leaves grass available. Each catalog bounded at 4 MiB; locally installed ECO1, no live ecology network dependency.
 - Runtime invokes `render.setVegetationData(data)`, aborts/ignores stale completion and calls `render.disposeVegetation()` at teardown; active world survives XR transitions and persisted pagehide. Canvas fallback has no live vegetation. Shared WebGL frame and simulated UTC date for both eyes; no per-eye generation or upload.
-- Ready terrain/soil gate both passes. Fixed triangle base elevations and common WebGL visual head datum after #51; see [terrain geometry](terrain-mesh-integration.md). Retained coarse adjacent layout may temporarily differ from full-resolution base samples. [ADR-011](../architecture/adr/011-terrain-elevation-grounding.md) Proposed, not implemented.
+- Ready terrain/soil gate both passes. Fixed triangle base elevations and common WebGL visual head datum after #51; see [terrain geometry](terrain-mesh-integration.md). Retained coarse adjacent layout may temporarily differ from full-resolution base samples. [ADR-011](../architecture/adr/011-terrain-elevation-grounding.md) Accepted, not implemented.
 
 ## Current grass
 
@@ -38,7 +38,7 @@ Start with contributor/role/architecture contracts, then only affected paths and
 | Tree graphics/visibility | tree-graphics.js, tree-visibility.js, tree-renderer.js, [visibility history](tree-global-rendering.md), targeted tests |
 | Tree shape/foliage/bark | presets.js public interface, affected region/preset, specific component/tests; [local API](tree-skeleton-pilot.md#local-api), [pilot component detail](tree-skeleton-pilot.md) only relevant sections |
 | Tree regional research | Matching tree-preset-*-research.md or tree-ecoregion-*-research.md, target source/data slice, not all presets |
-| Terrain grounding | [terrain geometry](terrain-mesh-integration.md), [global terrain](terrain-global-runtime.md), [proposed ADR-011](../architecture/adr/011-terrain-elevation-grounding.md), mesh/grounding tests; no catalog bulk needed |
+| Terrain grounding | [terrain geometry](terrain-mesh-integration.md), [global terrain](terrain-global-runtime.md), [ADR-011](../architecture/adr/011-terrain-elevation-grounding.md), mesh/grounding tests; no catalog bulk needed |
 
 Current code and accepted decisions take precedence over historical stages, counts, settings and branch commands. Preserve historical paths/anchors for issue links. Maintain this concise current entry and direct contracts; keep detailed experiment history separately. Do not duplicate raw catalog data or omit necessary source/tests to fit nominal budget. Actual context not tokenizer-measured.
 
@@ -46,4 +46,4 @@ Current code and accepted decisions take precedence over historical stages, coun
 
 - Runtime #46: packaged offline/re-entry, contrasting sites, no stale models; matched desktop/Quest captures including grass+trees, tree-off A/B, dense forest, motion, cold builds, terrain transitions and sustained runs. Existing vegetation/repeated-props GPU allocation 1 ms both eyes at 72 Hz; no budget increase or production acceptance.
 - Surface #50: staged terrain discrepancy; tree-renderer imports grassCell from grass-renderer and tree-geographic imports createGrassTransition from grass-renderer. Extract narrow pure common helpers only when concretely authorized; do not expand sibling renderer coupling.
-- Deferred #52: proposed graphics-independent physical placement/eligibility; no collision implementation and general physics ownership unresolved.
+- Deferred #52: accepted graphics-independent physical placement/eligibility; no collision implementation and general physics ownership unresolved.

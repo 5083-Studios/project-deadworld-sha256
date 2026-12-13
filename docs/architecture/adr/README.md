@@ -14,4 +14,4 @@ The three baseline records below were accepted by the project owner on 2026-12-0
 
 - [ADR-009: Stable public release entry and verified client activation](009-stable-release-entry.md) — Accepted; retention/activation provisions amended by ADR-010
 - [ADR-010: User-directed release retention and successful activation](010-release-retention-and-activation.md) — Accepted
-- [ADR-011: Terrain elevation and grounding contracts](011-terrain-elevation-grounding.md) — Proposed; separate owner acceptance required
+- [ADR-011: Terrain elevation and grounding contracts](011-terrain-elevation-grounding.md) — Accepted
