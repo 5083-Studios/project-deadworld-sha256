@@ -8,16 +8,23 @@ export function inverseAxes(a){
   return [w/det,-y/det,-z/det,x/det];
 }
 function anchorChunk(v){return [Math.min(7,Math.floor(v.x/v.field.pack.width*8)),Math.min(7,Math.floor(v.y/v.field.pack.height*8))];}
-// Compare the full-resolution SW-NE triangle interpolation with the bilinear reference.
-export function anchorHeightError(view){
-  const {field,x,y,ground}=view,dx=field.pack.width/FIELD_CELLS,dy=field.pack.height/FIELD_CELLS;
+// Absolute visual datum at the head anchor: interpolate the same fixed SW–NE
+// triangle, including the curvature applied at each of its vertices. This is
+// render-only; the geographic bilinear sampler remains authoritative for data queries.
+export function anchorRenderGround(view){
+  const {field,x,y}=view,dx=field.pack.width/FIELD_CELLS,dy=field.pack.height/FIELD_CELLS;
   const i=Math.min(FIELD_CELLS-1,Math.floor(x/dx)),j=Math.min(FIELD_CELLS-1,Math.floor(y/dy)),u=x/dx-i,v=y/dy-j,a=inverseAxes(view.axes);
   const h=(ix,iy)=>{
     const X=ix*dx-x,Y=iy*dy-y,e=a[0]*X+a[2]*Y,n=a[1]*X+a[3]*Y;
-    return field.sample(ix*dx,iy*dy)-ground-(e*e+n*n)/(2*R);
+    return Math.fround(field.sample(ix*dx,iy*dy))-(e*e+n*n)/(2*R);
   };
   const sw=h(i,j),ne=h(i+1,j+1);
-  return Math.abs(u>=v?(1-u)*sw+(u-v)*h(i+1,j)+v*ne:(1-v)*sw+(v-u)*h(i,j+1)+u*ne);
+  return u>=v?(1-u)*sw+(u-v)*h(i+1,j)+v*ne:(1-v)*sw+(v-u)*h(i,j+1)+u*ne;
+}
+export function anchorHeightError(view){return Math.abs(anchorRenderGround(view)-view.ground);}
+// All WebGL surface passes must use one datum; never mutate the lookup view.
+export function terrainRenderView(view,mesh){
+  return mesh.ready?{...view,ground:mesh.renderGround}:view;
 }
 const vertexSource=`
   precision highp float;
@@ -202,11 +209,11 @@ export function createTerrainMeshRenderer(gl,program,sources){
       if(!same(active,view,c)&&!pending)begin(view,c);
       if(pending)step();
       if(!compatible(active,view,c))return {ready:false,reason:'mesh staging'};
-      const error=anchorHeightError(view);
+      const renderGround=anchorRenderGround(view),error=Math.abs(renderGround-view.ground);
       if(!Number.isFinite(error))throw Error('Invalid anchor height error');
-      // Diagnostic branch: retain the sampled ground datum and error measurement,
-      // but never reshape a published mesh around the moving head anchor.
-      return {ready:true,layout:active,error};
+      // The compatible active layout has full-resolution triangles at this anchor.
+      // Translate all surface passes together rather than reshaping the terrain.
+      return {ready:true,layout:active,error,renderGround};
     }catch(e){discard();release(active);active=null;failedField=view.field;console.warn('Terrain mesh fallback:',e);return {ready:false,reason:'GPU/build failure'};}
     finally{gl.bindBuffer(gl.ARRAY_BUFFER,null);gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER,null);}
   }

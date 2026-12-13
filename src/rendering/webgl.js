@@ -5,7 +5,7 @@ import { buildSoilBlend } from './soil-blend.js';
 import { createSoilLookup, MAP_SIZE } from '../world-data/soil-lookup.js';
 import { buildSoilPattern, PATTERN_SIZE } from './soil-pattern.js';
 import { createTerrainLookup } from '../world-data/terrain-lookup.js';
-import {createTerrainMeshRenderer,makeGeometrySources} from './terrain-mesh-renderer.js';
+import {createTerrainMeshRenderer,makeGeometrySources,terrainRenderView} from './terrain-mesh-renderer.js';
 import {createGrassRenderer} from './grass-renderer.js';
 import {createTreeRenderer} from './tree-renderer.js';
 
@@ -140,7 +140,7 @@ export function createRenderer(gl,getConfiguration=()=>null){
     const status=Object.freeze({mode,reason});
     const label=mode==='mesh'?'mesh':mode+': '+reason;
     if(label!==lastMode){console.info('Surface geometry:',label,mesh.error??'');lastMode=label;}
-    prepared={frame,terrain,region,sky,lighting,blendField,mesh,ready,status};
+    prepared={frame,terrain:terrainRenderView(terrain,mesh),region,sky,lighting,blendField,mesh,ready,status};
     grass.prepare(prepared);
     trees.prepare(prepared);
     return status;
