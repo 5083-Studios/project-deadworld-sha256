@@ -12,7 +12,7 @@ const outcomes={
   retained:'Historical retention removed; protected files are still needed.'
 };
 
-export function initializePurgeSettings({panel,releaseManagement,onBusy=()=>{},confirmPurge=message=>window.confirm(message)}) {
+export function initializePurgeSettings({panel,releaseManagement,onBusy=()=>{},onVisibility=()=>{},focusFallback=()=>panel.querySelector('input')?.focus(),confirmPurge=message=>window.confirm(message)}) {
   if(!releaseManagement)return {refresh:async()=>{},close:()=>{},busy:()=>false};
   const doc=panel.ownerDocument;
   const make=(tag,text='')=>{const el=doc.createElement(tag);el.textContent=text;return el;};
@@ -44,7 +44,11 @@ export function initializePurgeSettings({panel,releaseManagement,onBusy=()=>{},c
       buttons.push(button);row.append(label,button);list.append(row);
     }
     all.disabled=working||stale||!records.length;
-    if(restoreFocus)(buttons.find(button=>!button.disabled)||panel.querySelector('input'))?.focus();
+    onVisibility(shown);
+    if(restoreFocus){
+      const next=buttons.find(button=>!button.disabled);
+      if(next)next.focus();else focusFallback();
+    }
   }
   function setBusy(value) {
     working=value;
@@ -74,7 +78,7 @@ export function initializePurgeSettings({panel,releaseManagement,onBusy=()=>{},c
   async function refresh() {
     if(working)return;
     const session=++visit;opened=true;
-    status.replaceChildren();records=[];stale=true;shown=presence!==false;
+    status.replaceChildren();records=[];stale=true;shown=presence===true;
     render();loadingText('Checking for historical versions…');
     try {
       const exists=await releaseManagement.hasHistoricalRetention();

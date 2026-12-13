@@ -25,8 +25,45 @@ export function initializeGraphicsSettings({home,report,canOpen,releaseManagemen
   const cancel=makeButton('Cancel'), confirm=makeButton('Confirm');
   cancel.id='cancel-settings';confirm.id='confirm-settings';
   actions.append(cancel,confirm);heading.append(title,actions);panel.append(heading);
-  const group=document.createElement('fieldset');group.className='character-properties';
-  const legend=document.createElement('legend');legend.textContent='Rendering';group.append(legend);
+  const tabs=document.createElement('div');tabs.className='settings-tabs';
+  tabs.setAttribute('role','tablist');tabs.setAttribute('aria-label','Settings categories');
+  panel.append(tabs);
+  const categories=[];
+  let selected;
+  const selectCategory=category=>{
+    if(category.button.hidden)return;
+    selected=category;
+    for(const item of categories){
+      const active=item===category;
+      item.button.setAttribute('aria-selected',String(active));
+      item.button.tabIndex=active?0:-1;
+      item.content.hidden=!active;
+    }
+  };
+  const addCategory=(id,label,content,available=true)=>{
+    const tab=makeButton(label);tab.id='settings-'+id+'-tab';tab.hidden=!available;
+    content.id='settings-'+id+'-panel';content.hidden=true;
+    tab.setAttribute('role','tab');tab.setAttribute('aria-controls',content.id);
+    tab.setAttribute('aria-selected','false');tab.tabIndex=-1;
+    content.setAttribute('role','tabpanel');content.setAttribute('aria-labelledby',tab.id);
+    const category={button:tab,content};categories.push(category);
+    tab.onclick=()=>selectCategory(category);
+    tab.onkeydown=event=>{
+      const visible=categories.filter(item=>!item.button.hidden);
+      const index=visible.indexOf(category);
+      let next;
+      if(event.key==='ArrowRight')next=visible[(index+1)%visible.length];
+      else if(event.key==='ArrowLeft')next=visible[(index+visible.length-1)%visible.length];
+      else if(event.key==='Home')next=visible[0];
+      else if(event.key==='End')next=visible[visible.length-1];
+      else return;
+      event.preventDefault();selectCategory(next);next.button.focus();
+    };
+    tabs.append(tab);panel.append(content);return category;
+  };
+  const group=document.createElement('div');group.className='character-properties settings-rendering';
+  const rendering=addCategory('rendering','Rendering',group);
+  selectCategory(rendering);
   const sections=[
     {id:'grass',label:'Grass Rendering',options:grassGraphicsOptions,presets:grassGraphicsPresets,
       get:getGrassGraphicsSettings,validate:validateGrassGraphicsSettings,set:setGrassGraphicsSettings},
@@ -75,13 +112,23 @@ export function initializeGraphicsSettings({home,report,canOpen,releaseManagemen
   group.addEventListener('input',event=>{if(event.target!==preset)preset.value='';});
   const reset=makeButton('Reset to defaults');
   reset.onclick=()=>{sections.forEach(section=>section.load(Object.fromEntries(section.options.map(o=>[o.id,o.defaultValue]))));preset.value='';};
-  group.append(presetLabel,preset,reset);panel.append(group);
-  const purge=initializePurgeSettings({panel,releaseManagement,onBusy:busy=>{cancel.disabled=confirm.disabled=busy;}});
+  group.append(presetLabel,preset,reset);
+  const purgePanel=document.createElement('div');
+  const purgeCategory=addCategory('purge','Purge old versions',purgePanel,false);
+  const purge=initializePurgeSettings({panel:purgePanel,releaseManagement,
+    onBusy:busy=>{cancel.disabled=confirm.disabled=busy;},
+    onVisibility:visible=>{
+      purgeCategory.button.hidden=!visible;
+      if(!visible&&selected===purgeCategory){selectCategory(rendering);rendering.button.focus();}
+    },
+    focusFallback:()=>selected.button.focus()
+  });
   const close=()=>{if(purge.busy())return;purge.close();panel.hidden=true;home.hidden=false;report('');button.focus();};
   button.onclick=()=>{
     if(!canOpen())return;
-    sections.forEach(section=>section.load(section.get()));preset.value='';home.hidden=true;panel.hidden=false;report('');group.querySelector('input')?.focus();
-    void purge.refresh();
+    sections.forEach(section=>section.load(section.get()));preset.value='';home.hidden=true;panel.hidden=false;report('');
+    selectCategory(rendering);rendering.button.focus();
+    return purge.refresh();
   };
   cancel.onclick=close;
   confirm.onclick=()=>{

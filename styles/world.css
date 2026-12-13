@@ -185,3 +185,13 @@ body.debug-enabled #guide dl,body.debug-enabled #guide .hint{font-size:12px}
 #startup-settings .purge-release-row span,#startup-settings .purge-release-status{overflow-wrap:anywhere;min-width:0}
 #startup-settings .purge-release-status:empty{display:none}
 #startup-settings button:disabled{opacity:.55;cursor:default}
+
+/* Settings categories are independent of the narrower startup forms. */
+.startup-panel:has(#startup-settings:not([hidden])){width:min(100%,1200px);padding:clamp(16px,3vw,32px)}
+#startup-settings .settings-tabs{display:flex;flex-wrap:wrap;gap:6px;border-bottom:1px solid var(--brand-military,#666D60);margin-bottom:16px}
+#startup-settings .settings-tabs button{border-radius:8px 8px 0 0;border-bottom:3px solid transparent;margin-bottom:-1px}
+#startup-settings .settings-tabs button[aria-selected="true"]{background:#666d6040;border-color:var(--brand-military,#666D60);border-bottom-color:var(--brand-red,#A44739)}
+#startup-settings .character-properties{max-width:none}
+#startup-settings .settings-rendering{grid-template-columns:repeat(2,minmax(0,1fr));align-items:start}
+#startup-settings .settings-rendering> :not(fieldset){grid-column:1/-1}
+@media(max-width:720px){#startup-settings .settings-rendering{grid-template-columns:minmax(0,1fr)}}
