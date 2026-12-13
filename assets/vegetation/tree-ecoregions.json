@@ -1,0 +1,253 @@
+{
+  "version": 1,
+  "profiles": [
+    {
+      "ecoId": 0,
+      "name": "Rock and Ice",
+      "woodland": {
+        "patchesPerKm2": 0,
+        "radiusMinMeters": 85,
+        "radiusMaxMeters": 150,
+        "outsideDensityFraction": 0
+      },
+      "treesPerHectare": 0,
+      "clumping": 0.25,
+      "clumpScaleMeters": 20,
+      "minSeparationMeters": 2,
+      "species": []
+    },
+    {
+      "ecoId": 334,
+      "name": "Eastern Great Lakes lowland forests (provisional viewer calibration)",
+      "woodland": {
+        "patchesPerKm2": 18,
+        "radiusMinMeters": 85,
+        "radiusMaxMeters": 150,
+        "outsideDensityFraction": 0.03
+      },
+      "treesPerHectare": 450,
+      "clumping": 0.25,
+      "clumpScaleMeters": 20,
+      "minSeparationMeters": 2,
+      "species": [
+        {
+          "treeId": "acer-saccharum",
+          "proportion": 0.35,
+          "clumping": 0.15,
+          "clumpScaleMeters": 25,
+          "minSeparationMeters": 2,
+          "phenologyVariationDays": 10,
+          "phenology": [
+            {
+              "phase": 0,
+              "coverage": 0,
+              "growth": 0,
+              "senescence": 0
+            },
+            {
+              "phase": 0.29,
+              "coverage": 0,
+              "growth": 0,
+              "senescence": 0
+            },
+            {
+              "phase": 0.4,
+              "coverage": 1,
+              "growth": 1,
+              "senescence": 0
+            },
+            {
+              "phase": 0.7,
+              "coverage": 1,
+              "growth": 1,
+              "senescence": 0
+            },
+            {
+              "phase": 0.79,
+              "coverage": 1,
+              "growth": 1,
+              "senescence": 1
+            },
+            {
+              "phase": 0.88,
+              "coverage": 0,
+              "growth": 0,
+              "senescence": 0
+            }
+          ]
+        },
+        {
+          "treeId": "quercus-alba",
+          "proportion": 0.2,
+          "clumping": 0.3,
+          "clumpScaleMeters": 25,
+          "minSeparationMeters": 2,
+          "phenologyVariationDays": 10,
+          "phenology": [
+            {
+              "phase": 0,
+              "coverage": 0,
+              "growth": 0,
+              "senescence": 0
+            },
+            {
+              "phase": 0.29,
+              "coverage": 0,
+              "growth": 0,
+              "senescence": 0
+            },
+            {
+              "phase": 0.4,
+              "coverage": 1,
+              "growth": 1,
+              "senescence": 0
+            },
+            {
+              "phase": 0.7,
+              "coverage": 1,
+              "growth": 1,
+              "senescence": 0
+            },
+            {
+              "phase": 0.79,
+              "coverage": 1,
+              "growth": 1,
+              "senescence": 1
+            },
+            {
+              "phase": 0.88,
+              "coverage": 0,
+              "growth": 0,
+              "senescence": 0
+            }
+          ]
+        },
+        {
+          "treeId": "betula-papyrifera",
+          "proportion": 0.15,
+          "clumping": 0.5,
+          "clumpScaleMeters": 25,
+          "minSeparationMeters": 2,
+          "phenologyVariationDays": 10,
+          "phenology": [
+            {
+              "phase": 0,
+              "coverage": 0,
+              "growth": 0,
+              "senescence": 0
+            },
+            {
+              "phase": 0.29,
+              "coverage": 0,
+              "growth": 0,
+              "senescence": 0
+            },
+            {
+              "phase": 0.4,
+              "coverage": 1,
+              "growth": 1,
+              "senescence": 0
+            },
+            {
+              "phase": 0.7,
+              "coverage": 1,
+              "growth": 1,
+              "senescence": 0
+            },
+            {
+              "phase": 0.79,
+              "coverage": 1,
+              "growth": 1,
+              "senescence": 1
+            },
+            {
+              "phase": 0.88,
+              "coverage": 0,
+              "growth": 0,
+              "senescence": 0
+            }
+          ]
+        },
+        {
+          "treeId": "pinus-strobus",
+          "proportion": 0.15,
+          "clumping": 0.65,
+          "clumpScaleMeters": 25,
+          "minSeparationMeters": 2,
+          "phenologyVariationDays": 0,
+          "phenology": [
+            {
+              "phase": 0,
+              "coverage": 1,
+              "growth": 1,
+              "senescence": 0
+            }
+          ]
+        },
+        {
+          "treeId": "populus-tremuloides",
+          "proportion": 0.1,
+          "clumping": 0.7,
+          "clumpScaleMeters": 25,
+          "minSeparationMeters": 2,
+          "phenologyVariationDays": 10,
+          "phenology": [
+            {
+              "phase": 0,
+              "coverage": 0,
+              "growth": 0,
+              "senescence": 0
+            },
+            {
+              "phase": 0.29,
+              "coverage": 0,
+              "growth": 0,
+              "senescence": 0
+            },
+            {
+              "phase": 0.4,
+              "coverage": 1,
+              "growth": 1,
+              "senescence": 0
+            },
+            {
+              "phase": 0.7,
+              "coverage": 1,
+              "growth": 1,
+              "senescence": 0
+            },
+            {
+              "phase": 0.79,
+              "coverage": 1,
+              "growth": 1,
+              "senescence": 1
+            },
+            {
+              "phase": 0.88,
+              "coverage": 0,
+              "growth": 0,
+              "senescence": 0
+            }
+          ]
+        },
+        {
+          "treeId": "abies-balsamea",
+          "proportion": 0.05,
+          "clumping": 0.4,
+          "clumpScaleMeters": 25,
+          "minSeparationMeters": 2,
+          "phenologyVariationDays": 0,
+          "phenology": [
+            {
+              "phase": 0,
+              "coverage": 1,
+              "growth": 1,
+              "senescence": 0
+            }
+          ]
+        }
+      ],
+      "notes": "Illustrative calibration only: current catalog lacks red maple, American beech and eastern hemlock. Proportions, density, patch frequency and phenology are artistic fixtures, not surveyed stand statistics."
+    }
+  ]
+}
