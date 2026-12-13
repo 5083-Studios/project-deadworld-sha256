@@ -43,11 +43,13 @@ export function applyTreeGraphicsPreset(name){
  return setTreeGraphicsSettings(treeGraphicsPresets[name]);
 }
 export function resetTreeGraphicsSettings(){return setTreeGraphicsSettings(DEFAULT_TREE_GRAPHICS);}
-// Distances are measured from the shared snapped window centre, never per eye.
-export function treeLodAtDistance(distance,settings){
+// Horizontal player-to-trunk distance, shared by both eyes. Retain the
+// previous desired tier for a one-metre retreat band (clamped to range).
+export function treeLodAtDistance(distance,settings,previous){
  if(settings.quality==='off')return null;
- if(settings.quality==='high'&&settings.detailMeters>0&&distance<=Math.min(settings.detailMeters,settings.distanceMeters))return 'detailed';
- if((settings.quality==='high'||settings.quality==='medium')&&settings.mediumMeters>0&&distance<=Math.min(settings.mediumMeters,settings.distanceMeters))return 'medium';
+ const detailExit=previous==='detailed'?1:0,mediumExit=previous==='medium'||previous==='detailed'?1:0;
+ if(settings.quality==='high'&&settings.detailMeters>0&&distance<=Math.min(settings.detailMeters+detailExit,settings.distanceMeters))return 'detailed';
+ if((settings.quality==='high'||settings.quality==='medium')&&settings.mediumMeters>0&&distance<=Math.min(settings.mediumMeters+mediumExit,settings.distanceMeters))return 'medium';
  return 'low';
 }
 // One independent stable graphics rank per ecological specimen. Lowering
@@ -57,7 +59,9 @@ export function treeGraphicsKeeps(seed,distance,settings){
  let h=Math.imul((seed^0x51ed270b)>>>0,0x7feb352d);
  h=Math.imul(h^(h>>>15),0x846ca68b);
  const rank=((h^(h>>>16))>>>0)/4294967296;
- const t=Math.max(0,Math.min(1,distance/settings.distanceMeters));
+ // Interior membership is independent of movement. Apply the existing
+ // thinning strength only in the outer quarter of the configured range.
+ const t=Math.max(0,Math.min(1,(distance/settings.distanceMeters-.75)/.25));
  const probability=settings.densityPercent/100*(1-settings.thinningPercent/100*t*t);
  return rank<probability;
 }
