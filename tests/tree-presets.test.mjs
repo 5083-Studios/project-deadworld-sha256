@@ -200,3 +200,15 @@ for(const seed of [0,1,42,57,123456,4294967295]){
  assert.equal(sampleTreePreset("sphaeropteris-lepifera",seed).foliageFamily,"fern-fronds");
  const c=generatePresetTree("cycas-revoluta",seed);assert.ok(c.skeleton.heightMeters<=3&&c.foliage.instances.length>=23);
 }
+
+// Middle Eastern identity-only extension; global sweep above covers all seeds and LODs.
+for(const id of ["cedrus-libani","pinus-brutia","abies-cilicica","picea-orientalis","quercus-brantii","quercus-libani","quercus-castaneifolia","parrotia-persica","pterocarya-fraxinifolia","juniperus-seravschanica","pistacia-vera","prunus-scoparia","prosopis-cineraria","anogeissus-dhofarica","boswellia-sacra","commiphora-gileadensis","senegalia-senegal","dracaena-cinnabari","adenium-socotranum","dendrosicyos-socotranus","euphorbia-arbuscula"])assert.ok(treePresets.some(p=>p.id===id),id);
+assert.ok(treePresets.find(p=>p.id==="juniperus-seravschanica").species.some(s=>s.scientificName==="Juniperus polycarpos"));
+for(const seed of [0,1,42,57,123456,4294967295]){
+ const d=generatePresetTree("dracaena-cinnabari",seed),a=sampleTreePreset("adenium-socotranum",seed),c=sampleTreePreset("dendrosicyos-socotranus",seed);
+ assert.equal(d.config.foliageFamily,"succulent-rosettes");assert.ok(d.skeleton.parameters.crownStart>=.57&&d.foliage.instances.length>0);
+ assert.ok(a.skeletonOptions.diameterMeters>=.85&&a.skeletonOptions.crownStart>=.67);
+ assert.ok(c.skeletonOptions.crownStart>=.6&&c.foliageFamily==="lobed-broadleaf");
+ assert.equal(sampleTreePreset("prunus-scoparia",seed).skeletonOptions.crownStart,0);
+ assert.equal(sampleTreePreset("cedrus-libani",seed).skeletonFamily,"tiered");
+}

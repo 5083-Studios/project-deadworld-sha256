@@ -7,12 +7,13 @@ import {europeanTreePresets} from "./presets/europe.js";
 import {malayArchipelagoTreePresets} from "./presets/malay-archipelago.js";
 import {eastAsianTreePresets} from "./presets/east-asia.js";
 import {oceanianTreePresets} from "./presets/oceania.js";
+import {middleEasternTreePresets} from "./presets/middle-east.js";
 import {treeSkeletonFamilies,generateTreeSkeleton} from "./skeleton.js";
 import {foliageFamilies,compatibleFoliage,generateTreeFoliage} from "./foliage.js";
 import {barkMaterials,sampleBarkMaterial} from "./bark-material.js";
 import {foliageMaterials,sampleFoliageMaterial} from "./foliage-material.js";
 function freeze(o){if(o&&typeof o==="object"&&!Object.isFrozen(o)){Object.values(o).forEach(freeze);Object.freeze(o);}return o;}
-export const treePresets=freeze([...northAmericanTreePresets,...southAmericanTreePresets,...subSaharanAfricanTreePresets,...northAfricanTreePresets,...europeanTreePresets,...malayArchipelagoTreePresets,...oceanianTreePresets,...eastAsianTreePresets]);
+export const treePresets=freeze([...northAmericanTreePresets,...southAmericanTreePresets,...subSaharanAfricanTreePresets,...northAfricanTreePresets,...europeanTreePresets,...malayArchipelagoTreePresets,...oceanianTreePresets,...eastAsianTreePresets,...middleEasternTreePresets]);
 const byId=new Map(),taxa=new Set();
 for(const p of treePresets){
  if(byId.has(p.id))throw Error("Duplicate tree identity: "+p.id);
