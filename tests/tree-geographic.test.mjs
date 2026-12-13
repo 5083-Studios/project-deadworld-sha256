@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
 import {createTreeEcoregionCatalog} from '../src/world-data/tree-ecoregions.js';
 import {treeGeographicCandidates,treeGeographicWindow,treeGeographicPool,treeTrunkDistance,MAX_VISIBLE_TREES} from '../src/rendering/tree-geographic.js';
-import {treePilotCandidates,treePilotGeographic} from '../src/rendering/tree-renderer.js';
+import {treePilotCandidates,treePilotGeographic} from './fixtures/tree-montreal-baseline.mjs';
 import {DEFAULT_TREE_GRAPHICS} from '../src/rendering/tree-graphics.js';
 const catalog=createTreeEcoregionCatalog(JSON.parse(readFileSync(new URL('../assets/vegetation/tree-ecoregions.json',import.meta.url))));
 const pure=id=>({regionIdsInWindow:(w,s,e,n)=>{assert.ok(w>=-180&&e<=180&&w<e&&e-w<=1&&s<n&&n-s<=1);return [id];},
